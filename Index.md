@@ -57,7 +57,7 @@
 | 49 | [Scroll Fade](scroll-fade/Index.md) | `example-defined` | [浅色](scroll-fade/scroll-fade-default-initial-light.png) · [深色](scroll-fade/scroll-fade-default-initial-dark.png) |
 | 50 | [Select](select/Index.md) | `base-nova` | [浅色](select/select-default-initial-light.png) · [深色](select/select-default-initial-dark.png) |
 | 51 | [Separator](separator/Index.md) | `base-nova` | [浅色](separator/separator-default-initial-light.png) · [深色](separator/separator-default-initial-dark.png) |
-| 52 | [Sheet](sheet/Index.md) | `base-nova` | [浅色](sheet/sheet-default-initial-light.png) · [深色](sheet/sheet-default-initial-dark.png) |
+| 52 | [Sheet](sheet/Index.md) | `base-nova` | [浅色](sheet/sheet-default-initial-light.png) · [深色](sheet/sheet-default-initial-dark.png) · 底部和左侧展开示例见[组件索引](sheet/Index.md) |
 | 53 | [Shimmer](shimmer/Index.md) | `example-defined` | [浅色](shimmer/shimmer-default-initial-light.png) · [深色](shimmer/shimmer-default-initial-dark.png) |
 | 54 | [Sidebar](sidebar/Index.md) | `base-nova` | [浅色](sidebar/sidebar-default-initial-light.png) · [深色](sidebar/sidebar-default-initial-dark.png) |
 | 55 | [Skeleton](skeleton/Index.md) | `base-nova` | [浅色](skeleton/skeleton-default-initial-light.png) · [深色](skeleton/skeleton-default-initial-dark.png) |
