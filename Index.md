@@ -8,7 +8,7 @@
 | ---: | --- | --- | --- |
 | 1 | [Accordion](accordion/Index.md) | `base-nova` | [浅色](accordion/accordion-default-initial-light.png) · [深色](accordion/accordion-default-initial-dark.png) |
 | 2 | [Alert](alert/Index.md) | `base-nova` | [浅色](alert/alert-default-initial-light.png) · [深色](alert/alert-default-initial-dark.png) |
-| 3 | [Alert Dialog](alert-dialog/Index.md) | `base-nova` | [浅色](alert-dialog/alert-dialog-default-initial-light.png) · [深色](alert-dialog/alert-dialog-default-initial-dark.png) |
+| 3 | [Alert Dialog](alert-dialog/Index.md) | `base-nova` | [浅色](alert-dialog/alert-dialog-default-initial-light.png) · [深色](alert-dialog/alert-dialog-default-initial-dark.png) · 展开示例（Media、Small、RTL）见[组件索引](alert-dialog/Index.md) |
 | 4 | [Aspect Ratio](aspect-ratio/Index.md) | `base-nova` | [浅色](aspect-ratio/aspect-ratio-default-initial-light.png) · [深色](aspect-ratio/aspect-ratio-default-initial-dark.png) |
 | 5 | [Attachment](attachment/Index.md) | `base-rhea` | [浅色](attachment/attachment-default-initial-light.png) · [深色](attachment/attachment-default-initial-dark.png) |
 | 6 | [Avatar](avatar/Index.md) | `base-nova` | [浅色](avatar/avatar-default-initial-light.png) · [深色](avatar/avatar-default-initial-dark.png) |
