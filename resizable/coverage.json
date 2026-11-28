@@ -18,7 +18,23 @@
       "images": [
         "resizable-handle-initial-light.png",
         "resizable-handle-initial-dark.png"
-      ]
+      ],
+      "captureVerification": {
+        "browser": "156.0.8078.79",
+        "capture": "Official hosted example, verified separator aria-valuenow 25 before two byte-identical captures",
+        "images": {
+          "resizable-handle-initial-light.png": {
+            "ariaValueNow": 25,
+            "measuredFirstPaneRatio": 0.248046875,
+            "sha256": "5845e38b464810e554da1cc7f610a6397930913723821e031506a5ad1813acf4"
+          },
+          "resizable-handle-initial-dark.png": {
+            "ariaValueNow": 25,
+            "measuredFirstPaneRatio": 0.248046875,
+            "sha256": "fb4a6ec696a7286dde123eb37cff9c36e110cab7b62f9b7680a50607810bd31a"
+          }
+        }
+      }
     },
     {
       "variant": "rtl",
@@ -44,7 +60,23 @@
       "images": [
         "resizable-vertical-initial-light.png",
         "resizable-vertical-initial-dark.png"
-      ]
+      ],
+      "captureVerification": {
+        "browser": "156.0.8078.79",
+        "capture": "Official hosted example, verified separator aria-valuenow 25 before two byte-identical captures",
+        "images": {
+          "resizable-vertical-initial-light.png": {
+            "ariaValueNow": 25,
+            "measuredFirstPaneRatio": 0.24625,
+            "sha256": "1caa715c271d6c1edab04e0b87430116cf803cf91977ecbf230684cb7dfab16a"
+          },
+          "resizable-vertical-initial-dark.png": {
+            "ariaValueNow": 25,
+            "measuredFirstPaneRatio": 0.24625,
+            "sha256": "a1fe42f081870da8a6e114b65d7f2122727fc7da4f82d506ca21fd8071c7fa77"
+          }
+        }
+      }
     },
     {
       "variant": "default",
