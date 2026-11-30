@@ -123,6 +123,24 @@
         ],
         "expect": "The keyboard target has visible focus."
       }
+    },
+    {
+      "variant": "example-tooltip",
+      "state": "selected",
+      "source": "https://github.com/shadcn-ui/ui/blob/0e5b2e621a9ee4cf6a604bbe6c5c0d5b70561eb4/apps/v4/examples/base/chart-example-tooltip.tsx",
+      "hostedExample": "https://ui.shadcn.com/examples/base/chart-example-tooltip",
+      "sourceExampleStyles": [
+        "base-nova"
+      ],
+      "images": [
+        "chart-example-tooltip-selected-light.png",
+        "chart-example-tooltip-selected-dark.png"
+      ],
+      "interaction": {
+        "pointer": "Hover the second bar in the Desktop series of the official hosted example.",
+        "expect": "Tooltip shows February, Desktop 305, and Mobile 200.",
+        "stability": "Two consecutive captures matched byte for byte in both themes."
+      }
     }
   ]
 }

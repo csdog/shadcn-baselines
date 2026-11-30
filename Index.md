@@ -20,7 +20,7 @@
 | 12 | [Calendar](calendar/Index.md) | `base-nova` | [浅色](calendar/calendar-default-initial-light.png) · [深色](calendar/calendar-default-initial-dark.png) |
 | 13 | [Card](card/Index.md) | `base-nova` | [浅色](card/card-default-initial-light.png) · [深色](card/card-default-initial-dark.png) |
 | 14 | [Carousel](carousel/Index.md) | `base-nova` | [浅色](carousel/carousel-default-initial-light.png) · [深色](carousel/carousel-default-initial-dark.png) |
-| 15 | [Chart](chart/Index.md) | `base-nova` | [浅色](chart/chart-default-initial-light.png) · [深色](chart/chart-default-initial-dark.png) |
+| 15 | [Chart](chart/Index.md) | `base-nova` | [浅色](chart/chart-default-initial-light.png) · [深色](chart/chart-default-initial-dark.png) · 二月提示牌 [浅色](chart/chart-example-tooltip-selected-light.png) · [深色](chart/chart-example-tooltip-selected-dark.png) |
 | 16 | [Checkbox](checkbox/Index.md) | `base-nova` | [浅色](checkbox/checkbox-default-initial-light.png) · [深色](checkbox/checkbox-default-initial-dark.png) |
 | 17 | Chip | — | 无直接对应示例 |
 | 18 | [Code Block](code-block/Index.md) | `base-rhea` | [浅色](code-block/code-block-default-initial-light.png) · [深色](code-block/code-block-default-initial-dark.png) |
