@@ -23,3 +23,5 @@
 | 8 | [command-demo](https://ui.shadcn.com/examples/base/command-demo) | `default` | `keyboard-navigated` | `base-nova` | [浅色](command-default-keyboard-navigated-light.png) · [深色](command-default-keyboard-navigated-dark.png) |
 | 9 | [command-shortcuts](https://ui.shadcn.com/examples/base/command-shortcuts) | `shortcuts` | `open` | `base-nova` | [浅色](command-shortcuts-open-light.png) · [深色](command-shortcuts-open-dark.png) |
 | 10 | [command-demo](https://ui.shadcn.com/examples/base/command-demo) | `default` | `empty` | `base-nova` | [浅色](command-default-empty-light.png) · [深色](command-default-empty-dark.png) |
+
+固定版本的 Base Nova 示例没有直接对应的加载态和页脚示例。单独的 [Command Dialog 示例](https://ui.shadcn.com/examples/base/command-dialog) 在已记录的托管版测试中按快捷键展开时出现 `subscribe` 错误，展开态暂缺参考。快捷键展开图来自上表中的 `command-shortcuts` 示例。
