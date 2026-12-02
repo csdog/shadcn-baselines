@@ -155,8 +155,14 @@
         "command-default-empty-light.png",
         "command-default-empty-dark.png"
       ],
+      "interaction": {
+        "action": "fill:xyz",
+        "target": "[data-slot=\"command-input\"]",
+        "expect": "[data-slot=\"command-empty\"]",
+        "absent": "[role=\"option\"]"
+      },
       "verification": {
-        "interaction": "Enter xyz in the official example search field. No results found. must appear and result options must be absent.",
+        "expectedText": "No results found.",
         "browser": "156.0.8078.79",
         "reproducibility": "Two independent captures were pixel-identical in each theme."
       }
