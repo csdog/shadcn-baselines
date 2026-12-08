@@ -81,4 +81,4 @@ Chip、Emoji Text、Icon、Stepper、Text 和 Theme 在所核对的 shadcn Base 
 ## Web 组合界面
 
 - [Blocks 截图](blocks/Index.md)
-- [Create 截图](create/Index.md)
+- [Create 完整画布与逐卡基准](create/Index.md)

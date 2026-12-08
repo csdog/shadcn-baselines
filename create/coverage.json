@@ -1,0 +1,4487 @@
+{
+  "capturedAt": "2026-12-08T02:39:39.371607+00:00",
+  "browser": "Chromium 156.0.8078.79",
+  "sourceInventoryRevision": "e4734c7c1a09272e5fad0713cee2b35979eedad4",
+  "preset": "base-nova, b0",
+  "sourceNote": "Official deployment does not declare a source revision. Column structure was checked against the source inventory.",
+  "profiles": {
+    "desktop": [
+      1440,
+      1000
+    ],
+    "phone": [
+      390,
+      844
+    ]
+  },
+  "captures": {
+    "preview-01": {
+      "desktop-light": {
+        "url": "https://ui.shadcn.com/create?base=base&preset=b0",
+        "iframe": "https://ui.shadcn.com/preview/base/preview-02?preset=b0&style=nova",
+        "viewport": [
+          1176,
+          906
+        ],
+        "cards": [
+          {
+            "id": "contribution-history",
+            "name": "Contribution History",
+            "bounds": [
+              44,
+              44,
+              419,
+              515
+            ],
+            "file": "preview-01/cards/contribution-history/desktop-light.png",
+            "pixels": [
+              375,
+              471
+            ],
+            "sha256": "1822d6d2df32dc59555ebe421dc6b5c9dcf12dea3f085d0d6dac7814a651a80d"
+          },
+          {
+            "id": "empty-distribute-track",
+            "name": "Distribute Track",
+            "bounds": [
+              44,
+              555,
+              419,
+              797
+            ],
+            "file": "preview-01/cards/empty-distribute-track/desktop-light.png",
+            "pixels": [
+              375,
+              242
+            ],
+            "sha256": "83dc71aafb074a93430d4522c403f90a071f556b00add58096309eb10d8c966e"
+          },
+          {
+            "id": "qr-connect",
+            "name": "Scan to connect your mobile device",
+            "bounds": [
+              44,
+              836,
+              419,
+              1234
+            ],
+            "file": "preview-01/cards/qr-connect/desktop-light.png",
+            "pixels": [
+              375,
+              398
+            ],
+            "sha256": "0aa4fc85351554e85ae0fe404d503b837fce04b29741256d817eb1d053a2c66a"
+          },
+          {
+            "id": "dividend-income",
+            "name": "Q2 Dividend Income",
+            "bounds": [
+              44,
+              1273,
+              419,
+              1701
+            ],
+            "file": "preview-01/cards/dividend-income/desktop-light.png",
+            "pixels": [
+              375,
+              428
+            ],
+            "sha256": "edc4610b32bed5de09b51630f3b5cc4cbe86792718dff56b6c557b85d3adff89"
+          },
+          {
+            "id": "index-investing",
+            "name": "Dollar-Cost Averaging",
+            "bounds": [
+              44,
+              1740,
+              419,
+              1983
+            ],
+            "file": "preview-01/cards/index-investing/desktop-light.png",
+            "pixels": [
+              375,
+              243
+            ],
+            "sha256": "c0dfe17245932ac1bb8f6d5c1d7e9a482c02a8705b87c93ba01d89c1257df005"
+          },
+          {
+            "id": "syncing-state",
+            "name": "Syncing your accounts",
+            "bounds": [
+              44,
+              2023,
+              419,
+              2257
+            ],
+            "file": "preview-01/cards/syncing-state/desktop-light.png",
+            "pixels": [
+              375,
+              234
+            ],
+            "sha256": "d814131860f53582ae825cd31c03670ada07530279f61bcffe44d3a056bf9576"
+          },
+          {
+            "id": "payout-threshold",
+            "name": "Payout Threshold",
+            "bounds": [
+              466,
+              44,
+              842,
+              512
+            ],
+            "file": "preview-01/cards/payout-threshold/desktop-light.png",
+            "pixels": [
+              376,
+              468
+            ],
+            "sha256": "f992d6a402a6e0756bb2be879fd6cfe5bddd6635364accd7a17c472333bb34ec"
+          },
+          {
+            "id": "claimable-balance",
+            "name": "$0.00",
+            "bounds": [
+              466,
+              552,
+              842,
+              926
+            ],
+            "file": "preview-01/cards/claimable-balance/desktop-light.png",
+            "pixels": [
+              376,
+              374
+            ],
+            "sha256": "6c5563c1d5e7fd884f8fa2b72cef51737cf61872091b8c7b6686d55b88c6ba18"
+          },
+          {
+            "id": "preferences",
+            "name": "Preferences",
+            "bounds": [
+              466,
+              966,
+              842,
+              1371
+            ],
+            "file": "preview-01/cards/preferences/desktop-light.png",
+            "pixels": [
+              376,
+              405
+            ],
+            "sha256": "903962a6f66e6778a51f06def8e4e6ba91e7173dcdcd728ed74195c2cf7a2f37"
+          },
+          {
+            "id": "savings-progress",
+            "name": "$24,00080% of $30,000",
+            "bounds": [
+              466,
+              1411,
+              842,
+              1830
+            ],
+            "file": "preview-01/cards/savings-progress/desktop-light.png",
+            "pixels": [
+              376,
+              419
+            ],
+            "sha256": "1eca23544056412d93332a6bc55a4a84a25abc9247cabe97072021638abe6ff5"
+          },
+          {
+            "id": "kitchen-island",
+            "name": "Kitchen Island",
+            "bounds": [
+              466,
+              1870,
+              842,
+              2207
+            ],
+            "file": "preview-01/cards/kitchen-island/desktop-light.png",
+            "pixels": [
+              376,
+              337
+            ],
+            "sha256": "7428cc63ad3ed6aba290a71d29acdd8e07cd3c73355e6cb63fd0c0f2008131fa"
+          },
+          {
+            "id": "savings-targets",
+            "name": "Savings Targets",
+            "bounds": [
+              889,
+              44,
+              1688,
+              471
+            ],
+            "file": "preview-01/cards/savings-targets/desktop-light.png",
+            "pixels": [
+              799,
+              427
+            ],
+            "sha256": "5218fbb5aab9925f8d5e9c8b68114bb90a3117e32a42312c916ee1e14fb0713b"
+          },
+          {
+            "id": "recent-transactions",
+            "name": "Recent Transactions",
+            "bounds": [
+              889,
+              511,
+              1688,
+              889
+            ],
+            "file": "preview-01/cards/recent-transactions/desktop-light.png",
+            "pixels": [
+              799,
+              378
+            ],
+            "sha256": "0da71fe19a8f4109c03567dd9d749d1360dfe4fa2c7465829d260944398da994"
+          },
+          {
+            "id": "sidebar-nav",
+            "name": "Overview",
+            "bounds": [
+              889,
+              929,
+              1269,
+              1306
+            ],
+            "file": "preview-01/cards/sidebar-nav/desktop-light.png",
+            "pixels": [
+              380,
+              377
+            ],
+            "sha256": "4b02393cd44642b187010de3001e1aff25dbf845ead07d5ba6b2202050aabab8"
+          },
+          {
+            "id": "faq",
+            "name": "General",
+            "bounds": [
+              889,
+              1346,
+              1269,
+              1721
+            ],
+            "file": "preview-01/cards/faq/desktop-light.png",
+            "pixels": [
+              380,
+              375
+            ],
+            "sha256": "8d9e9cdadd385d216cb562347658d8e905d4d51f64508577d85ce508323b06b2"
+          },
+          {
+            "id": "payments",
+            "name": "Home",
+            "bounds": [
+              1308,
+              929,
+              1688,
+              1360
+            ],
+            "file": "preview-01/cards/payments/desktop-light.png",
+            "pixels": [
+              380,
+              431
+            ],
+            "sha256": "5d28a7258cfe3291f09e02138968d0285d337194ccde5bcd08e7b3f5b0d03325"
+          },
+          {
+            "id": "front-door",
+            "name": "Front Door",
+            "bounds": [
+              1308,
+              1400,
+              1688,
+              1690
+            ],
+            "file": "preview-01/cards/front-door/desktop-light.png",
+            "pixels": [
+              380,
+              290
+            ],
+            "sha256": "e2185e9c897a33b2c375a1eca5f625aee5f88e766c759e88a347d57980341889"
+          },
+          {
+            "id": "release-catalog",
+            "name": "Stocks",
+            "bounds": [
+              889,
+              1761,
+              1688,
+              2169
+            ],
+            "file": "preview-01/cards/release-catalog/desktop-light.png",
+            "pixels": [
+              799,
+              408
+            ],
+            "sha256": "ed7b98220e8bc86a7d5e08696cb05221095316b0dc7f84284d4cb1c1eee2ef17"
+          },
+          {
+            "id": "account-access",
+            "name": "Account Access",
+            "bounds": [
+              1735,
+              44,
+              2111,
+              416
+            ],
+            "file": "preview-01/cards/account-access/desktop-light.png",
+            "pixels": [
+              376,
+              372
+            ],
+            "sha256": "38b2a8c7c86935d18754f7f6a7297e6d46aa64bb1c48f6d7bbf78c14e49ec919"
+          },
+          {
+            "id": "card-overview",
+            "name": "US$12.94",
+            "bounds": [
+              1735,
+              455,
+              2111,
+              737
+            ],
+            "file": "preview-01/cards/card-overview/desktop-light.png",
+            "pixels": [
+              376,
+              282
+            ],
+            "sha256": "3ad8a0ca7a3a5b568ce02268118a07afefd118f9dc7a38a10ce61629d89af76f"
+          },
+          {
+            "id": "transfer-funds",
+            "name": "Transfer Funds",
+            "bounds": [
+              1735,
+              776,
+              2111,
+              1310
+            ],
+            "file": "preview-01/cards/transfer-funds/desktop-light.png",
+            "pixels": [
+              376,
+              534
+            ],
+            "sha256": "69b8c3a916597ad6cdbef93e4211485499cf9941e8fd1c0fc6d0f5916849f5f8"
+          },
+          {
+            "id": "cover-art",
+            "name": "COVER ART",
+            "bounds": [
+              1735,
+              1349,
+              2111,
+              1854
+            ],
+            "file": "preview-01/cards/cover-art/desktop-light.png",
+            "pixels": [
+              376,
+              505
+            ],
+            "sha256": "425afd880cbac52e1b603605b8acc0894d79c2a40a75c3ea24a7d73205044c50"
+          },
+          {
+            "id": "loading-card",
+            "name": "",
+            "bounds": [
+              1735,
+              1893,
+              2111,
+              2242
+            ],
+            "file": "preview-01/cards/loading-card/desktop-light.png",
+            "pixels": [
+              376,
+              349
+            ],
+            "sha256": "a2fee51055aa189b10d99ab613e7b47aa9381c069949d22e6a8bdfedcc771ae4"
+          },
+          {
+            "id": "receiving-method",
+            "name": "Receiving Method",
+            "bounds": [
+              2158,
+              44,
+              2534,
+              442
+            ],
+            "file": "preview-01/cards/receiving-method/desktop-light.png",
+            "pixels": [
+              376,
+              398
+            ],
+            "sha256": "353a0a3bf9ab2905f6ffe6c012292f1bf5fb26adc446e81901e302679423eeec"
+          },
+          {
+            "id": "power-usage",
+            "name": "Power Usage",
+            "bounds": [
+              2158,
+              481,
+              2534,
+              876
+            ],
+            "file": "preview-01/cards/power-usage/desktop-light.png",
+            "pixels": [
+              376,
+              395
+            ],
+            "sha256": "dbc4eb5b6f459722f73276482b365844953519014ca363546ef35a4d5d8c789d"
+          },
+          {
+            "id": "empty-connect-bank",
+            "name": "Connect Bank",
+            "bounds": [
+              2158,
+              915,
+              2534,
+              1157
+            ],
+            "file": "preview-01/cards/empty-connect-bank/desktop-light.png",
+            "pixels": [
+              376,
+              242
+            ],
+            "sha256": "fe90b35142918c1c96848c59d21b5a382bc006becce623c3e9401cbfa9bb83b7"
+          },
+          {
+            "id": "upcoming-payments",
+            "name": "Upcoming Payments",
+            "bounds": [
+              2158,
+              1196,
+              2534,
+              1905
+            ],
+            "file": "preview-01/cards/upcoming-payments/desktop-light.png",
+            "pixels": [
+              376,
+              709
+            ],
+            "sha256": "770f8ede932536c195d9e1fcb68b76a6ca5c9bbf5075ef5d14776e79a56d9be8"
+          },
+          {
+            "id": "roller-shades",
+            "name": "Living Room",
+            "bounds": [
+              2158,
+              1944,
+              2534,
+              2264
+            ],
+            "file": "preview-01/cards/roller-shades/desktop-light.png",
+            "pixels": [
+              376,
+              320
+            ],
+            "sha256": "c580c0d5b3f52b57aa95c602ca120fc162f785557954964144de8b17b47d64ac"
+          },
+          {
+            "id": "stock-performance",
+            "name": "Stock Performance",
+            "bounds": [
+              2581,
+              44,
+              2956,
+              425
+            ],
+            "file": "preview-01/cards/stock-performance/desktop-light.png",
+            "pixels": [
+              375,
+              381
+            ],
+            "sha256": "8ae9c310cd7eb3f20b22fc59c4f04f217d1323f2b54328687cffac9abe1e58d9"
+          },
+          {
+            "id": "empty-explore-catalog",
+            "name": "Explore Catalog",
+            "bounds": [
+              2581,
+              465,
+              2956,
+              707
+            ],
+            "file": "preview-01/cards/empty-explore-catalog/desktop-light.png",
+            "pixels": [
+              375,
+              242
+            ],
+            "sha256": "f6d34ea09655f6feb20354daccdf2febf3820775221e98a96751bc8a32a69126"
+          },
+          {
+            "id": "new-milestone",
+            "name": "Set a new milestone",
+            "bounds": [
+              2581,
+              746,
+              2956,
+              1094
+            ],
+            "file": "preview-01/cards/new-milestone/desktop-light.png",
+            "pixels": [
+              375,
+              348
+            ],
+            "sha256": "2501db68203e2f1131ad8bbb283ec0824221e03a68d05284415a3c564c996ce8"
+          },
+          {
+            "id": "social-links",
+            "name": "Social Links",
+            "bounds": [
+              2581,
+              1133,
+              2956,
+              1545
+            ],
+            "file": "preview-01/cards/social-links/desktop-light.png",
+            "pixels": [
+              375,
+              412
+            ],
+            "sha256": "680b42378dc767a8bf3c3e829701c88a22b2273f264a57be2aa762e5ccffc814"
+          },
+          {
+            "id": "notification-settings",
+            "name": "Notifications",
+            "bounds": [
+              2581,
+              1584,
+              2956,
+              1989
+            ],
+            "file": "preview-01/cards/notification-settings/desktop-light.png",
+            "pixels": [
+              375,
+              405
+            ],
+            "sha256": "4243d0d715aaa9b38de35044a8272cba1afa07c94ed7766bebe446b1f9cdf13e"
+          }
+        ],
+        "full": {
+          "file": "preview-01/full-desktop-light.png",
+          "pixels": [
+            3000,
+            2308
+          ],
+          "sha256": "96f40b725870eacdd34d57c3ceef6b8895f0187e66868f7f62a6cdf5e70479ca"
+        },
+        "scroll": {
+          "x": [
+            0,
+            1144,
+            1824
+          ],
+          "y": [
+            0,
+            874,
+            1402
+          ],
+          "coveredPixels": 6924000
+        },
+        "images": []
+      },
+      "desktop-dark": {
+        "url": "https://ui.shadcn.com/create?base=base&preset=b0",
+        "iframe": "https://ui.shadcn.com/preview/base/preview-02?preset=b0&style=nova",
+        "viewport": [
+          1176,
+          906
+        ],
+        "cards": [
+          {
+            "id": "contribution-history",
+            "name": "Contribution History",
+            "bounds": [
+              44,
+              44,
+              419,
+              515
+            ],
+            "file": "preview-01/cards/contribution-history/desktop-dark.png",
+            "pixels": [
+              375,
+              471
+            ],
+            "sha256": "86d060cfd88f23f7978adbef1460267e673826b53f053c8be9d7c80a2c206510"
+          },
+          {
+            "id": "empty-distribute-track",
+            "name": "Distribute Track",
+            "bounds": [
+              44,
+              555,
+              419,
+              797
+            ],
+            "file": "preview-01/cards/empty-distribute-track/desktop-dark.png",
+            "pixels": [
+              375,
+              242
+            ],
+            "sha256": "c79fc8f92720e862633d7bde48313122f8c7ea82cb41f4ecb1d418d2d897cedb"
+          },
+          {
+            "id": "qr-connect",
+            "name": "Scan to connect your mobile device",
+            "bounds": [
+              44,
+              836,
+              419,
+              1234
+            ],
+            "file": "preview-01/cards/qr-connect/desktop-dark.png",
+            "pixels": [
+              375,
+              398
+            ],
+            "sha256": "9bfecb7882fe65405d2f185c9ffae2562b56b2d82045c5b4cd6a1365165df0e4"
+          },
+          {
+            "id": "dividend-income",
+            "name": "Q2 Dividend Income",
+            "bounds": [
+              44,
+              1273,
+              419,
+              1701
+            ],
+            "file": "preview-01/cards/dividend-income/desktop-dark.png",
+            "pixels": [
+              375,
+              428
+            ],
+            "sha256": "54808b9a76f4b35890ecda0e4cc8c8028e2a34aeab742ea32178740e1aab6b0b"
+          },
+          {
+            "id": "index-investing",
+            "name": "Dollar-Cost Averaging",
+            "bounds": [
+              44,
+              1740,
+              419,
+              1983
+            ],
+            "file": "preview-01/cards/index-investing/desktop-dark.png",
+            "pixels": [
+              375,
+              243
+            ],
+            "sha256": "1ebc861039e88fa39626565134347ffa5918a08d7460afbb4ff3b9f894aba032"
+          },
+          {
+            "id": "syncing-state",
+            "name": "Syncing your accounts",
+            "bounds": [
+              44,
+              2023,
+              419,
+              2257
+            ],
+            "file": "preview-01/cards/syncing-state/desktop-dark.png",
+            "pixels": [
+              375,
+              234
+            ],
+            "sha256": "5f1c95e9480acb510a14b0500b13fa0692da6a19420193fd00c2f28dbee6871a"
+          },
+          {
+            "id": "payout-threshold",
+            "name": "Payout Threshold",
+            "bounds": [
+              466,
+              44,
+              842,
+              512
+            ],
+            "file": "preview-01/cards/payout-threshold/desktop-dark.png",
+            "pixels": [
+              376,
+              468
+            ],
+            "sha256": "be61582e3f2f2dc3a6f1b2fa10a5809acc6d4571aa1e27165f4a6fa7a23feb41"
+          },
+          {
+            "id": "claimable-balance",
+            "name": "$0.00",
+            "bounds": [
+              466,
+              552,
+              842,
+              926
+            ],
+            "file": "preview-01/cards/claimable-balance/desktop-dark.png",
+            "pixels": [
+              376,
+              374
+            ],
+            "sha256": "8fb0b5efcb38c6d10769226a5635634da646b1477ec48233912673375958033c"
+          },
+          {
+            "id": "preferences",
+            "name": "Preferences",
+            "bounds": [
+              466,
+              966,
+              842,
+              1371
+            ],
+            "file": "preview-01/cards/preferences/desktop-dark.png",
+            "pixels": [
+              376,
+              405
+            ],
+            "sha256": "fae324faa0b752a7c2ccd454ff991c465c3b9cd53fa01e75ad6b10d780c4fb5d"
+          },
+          {
+            "id": "savings-progress",
+            "name": "$24,00080% of $30,000",
+            "bounds": [
+              466,
+              1411,
+              842,
+              1830
+            ],
+            "file": "preview-01/cards/savings-progress/desktop-dark.png",
+            "pixels": [
+              376,
+              419
+            ],
+            "sha256": "82222656d44364c0cfff60328c85c8e2ad9b7cab9a2543975fc42022f11ac5e9"
+          },
+          {
+            "id": "kitchen-island",
+            "name": "Kitchen Island",
+            "bounds": [
+              466,
+              1870,
+              842,
+              2207
+            ],
+            "file": "preview-01/cards/kitchen-island/desktop-dark.png",
+            "pixels": [
+              376,
+              337
+            ],
+            "sha256": "d1684308e2eeb4a70c35fc7f18782482d81a2c5ec39abc64c6ff03ca2d185867"
+          },
+          {
+            "id": "savings-targets",
+            "name": "Savings Targets",
+            "bounds": [
+              889,
+              44,
+              1688,
+              471
+            ],
+            "file": "preview-01/cards/savings-targets/desktop-dark.png",
+            "pixels": [
+              799,
+              427
+            ],
+            "sha256": "3382567e9b1f5e15dc839d4d82c85349228b2a5736f82f7a26fa36dd68fc6c3c"
+          },
+          {
+            "id": "recent-transactions",
+            "name": "Recent Transactions",
+            "bounds": [
+              889,
+              511,
+              1688,
+              889
+            ],
+            "file": "preview-01/cards/recent-transactions/desktop-dark.png",
+            "pixels": [
+              799,
+              378
+            ],
+            "sha256": "52d8eca891552cac0d84f4a450c368e12a261f9334a3388a53d5f5e38652d51a"
+          },
+          {
+            "id": "sidebar-nav",
+            "name": "Overview",
+            "bounds": [
+              889,
+              929,
+              1269,
+              1306
+            ],
+            "file": "preview-01/cards/sidebar-nav/desktop-dark.png",
+            "pixels": [
+              380,
+              377
+            ],
+            "sha256": "675eddb3c1514ca9913721e60c93aa01c20b438f70330785b8c9d850cb2357c2"
+          },
+          {
+            "id": "faq",
+            "name": "General",
+            "bounds": [
+              889,
+              1346,
+              1269,
+              1721
+            ],
+            "file": "preview-01/cards/faq/desktop-dark.png",
+            "pixels": [
+              380,
+              375
+            ],
+            "sha256": "89d10e7685daa1adcb2c57a793df87650e4d8f12f09e06d9800ce6675b62e6f6"
+          },
+          {
+            "id": "payments",
+            "name": "Home",
+            "bounds": [
+              1308,
+              929,
+              1688,
+              1360
+            ],
+            "file": "preview-01/cards/payments/desktop-dark.png",
+            "pixels": [
+              380,
+              431
+            ],
+            "sha256": "f7c8b02057ee70e3a3fb1008b777fe65a8ce7111af394658201f1d3423646671"
+          },
+          {
+            "id": "front-door",
+            "name": "Front Door",
+            "bounds": [
+              1308,
+              1400,
+              1688,
+              1690
+            ],
+            "file": "preview-01/cards/front-door/desktop-dark.png",
+            "pixels": [
+              380,
+              290
+            ],
+            "sha256": "d297b38c3068ce4db59f75ecd0b1fa5ee3e524b9d5eb982b67b9ea549c2c293d"
+          },
+          {
+            "id": "release-catalog",
+            "name": "Stocks",
+            "bounds": [
+              889,
+              1761,
+              1688,
+              2169
+            ],
+            "file": "preview-01/cards/release-catalog/desktop-dark.png",
+            "pixels": [
+              799,
+              408
+            ],
+            "sha256": "491197761383376912f9e326e42811bb78aecb33395741462c49bf3e01d91b21"
+          },
+          {
+            "id": "account-access",
+            "name": "Account Access",
+            "bounds": [
+              1735,
+              44,
+              2111,
+              416
+            ],
+            "file": "preview-01/cards/account-access/desktop-dark.png",
+            "pixels": [
+              376,
+              372
+            ],
+            "sha256": "9d584d66cde0987ed303dfe2a2df5a44b99e01b78b4a4d1c29f3356efaca6b19"
+          },
+          {
+            "id": "card-overview",
+            "name": "US$12.94",
+            "bounds": [
+              1735,
+              455,
+              2111,
+              737
+            ],
+            "file": "preview-01/cards/card-overview/desktop-dark.png",
+            "pixels": [
+              376,
+              282
+            ],
+            "sha256": "3927dde822875820bd8f3ed235cbdf2f852aeee47b4708b69131b355b40f6527"
+          },
+          {
+            "id": "transfer-funds",
+            "name": "Transfer Funds",
+            "bounds": [
+              1735,
+              776,
+              2111,
+              1310
+            ],
+            "file": "preview-01/cards/transfer-funds/desktop-dark.png",
+            "pixels": [
+              376,
+              534
+            ],
+            "sha256": "1ad6f12aeaa8af27c832c98b6404b272befa5a14f1e99a59eda5b743ad0577ec"
+          },
+          {
+            "id": "cover-art",
+            "name": "COVER ART",
+            "bounds": [
+              1735,
+              1349,
+              2111,
+              1854
+            ],
+            "file": "preview-01/cards/cover-art/desktop-dark.png",
+            "pixels": [
+              376,
+              505
+            ],
+            "sha256": "b730be6104d3d58e002cd9cdec2356682e4e012397625704b5023fac4cac54ec"
+          },
+          {
+            "id": "loading-card",
+            "name": "",
+            "bounds": [
+              1735,
+              1893,
+              2111,
+              2242
+            ],
+            "file": "preview-01/cards/loading-card/desktop-dark.png",
+            "pixels": [
+              376,
+              349
+            ],
+            "sha256": "78c9d3214aedc3cfe298c0100ae2e012475f0433a8af0d7b46e0b42fad4b34a2"
+          },
+          {
+            "id": "receiving-method",
+            "name": "Receiving Method",
+            "bounds": [
+              2158,
+              44,
+              2534,
+              442
+            ],
+            "file": "preview-01/cards/receiving-method/desktop-dark.png",
+            "pixels": [
+              376,
+              398
+            ],
+            "sha256": "a6ef25ced5541a9ef5ffe2f3af9b87090726ea96316f47a168b4c957628486f7"
+          },
+          {
+            "id": "power-usage",
+            "name": "Power Usage",
+            "bounds": [
+              2158,
+              481,
+              2534,
+              876
+            ],
+            "file": "preview-01/cards/power-usage/desktop-dark.png",
+            "pixels": [
+              376,
+              395
+            ],
+            "sha256": "85c8433cdc0fcd88932c5929f3e3134a9f5e2708f2f7e162fd8eb724939f4e10"
+          },
+          {
+            "id": "empty-connect-bank",
+            "name": "Connect Bank",
+            "bounds": [
+              2158,
+              915,
+              2534,
+              1157
+            ],
+            "file": "preview-01/cards/empty-connect-bank/desktop-dark.png",
+            "pixels": [
+              376,
+              242
+            ],
+            "sha256": "e9a1e5f9bfb6b7f7d7736818a725f1d85b018d29709b064fbf28f03b62ed0022"
+          },
+          {
+            "id": "upcoming-payments",
+            "name": "Upcoming Payments",
+            "bounds": [
+              2158,
+              1196,
+              2534,
+              1905
+            ],
+            "file": "preview-01/cards/upcoming-payments/desktop-dark.png",
+            "pixels": [
+              376,
+              709
+            ],
+            "sha256": "6e2f5c595dcf6acbe4cb1d665a40da7c0cff3b809d8263b933ec5719175dfefb"
+          },
+          {
+            "id": "roller-shades",
+            "name": "Living Room",
+            "bounds": [
+              2158,
+              1944,
+              2534,
+              2264
+            ],
+            "file": "preview-01/cards/roller-shades/desktop-dark.png",
+            "pixels": [
+              376,
+              320
+            ],
+            "sha256": "14e449a94b7cf943ce5e04c08f51ce44ea395be537d2a86d90b5d33365734d54"
+          },
+          {
+            "id": "stock-performance",
+            "name": "Stock Performance",
+            "bounds": [
+              2581,
+              44,
+              2956,
+              425
+            ],
+            "file": "preview-01/cards/stock-performance/desktop-dark.png",
+            "pixels": [
+              375,
+              381
+            ],
+            "sha256": "9fe55ff3c983489eb4775504d2f9d401e3e3cc8e718590867320c8e7d275b774"
+          },
+          {
+            "id": "empty-explore-catalog",
+            "name": "Explore Catalog",
+            "bounds": [
+              2581,
+              465,
+              2956,
+              707
+            ],
+            "file": "preview-01/cards/empty-explore-catalog/desktop-dark.png",
+            "pixels": [
+              375,
+              242
+            ],
+            "sha256": "eda49f0952320f72c85b9e5dfbf2807e1783dd5382d81cc5ed0b507bde27ed90"
+          },
+          {
+            "id": "new-milestone",
+            "name": "Set a new milestone",
+            "bounds": [
+              2581,
+              746,
+              2956,
+              1094
+            ],
+            "file": "preview-01/cards/new-milestone/desktop-dark.png",
+            "pixels": [
+              375,
+              348
+            ],
+            "sha256": "a1060c35b5362e5c431dfc103ff2858bb1451e38173466adb92832bea0c829a8"
+          },
+          {
+            "id": "social-links",
+            "name": "Social Links",
+            "bounds": [
+              2581,
+              1133,
+              2956,
+              1545
+            ],
+            "file": "preview-01/cards/social-links/desktop-dark.png",
+            "pixels": [
+              375,
+              412
+            ],
+            "sha256": "d0aacaf1ec24fe28f80054025ffbc08f1cd87b847f016555e4961009bbb71113"
+          },
+          {
+            "id": "notification-settings",
+            "name": "Notifications",
+            "bounds": [
+              2581,
+              1584,
+              2956,
+              1989
+            ],
+            "file": "preview-01/cards/notification-settings/desktop-dark.png",
+            "pixels": [
+              375,
+              405
+            ],
+            "sha256": "e024d70d7b545533cc3dd908e67792a0b7c024c234919083c3d9a6df08fc81ed"
+          }
+        ],
+        "full": {
+          "file": "preview-01/full-desktop-dark.png",
+          "pixels": [
+            3000,
+            2308
+          ],
+          "sha256": "19522a40e01bc104584aea90255b7d0e7a4777f9370510841732469eae8fcde5"
+        },
+        "scroll": {
+          "x": [
+            0,
+            1144,
+            1824
+          ],
+          "y": [
+            0,
+            874,
+            1402
+          ],
+          "coveredPixels": 6924000
+        },
+        "images": []
+      },
+      "phone-light": {
+        "url": "https://ui.shadcn.com/create?base=base&preset=b0",
+        "iframe": "https://ui.shadcn.com/preview/base/preview-02?preset=b0&style=nova",
+        "viewport": [
+          358,
+          601
+        ],
+        "cards": [
+          {
+            "id": "contribution-history",
+            "name": "Contribution History",
+            "bounds": [
+              20,
+              20,
+              337,
+              599
+            ],
+            "file": "preview-01/cards/contribution-history/phone-light.png",
+            "pixels": [
+              317,
+              579
+            ],
+            "sha256": "20f4098f8ebbd19cd07d4c48a4d5ed3879d7c0a050314a52db89f4f2dbd00861"
+          },
+          {
+            "id": "empty-distribute-track",
+            "name": "Distribute Track",
+            "bounds": [
+              20,
+              615,
+              337,
+              880
+            ],
+            "file": "preview-01/cards/empty-distribute-track/phone-light.png",
+            "pixels": [
+              317,
+              265
+            ],
+            "sha256": "66009749775d71bd72fbdd934774000d66558e810dd1ad8b9c5e841fd271c7a5"
+          },
+          {
+            "id": "qr-connect",
+            "name": "Scan to connect your mobile device",
+            "bounds": [
+              20,
+              895,
+              337,
+              1293
+            ],
+            "file": "preview-01/cards/qr-connect/phone-light.png",
+            "pixels": [
+              317,
+              398
+            ],
+            "sha256": "5c6e5bde0c0b9666e6f9063c6dd01528860b339fdfb4e3b2650dd68ad951d4be"
+          },
+          {
+            "id": "dividend-income",
+            "name": "Q2 Dividend Income",
+            "bounds": [
+              20,
+              1308,
+              337,
+              1736
+            ],
+            "file": "preview-01/cards/dividend-income/phone-light.png",
+            "pixels": [
+              317,
+              428
+            ],
+            "sha256": "0fc21ea22b48fee8022bd548d6f0caee2d707d7791f816637c892af827156cac"
+          },
+          {
+            "id": "index-investing",
+            "name": "Dollar-Cost Averaging",
+            "bounds": [
+              20,
+              1751,
+              337,
+              2017
+            ],
+            "file": "preview-01/cards/index-investing/phone-light.png",
+            "pixels": [
+              317,
+              266
+            ],
+            "sha256": "72110ef470b8d50d9dba463b95002590028a6ccfcdc3559de606610203390478"
+          },
+          {
+            "id": "syncing-state",
+            "name": "Syncing your accounts",
+            "bounds": [
+              20,
+              2032,
+              337,
+              2266
+            ],
+            "file": "preview-01/cards/syncing-state/phone-light.png",
+            "pixels": [
+              317,
+              234
+            ],
+            "sha256": "0450b9dd1a5cc2e08d6d890280148d79e88bb19a365d9338db84d7713978d0c4"
+          },
+          {
+            "id": "payout-threshold",
+            "name": "Payout Threshold",
+            "bounds": [
+              360,
+              20,
+              678,
+              488
+            ],
+            "file": "preview-01/cards/payout-threshold/phone-light.png",
+            "pixels": [
+              318,
+              468
+            ],
+            "sha256": "7e2dae9094f7350b40ecb9b2e6b6507b225f04f3a0598375973131f497502aa5"
+          },
+          {
+            "id": "claimable-balance",
+            "name": "$0.00",
+            "bounds": [
+              360,
+              504,
+              678,
+              898
+            ],
+            "file": "preview-01/cards/claimable-balance/phone-light.png",
+            "pixels": [
+              318,
+              394
+            ],
+            "sha256": "25bd3a35003c40c883108319a19e9bf9b27775bf6ade1b41ca012eafe7ecac7a"
+          },
+          {
+            "id": "preferences",
+            "name": "Preferences",
+            "bounds": [
+              360,
+              914,
+              678,
+              1319
+            ],
+            "file": "preview-01/cards/preferences/phone-light.png",
+            "pixels": [
+              318,
+              405
+            ],
+            "sha256": "ab2a60b02fb6a05f3fe1c9f73ea5aec24ddb8320e3ffdf080b66df8b1b65715f"
+          },
+          {
+            "id": "savings-progress",
+            "name": "$24,00080% of $30,000",
+            "bounds": [
+              360,
+              1335,
+              678,
+              1754
+            ],
+            "file": "preview-01/cards/savings-progress/phone-light.png",
+            "pixels": [
+              318,
+              419
+            ],
+            "sha256": "3a588de52ad4cf6cc2c3112bd08f78be35c56990894f9cd1e3e965c746e1061e"
+          },
+          {
+            "id": "kitchen-island",
+            "name": "Kitchen Island",
+            "bounds": [
+              360,
+              1770,
+              678,
+              2143
+            ],
+            "file": "preview-01/cards/kitchen-island/phone-light.png",
+            "pixels": [
+              318,
+              373
+            ],
+            "sha256": "973e63c0ceea41efc36851e17ee4ca861c1cf6efa293cb6a8caa54cc22e41c25"
+          },
+          {
+            "id": "savings-targets",
+            "name": "Savings Targets",
+            "bounds": [
+              701,
+              20,
+              1359,
+              447
+            ],
+            "file": "preview-01/cards/savings-targets/phone-light.png",
+            "pixels": [
+              658,
+              427
+            ],
+            "sha256": "7312a46e362f9af3fa5bc55e4af5c02f9df337af6338781a029a91c729d9d823"
+          },
+          {
+            "id": "recent-transactions",
+            "name": "Recent Transactions",
+            "bounds": [
+              701,
+              463,
+              1359,
+              841
+            ],
+            "file": "preview-01/cards/recent-transactions/phone-light.png",
+            "pixels": [
+              658,
+              378
+            ],
+            "sha256": "1c84797ca55884351026029fdc4d56723049b855260f34ce59c1aa8d7e819996"
+          },
+          {
+            "id": "sidebar-nav",
+            "name": "Overview",
+            "bounds": [
+              701,
+              857,
+              1022,
+              1234
+            ],
+            "file": "preview-01/cards/sidebar-nav/phone-light.png",
+            "pixels": [
+              321,
+              377
+            ],
+            "sha256": "230a9bccde61ecfbd5b53d80b8befefbd4bfc69ef6ad513a63d4296056555da8"
+          },
+          {
+            "id": "faq",
+            "name": "General",
+            "bounds": [
+              701,
+              1250,
+              1022,
+              1685
+            ],
+            "file": "preview-01/cards/faq/phone-light.png",
+            "pixels": [
+              321,
+              435
+            ],
+            "sha256": "8d333f28d9293afe88fdc6f9132659777fee511d10fb2a3c2ae78ab36522e4b1"
+          },
+          {
+            "id": "payments",
+            "name": "Home",
+            "bounds": [
+              1037,
+              857,
+              1359,
+              1330
+            ],
+            "file": "preview-01/cards/payments/phone-light.png",
+            "pixels": [
+              322,
+              473
+            ],
+            "sha256": "b283be9c051a0bf50da93fbeb123626099481144c05e1b51bfc95251edeab032"
+          },
+          {
+            "id": "front-door",
+            "name": "Front Door",
+            "bounds": [
+              1037,
+              1346,
+              1359,
+              1603
+            ],
+            "file": "preview-01/cards/front-door/phone-light.png",
+            "pixels": [
+              322,
+              257
+            ],
+            "sha256": "9d3d6e7cb1bab6a760f08766b930b4313434256abce214397ec8a527b7ebef91"
+          },
+          {
+            "id": "release-catalog",
+            "name": "Stocks",
+            "bounds": [
+              701,
+              1701,
+              1359,
+              2109
+            ],
+            "file": "preview-01/cards/release-catalog/phone-light.png",
+            "pixels": [
+              658,
+              408
+            ],
+            "sha256": "b82d918eacec78a4544ba0656cd94f4ba34618fa449ece4fd54c09dece64864e"
+          },
+          {
+            "id": "account-access",
+            "name": "Account Access",
+            "bounds": [
+              1382,
+              20,
+              1699,
+              412
+            ],
+            "file": "preview-01/cards/account-access/phone-light.png",
+            "pixels": [
+              317,
+              392
+            ],
+            "sha256": "e27054ebfba89d1accd7b005ad182f89108bef67648e7b01807ce1a42c662693"
+          },
+          {
+            "id": "card-overview",
+            "name": "US$12.94",
+            "bounds": [
+              1382,
+              427,
+              1699,
+              709
+            ],
+            "file": "preview-01/cards/card-overview/phone-light.png",
+            "pixels": [
+              317,
+              282
+            ],
+            "sha256": "c3583761e8ad2d7070c2893b0e6843d3a5b9340a37b1c5cbbf8bf14a6d0bcad2"
+          },
+          {
+            "id": "transfer-funds",
+            "name": "Transfer Funds",
+            "bounds": [
+              1382,
+              724,
+              1699,
+              1258
+            ],
+            "file": "preview-01/cards/transfer-funds/phone-light.png",
+            "pixels": [
+              317,
+              534
+            ],
+            "sha256": "e8a2f7c5340548a1335a615676f2182f0e6af19f15d4ae2fbe34950fc5a624ee"
+          },
+          {
+            "id": "cover-art",
+            "name": "COVER ART",
+            "bounds": [
+              1382,
+              1273,
+              1699,
+              1719
+            ],
+            "file": "preview-01/cards/cover-art/phone-light.png",
+            "pixels": [
+              317,
+              446
+            ],
+            "sha256": "df72d74bca26b326d43085d28304dd424872550c4b4ce554f1b65ffb4707b67f"
+          },
+          {
+            "id": "loading-card",
+            "name": "",
+            "bounds": [
+              1382,
+              1734,
+              1699,
+              2083
+            ],
+            "file": "preview-01/cards/loading-card/phone-light.png",
+            "pixels": [
+              317,
+              349
+            ],
+            "sha256": "748cc656ab26e35fc230b693d5d5294d27230a751a2241bb1bea6e133fe81dbb"
+          },
+          {
+            "id": "receiving-method",
+            "name": "Receiving Method",
+            "bounds": [
+              1722,
+              20,
+              2040,
+              494
+            ],
+            "file": "preview-01/cards/receiving-method/phone-light.png",
+            "pixels": [
+              318,
+              474
+            ],
+            "sha256": "47ef2975fc2fedd09b8db20eab9649fab2f4cba7d3f83c8bf44094ed2f269e09"
+          },
+          {
+            "id": "power-usage",
+            "name": "Power Usage",
+            "bounds": [
+              1722,
+              509,
+              2040,
+              904
+            ],
+            "file": "preview-01/cards/power-usage/phone-light.png",
+            "pixels": [
+              318,
+              395
+            ],
+            "sha256": "4cb6df5250a3e806c942071672fb422f0ed5e1fc74f3e5716654be7c7d409798"
+          },
+          {
+            "id": "empty-connect-bank",
+            "name": "Connect Bank",
+            "bounds": [
+              1722,
+              919,
+              2040,
+              1184
+            ],
+            "file": "preview-01/cards/empty-connect-bank/phone-light.png",
+            "pixels": [
+              318,
+              265
+            ],
+            "sha256": "33510b6121e1a1e425ff0cecfe8776a1c2592825b63fbe6494eaef099cd872e1"
+          },
+          {
+            "id": "upcoming-payments",
+            "name": "Upcoming Payments",
+            "bounds": [
+              1722,
+              1199,
+              2040,
+              1859
+            ],
+            "file": "preview-01/cards/upcoming-payments/phone-light.png",
+            "pixels": [
+              318,
+              660
+            ],
+            "sha256": "dacddd4cddec387d5b88137e026e5a8a4ef438ad347575c24c6928d11298b630"
+          },
+          {
+            "id": "roller-shades",
+            "name": "Living Room",
+            "bounds": [
+              1722,
+              1874,
+              2040,
+              2194
+            ],
+            "file": "preview-01/cards/roller-shades/phone-light.png",
+            "pixels": [
+              318,
+              320
+            ],
+            "sha256": "34b8e3cc64500628d4ac59c1ffd87770308dfb6d7859278418ef9115e53e393c"
+          },
+          {
+            "id": "stock-performance",
+            "name": "Stock Performance",
+            "bounds": [
+              2063,
+              20,
+              2380,
+              401
+            ],
+            "file": "preview-01/cards/stock-performance/phone-light.png",
+            "pixels": [
+              317,
+              381
+            ],
+            "sha256": "2d381c384d086b15f3f5641191efc24cf7a0dd5392859dfab518d20ad07ac704"
+          },
+          {
+            "id": "empty-explore-catalog",
+            "name": "Explore Catalog",
+            "bounds": [
+              2063,
+              417,
+              2380,
+              659
+            ],
+            "file": "preview-01/cards/empty-explore-catalog/phone-light.png",
+            "pixels": [
+              317,
+              242
+            ],
+            "sha256": "86e6d7769d029324deb27ff2cfd47fba148aa19194708ac1672398748ab58f19"
+          },
+          {
+            "id": "new-milestone",
+            "name": "Set a new milestone",
+            "bounds": [
+              2063,
+              674,
+              2380,
+              1022
+            ],
+            "file": "preview-01/cards/new-milestone/phone-light.png",
+            "pixels": [
+              317,
+              348
+            ],
+            "sha256": "4abbfe3a23a8cac1a18cd43e1072ea72bed12461938b9bd351127e3e5d0abef5"
+          },
+          {
+            "id": "social-links",
+            "name": "Social Links",
+            "bounds": [
+              2063,
+              1037,
+              2380,
+              1449
+            ],
+            "file": "preview-01/cards/social-links/phone-light.png",
+            "pixels": [
+              317,
+              412
+            ],
+            "sha256": "e8fca6322f1637508d3056b735b4f0a31b7f39add0653554962a1c1eba7e620c"
+          },
+          {
+            "id": "notification-settings",
+            "name": "Notifications",
+            "bounds": [
+              2063,
+              1464,
+              2380,
+              1931
+            ],
+            "file": "preview-01/cards/notification-settings/phone-light.png",
+            "pixels": [
+              317,
+              467
+            ],
+            "sha256": "7523d9a5535849e38c158170100458d1a226815e8212e3a0aa0e64dc5e80a2aa"
+          }
+        ],
+        "full": {
+          "file": "preview-01/full-phone-light.png",
+          "pixels": [
+            2400,
+            2286
+          ],
+          "sha256": "3541c501e326aedcd0f0e903621012a3d4653d661a9fc11bd7543eed25efee26"
+        },
+        "scroll": {
+          "x": [
+            0,
+            326,
+            652,
+            978,
+            1304,
+            1630,
+            1956,
+            2042
+          ],
+          "y": [
+            0,
+            569,
+            1138,
+            1685
+          ],
+          "coveredPixels": 5486400
+        },
+        "images": []
+      },
+      "phone-dark": {
+        "url": "https://ui.shadcn.com/create?base=base&preset=b0",
+        "iframe": "https://ui.shadcn.com/preview/base/preview-02?preset=b0&style=nova",
+        "viewport": [
+          358,
+          601
+        ],
+        "cards": [
+          {
+            "id": "contribution-history",
+            "name": "Contribution History",
+            "bounds": [
+              20,
+              20,
+              337,
+              599
+            ],
+            "file": "preview-01/cards/contribution-history/phone-dark.png",
+            "pixels": [
+              317,
+              579
+            ],
+            "sha256": "d1bb027fd5910a04944ed5eb5fdebe0c6e5d3a5f88ace08819baa9c80d706c7f"
+          },
+          {
+            "id": "empty-distribute-track",
+            "name": "Distribute Track",
+            "bounds": [
+              20,
+              615,
+              337,
+              880
+            ],
+            "file": "preview-01/cards/empty-distribute-track/phone-dark.png",
+            "pixels": [
+              317,
+              265
+            ],
+            "sha256": "189bf3763dec752dd98013eb9d852a6b60f84607444d0121dad9fc528df4ee8a"
+          },
+          {
+            "id": "qr-connect",
+            "name": "Scan to connect your mobile device",
+            "bounds": [
+              20,
+              895,
+              337,
+              1293
+            ],
+            "file": "preview-01/cards/qr-connect/phone-dark.png",
+            "pixels": [
+              317,
+              398
+            ],
+            "sha256": "34f66de90eaf84a738eba9be5a1ef339eebe9169b0ce68aadcefdc2f60e158c6"
+          },
+          {
+            "id": "dividend-income",
+            "name": "Q2 Dividend Income",
+            "bounds": [
+              20,
+              1308,
+              337,
+              1736
+            ],
+            "file": "preview-01/cards/dividend-income/phone-dark.png",
+            "pixels": [
+              317,
+              428
+            ],
+            "sha256": "72e065ff6d44c668b96a54a6e56215dba8c193fa474faaf24629434ad0db4073"
+          },
+          {
+            "id": "index-investing",
+            "name": "Dollar-Cost Averaging",
+            "bounds": [
+              20,
+              1751,
+              337,
+              2017
+            ],
+            "file": "preview-01/cards/index-investing/phone-dark.png",
+            "pixels": [
+              317,
+              266
+            ],
+            "sha256": "e0f16edc564f478b8bf9aec11a0dbcc5f55af77d53bd84629c503886a35aa4b9"
+          },
+          {
+            "id": "syncing-state",
+            "name": "Syncing your accounts",
+            "bounds": [
+              20,
+              2032,
+              337,
+              2266
+            ],
+            "file": "preview-01/cards/syncing-state/phone-dark.png",
+            "pixels": [
+              317,
+              234
+            ],
+            "sha256": "76f984825e744ea282dd29a11bb6fa14eadb912bada6ed7e765e5ce59357d0f3"
+          },
+          {
+            "id": "payout-threshold",
+            "name": "Payout Threshold",
+            "bounds": [
+              360,
+              20,
+              678,
+              488
+            ],
+            "file": "preview-01/cards/payout-threshold/phone-dark.png",
+            "pixels": [
+              318,
+              468
+            ],
+            "sha256": "c582084203cded79f8c965b099f7465aac5b0270d5f338b406cd161fe9990fbd"
+          },
+          {
+            "id": "claimable-balance",
+            "name": "$0.00",
+            "bounds": [
+              360,
+              504,
+              678,
+              898
+            ],
+            "file": "preview-01/cards/claimable-balance/phone-dark.png",
+            "pixels": [
+              318,
+              394
+            ],
+            "sha256": "492931614e9950ea3d6d5a742c0204f38ecbf968ad03e698b54af4d9c8c4d7f5"
+          },
+          {
+            "id": "preferences",
+            "name": "Preferences",
+            "bounds": [
+              360,
+              914,
+              678,
+              1319
+            ],
+            "file": "preview-01/cards/preferences/phone-dark.png",
+            "pixels": [
+              318,
+              405
+            ],
+            "sha256": "b222c3b58abb8a3c0bdbab93d576f4d32e137e051b8930a30710dfca83a72154"
+          },
+          {
+            "id": "savings-progress",
+            "name": "$24,00080% of $30,000",
+            "bounds": [
+              360,
+              1335,
+              678,
+              1754
+            ],
+            "file": "preview-01/cards/savings-progress/phone-dark.png",
+            "pixels": [
+              318,
+              419
+            ],
+            "sha256": "be549541759d1a63aab26f4a85545b5d21461c185eb11702d931f0f6155dba55"
+          },
+          {
+            "id": "kitchen-island",
+            "name": "Kitchen Island",
+            "bounds": [
+              360,
+              1770,
+              678,
+              2143
+            ],
+            "file": "preview-01/cards/kitchen-island/phone-dark.png",
+            "pixels": [
+              318,
+              373
+            ],
+            "sha256": "f6fd367b62bad8a1b772520bf993c9400e9ad023296c25d37b6d19addcaa3471"
+          },
+          {
+            "id": "savings-targets",
+            "name": "Savings Targets",
+            "bounds": [
+              701,
+              20,
+              1359,
+              447
+            ],
+            "file": "preview-01/cards/savings-targets/phone-dark.png",
+            "pixels": [
+              658,
+              427
+            ],
+            "sha256": "b40ae12fe32b9ea3e958e8d30862feec976593b2505ef42c8adeaebd0fe4c20a"
+          },
+          {
+            "id": "recent-transactions",
+            "name": "Recent Transactions",
+            "bounds": [
+              701,
+              463,
+              1359,
+              841
+            ],
+            "file": "preview-01/cards/recent-transactions/phone-dark.png",
+            "pixels": [
+              658,
+              378
+            ],
+            "sha256": "038cb6ebd74c11df1a624a1bec458dd37b149e1e563ddedef186751f864546c3"
+          },
+          {
+            "id": "sidebar-nav",
+            "name": "Overview",
+            "bounds": [
+              701,
+              857,
+              1022,
+              1234
+            ],
+            "file": "preview-01/cards/sidebar-nav/phone-dark.png",
+            "pixels": [
+              321,
+              377
+            ],
+            "sha256": "1261a32ade0faf52833126fe87111fb32941664ced25be9c9e26e6fcde892370"
+          },
+          {
+            "id": "faq",
+            "name": "General",
+            "bounds": [
+              701,
+              1250,
+              1022,
+              1685
+            ],
+            "file": "preview-01/cards/faq/phone-dark.png",
+            "pixels": [
+              321,
+              435
+            ],
+            "sha256": "54412a5dea94245af9cd0b744cf353142702d349867b07c5967576fe60034d58"
+          },
+          {
+            "id": "payments",
+            "name": "Home",
+            "bounds": [
+              1037,
+              857,
+              1359,
+              1330
+            ],
+            "file": "preview-01/cards/payments/phone-dark.png",
+            "pixels": [
+              322,
+              473
+            ],
+            "sha256": "0a6112c595e6e4c7ade7185600e491b60a76c3a216d1762bf5eb5162fee9ad18"
+          },
+          {
+            "id": "front-door",
+            "name": "Front Door",
+            "bounds": [
+              1037,
+              1346,
+              1359,
+              1603
+            ],
+            "file": "preview-01/cards/front-door/phone-dark.png",
+            "pixels": [
+              322,
+              257
+            ],
+            "sha256": "96d659ff34b7da9ba400de0bc9f4c785be1b22cbcbc39ca0d356e741f6b191f8"
+          },
+          {
+            "id": "release-catalog",
+            "name": "Stocks",
+            "bounds": [
+              701,
+              1701,
+              1359,
+              2109
+            ],
+            "file": "preview-01/cards/release-catalog/phone-dark.png",
+            "pixels": [
+              658,
+              408
+            ],
+            "sha256": "8acd64e7e508f340bfe3e2bb08fe0d41ec7f9e325acbceda138021943c04e3ba"
+          },
+          {
+            "id": "account-access",
+            "name": "Account Access",
+            "bounds": [
+              1382,
+              20,
+              1699,
+              412
+            ],
+            "file": "preview-01/cards/account-access/phone-dark.png",
+            "pixels": [
+              317,
+              392
+            ],
+            "sha256": "239cd5db2ca15ed6ec737eb90f6ff4fe76a45db4fc907c1ad2d54267335b7627"
+          },
+          {
+            "id": "card-overview",
+            "name": "US$12.94",
+            "bounds": [
+              1382,
+              427,
+              1699,
+              709
+            ],
+            "file": "preview-01/cards/card-overview/phone-dark.png",
+            "pixels": [
+              317,
+              282
+            ],
+            "sha256": "b4532d0e333d8848e8e33c9f996c91c221200e01ac968ef3ee8f4ab79eb5144d"
+          },
+          {
+            "id": "transfer-funds",
+            "name": "Transfer Funds",
+            "bounds": [
+              1382,
+              724,
+              1699,
+              1258
+            ],
+            "file": "preview-01/cards/transfer-funds/phone-dark.png",
+            "pixels": [
+              317,
+              534
+            ],
+            "sha256": "4d3002da171b97f488d5d1ac7a3433bb1a38380bb4b4116ad725fac87f298aaf"
+          },
+          {
+            "id": "cover-art",
+            "name": "COVER ART",
+            "bounds": [
+              1382,
+              1273,
+              1699,
+              1719
+            ],
+            "file": "preview-01/cards/cover-art/phone-dark.png",
+            "pixels": [
+              317,
+              446
+            ],
+            "sha256": "382aa4d9827679f122b4eb849c6c57d41202375e2316d939dbda98067296bfa9"
+          },
+          {
+            "id": "loading-card",
+            "name": "",
+            "bounds": [
+              1382,
+              1734,
+              1699,
+              2083
+            ],
+            "file": "preview-01/cards/loading-card/phone-dark.png",
+            "pixels": [
+              317,
+              349
+            ],
+            "sha256": "a3b12e92595da1d7f2162243c5e5bc803d0e277d09f03934c16d09360ab408c8"
+          },
+          {
+            "id": "receiving-method",
+            "name": "Receiving Method",
+            "bounds": [
+              1722,
+              20,
+              2040,
+              494
+            ],
+            "file": "preview-01/cards/receiving-method/phone-dark.png",
+            "pixels": [
+              318,
+              474
+            ],
+            "sha256": "669ff2e1899bf3bdc15d4dd906ff0dc04cd693de5e09c54fe29d18431c775225"
+          },
+          {
+            "id": "power-usage",
+            "name": "Power Usage",
+            "bounds": [
+              1722,
+              509,
+              2040,
+              904
+            ],
+            "file": "preview-01/cards/power-usage/phone-dark.png",
+            "pixels": [
+              318,
+              395
+            ],
+            "sha256": "bbc929dd2de383266b0fb773f89b857b5765f5570f5dccf5495bdce20468e72d"
+          },
+          {
+            "id": "empty-connect-bank",
+            "name": "Connect Bank",
+            "bounds": [
+              1722,
+              919,
+              2040,
+              1184
+            ],
+            "file": "preview-01/cards/empty-connect-bank/phone-dark.png",
+            "pixels": [
+              318,
+              265
+            ],
+            "sha256": "b8b4e0c8017d877574e40aa220a27d0276d2d888fe16c38cfc5f1f1aed47d8ff"
+          },
+          {
+            "id": "upcoming-payments",
+            "name": "Upcoming Payments",
+            "bounds": [
+              1722,
+              1199,
+              2040,
+              1859
+            ],
+            "file": "preview-01/cards/upcoming-payments/phone-dark.png",
+            "pixels": [
+              318,
+              660
+            ],
+            "sha256": "5307a72bbfb9121b6f204c8270538f9da26ef15503261b606e404bc84fdccce3"
+          },
+          {
+            "id": "roller-shades",
+            "name": "Living Room",
+            "bounds": [
+              1722,
+              1874,
+              2040,
+              2194
+            ],
+            "file": "preview-01/cards/roller-shades/phone-dark.png",
+            "pixels": [
+              318,
+              320
+            ],
+            "sha256": "0bd3e230ea8d548f2e6502b3a7843e6d5f443d9ec003eb2cadfbb652c3b67ee6"
+          },
+          {
+            "id": "stock-performance",
+            "name": "Stock Performance",
+            "bounds": [
+              2063,
+              20,
+              2380,
+              401
+            ],
+            "file": "preview-01/cards/stock-performance/phone-dark.png",
+            "pixels": [
+              317,
+              381
+            ],
+            "sha256": "8dbb87ded62f66c814710a0204a8af5f6d8d15c40ece4c04edfddb08148a7da6"
+          },
+          {
+            "id": "empty-explore-catalog",
+            "name": "Explore Catalog",
+            "bounds": [
+              2063,
+              417,
+              2380,
+              659
+            ],
+            "file": "preview-01/cards/empty-explore-catalog/phone-dark.png",
+            "pixels": [
+              317,
+              242
+            ],
+            "sha256": "ce2a2eacc83b42577f217b03e8bd2a06962521df7dade5e4124937770a420e01"
+          },
+          {
+            "id": "new-milestone",
+            "name": "Set a new milestone",
+            "bounds": [
+              2063,
+              674,
+              2380,
+              1022
+            ],
+            "file": "preview-01/cards/new-milestone/phone-dark.png",
+            "pixels": [
+              317,
+              348
+            ],
+            "sha256": "df19798886ba83d19f6fd2d9d9816c8de4851bb567cf5bd0190e89ed01814d70"
+          },
+          {
+            "id": "social-links",
+            "name": "Social Links",
+            "bounds": [
+              2063,
+              1037,
+              2380,
+              1449
+            ],
+            "file": "preview-01/cards/social-links/phone-dark.png",
+            "pixels": [
+              317,
+              412
+            ],
+            "sha256": "e3dff581e2f104da21d5074cd6b659d31f6a52552ea6f6b8f9d3a686d67317ff"
+          },
+          {
+            "id": "notification-settings",
+            "name": "Notifications",
+            "bounds": [
+              2063,
+              1464,
+              2380,
+              1931
+            ],
+            "file": "preview-01/cards/notification-settings/phone-dark.png",
+            "pixels": [
+              317,
+              467
+            ],
+            "sha256": "db16313e9b3ba3288cccc637574760577d6bd6e1f837a04fc2bf28a753b8c070"
+          }
+        ],
+        "full": {
+          "file": "preview-01/full-phone-dark.png",
+          "pixels": [
+            2400,
+            2286
+          ],
+          "sha256": "0bfc828d39d34523c778c578bfdd2c418705bfea1514eae53ae19408d56e0729"
+        },
+        "scroll": {
+          "x": [
+            0,
+            326,
+            652,
+            978,
+            1304,
+            1630,
+            1956,
+            2042
+          ],
+          "y": [
+            0,
+            569,
+            1138,
+            1685
+          ],
+          "coveredPixels": 5486400
+        },
+        "images": []
+      }
+    },
+    "preview-02": {
+      "desktop-light": {
+        "url": "https://ui.shadcn.com/create?base=base&preset=b0&item=preview",
+        "iframe": "https://ui.shadcn.com/preview/base/preview?preset=b0&item=preview&style=nova",
+        "viewport": [
+          1176,
+          906
+        ],
+        "cards": [
+          {
+            "id": "style-overview",
+            "name": "Nova - Inter",
+            "bounds": [
+              41,
+              41,
+              422,
+              333
+            ],
+            "file": "preview-02/cards/style-overview/desktop-light.png",
+            "pixels": [
+              381,
+              292
+            ],
+            "sha256": "7fc2a68cd8a6bfb2e2d13ae3503be2e2d4726b326ca254d620e020f864ae61f0"
+          },
+          {
+            "id": "typography-specimen",
+            "name": "INHERIT - INTER",
+            "bounds": [
+              41,
+              372,
+              422,
+              688
+            ],
+            "file": "preview-02/cards/typography-specimen/desktop-light.png",
+            "pixels": [
+              381,
+              316
+            ],
+            "sha256": "ad4a064fb33de3a4652ac761a687450f637f55486e1d83dd56178d4e69d4a62c"
+          },
+          {
+            "id": "codespaces-card",
+            "name": "Codespaces",
+            "bounds": [
+              41,
+              727,
+              422,
+              1150
+            ],
+            "file": "preview-02/cards/codespaces-card/desktop-light.png",
+            "pixels": [
+              381,
+              423
+            ],
+            "sha256": "3a2ea14b487a6db4b5979a67d30ea5ed5e14471ea1ce82c2ef0aab225d844f02"
+          },
+          {
+            "id": "invoice",
+            "name": "Invoice #INV-2847",
+            "bounds": [
+              41,
+              1189,
+              422,
+              1606
+            ],
+            "file": "preview-02/cards/invoice/desktop-light.png",
+            "pixels": [
+              381,
+              417
+            ],
+            "sha256": "22a0e927cfd0d19663d0d016c5c062475eda305f0e7500f6745a415b6a9c35fe"
+          },
+          {
+            "id": "icon-preview-grid",
+            "name": "",
+            "bounds": [
+              463,
+              41,
+              845,
+              153
+            ],
+            "file": "preview-02/cards/icon-preview-grid/desktop-light.png",
+            "pixels": [
+              382,
+              112
+            ],
+            "sha256": "bf770c91c48ccc63aa3ec24b04eaa86b82438ca53a1dda875e641f8acf103c74"
+          },
+          {
+            "id": "ui-elements",
+            "name": "Button",
+            "bounds": [
+              463,
+              193,
+              845,
+              608
+            ],
+            "file": "preview-02/cards/ui-elements/desktop-light.png",
+            "pixels": [
+              382,
+              415
+            ],
+            "sha256": "d5b4868aabe5a3cc2a618bfc1469893c946539714e969954c6a347322bd8b41d"
+          },
+          {
+            "id": "observability-card",
+            "name": "Observability Plus is replacing Monitoring",
+            "bounds": [
+              463,
+              647,
+              845,
+              1045
+            ],
+            "file": "preview-02/cards/observability-card/desktop-light.png",
+            "pixels": [
+              382,
+              398
+            ],
+            "sha256": "2fe9043cc1323afba7c3d34bb2a4180fde0862fb96a878ea7f530e82cfa901e5"
+          },
+          {
+            "id": "shipping-address",
+            "name": "Shipping Address",
+            "bounds": [
+              463,
+              1084,
+              845,
+              1552
+            ],
+            "file": "preview-02/cards/shipping-address/desktop-light.png",
+            "pixels": [
+              382,
+              468
+            ],
+            "sha256": "55d5311b69397f6337c1dda8e843c30795b4d9fcf533d984bdcb0968fb034b6d"
+          },
+          {
+            "id": "environment-variables",
+            "name": "Environment Variables",
+            "bounds": [
+              886,
+              41,
+              1268,
+              312
+            ],
+            "file": "preview-02/cards/environment-variables/desktop-light.png",
+            "pixels": [
+              382,
+              271
+            ],
+            "sha256": "bec65d01e692372ff7eeaabdce885959a1d6b03f779494b69934b2b088241a69"
+          },
+          {
+            "id": "bar-chart-card",
+            "name": "Traffic channels",
+            "bounds": [
+              886,
+              352,
+              1268,
+              764
+            ],
+            "file": "preview-02/cards/bar-chart-card/desktop-light.png",
+            "pixels": [
+              382,
+              412
+            ],
+            "sha256": "6d248d61c9f52df43192f3650faff98b98065969143c15b796fdb76c9825db18"
+          },
+          {
+            "id": "invite-team",
+            "name": "Invite Team",
+            "bounds": [
+              886,
+              803,
+              1268,
+              1174
+            ],
+            "file": "preview-02/cards/invite-team/desktop-light.png",
+            "pixels": [
+              382,
+              371
+            ],
+            "sha256": "64a6a820939a635e641305dc8910975e5c3c55a4aab1058f13c77872bc30e88d"
+          },
+          {
+            "id": "activate-agent-dialog",
+            "name": "Ship faster & safer with Vercel Agent",
+            "bounds": [
+              886,
+              1213,
+              1268,
+              1657
+            ],
+            "file": "preview-02/cards/activate-agent-dialog/desktop-light.png",
+            "pixels": [
+              382,
+              444
+            ],
+            "sha256": "67201d1d6ecf11c18869caf4e41d2b428a7ec99b4d31f2e215e56941c7c3313a"
+          },
+          {
+            "id": "skeleton-loading",
+            "name": "",
+            "bounds": [
+              1309,
+              41,
+              1691,
+              229
+            ],
+            "file": "preview-02/cards/skeleton-loading/desktop-light.png",
+            "pixels": [
+              382,
+              188
+            ],
+            "sha256": "bf4449a4fb21f6ff04c3a2dabc59a429c37acd2ab2de9374b868e25085978684"
+          },
+          {
+            "id": "pie-chart-card",
+            "name": "Browser Share",
+            "bounds": [
+              1309,
+              269,
+              1691,
+              614
+            ],
+            "file": "preview-02/cards/pie-chart-card/desktop-light.png",
+            "pixels": [
+              382,
+              345
+            ],
+            "sha256": "e2a0b6d7e1044673639d0e85ef93404d5b865237e600afabdaa5fe2935125d1f"
+          },
+          {
+            "id": "no-team-members",
+            "name": "CN",
+            "bounds": [
+              1309,
+              654,
+              1691,
+              910
+            ],
+            "file": "preview-02/cards/no-team-members/desktop-light.png",
+            "pixels": [
+              382,
+              256
+            ],
+            "sha256": "ab39f8c98a931f5bbefec2d3daee913ae394e8e0e481e5ed8ed6ddaee65b6694"
+          },
+          {
+            "id": "report-bug",
+            "name": "Report Bug",
+            "bounds": [
+              1309,
+              950,
+              1691,
+              1375
+            ],
+            "file": "preview-02/cards/report-bug/desktop-light.png",
+            "pixels": [
+              382,
+              425
+            ],
+            "sha256": "e590d459df6522a2101d5cbf6ab2c270611c3126a5cf51cc55513499348d9eeb"
+          },
+          {
+            "id": "contributors",
+            "name": "Contributors 312",
+            "bounds": [
+              1309,
+              1415,
+              1691,
+              1611
+            ],
+            "file": "preview-02/cards/contributors/desktop-light.png",
+            "pixels": [
+              382,
+              196
+            ],
+            "sha256": "b1bb70760b7decbc709c1b601283b446c53134ffd3345ac18fae0194b31631ff"
+          },
+          {
+            "id": "feedback-form",
+            "name": "Topic",
+            "bounds": [
+              1732,
+              41,
+              2114,
+              298
+            ],
+            "file": "preview-02/cards/feedback-form/desktop-light.png",
+            "pixels": [
+              382,
+              257
+            ],
+            "sha256": "5861b12e072ee3078e797ad1433b74c2d235c728541170bf80e7b20e3fff8807"
+          },
+          {
+            "id": "book-appointment",
+            "name": "Book Appointment",
+            "bounds": [
+              1732,
+              338,
+              2114,
+              627
+            ],
+            "file": "preview-02/cards/book-appointment/desktop-light.png",
+            "pixels": [
+              382,
+              289
+            ],
+            "sha256": "896dcb67bfe5b93e8186837a44254f71d78b2e3b20c24da7f6bd0e7144834b76"
+          },
+          {
+            "id": "sleep-report",
+            "name": "Sleep Report",
+            "bounds": [
+              1732,
+              667,
+              2114,
+              998
+            ],
+            "file": "preview-02/cards/sleep-report/desktop-light.png",
+            "pixels": [
+              382,
+              331
+            ],
+            "sha256": "ed872873d56500adc1e361382646583196e1863e2722b6501c681651c2a8cc59"
+          },
+          {
+            "id": "github-profile",
+            "name": "Profile",
+            "bounds": [
+              1732,
+              1038,
+              2114,
+              1602
+            ],
+            "file": "preview-02/cards/github-profile/desktop-light.png",
+            "pixels": [
+              382,
+              564
+            ],
+            "sha256": "7ca4598195a9cb502afc2a1c6558497bd28cad2222e190343986c742bfda3a64"
+          },
+          {
+            "id": "weekly-fitness-summary",
+            "name": "Weekly Fitness Summary",
+            "bounds": [
+              2155,
+              41,
+              2537,
+              300
+            ],
+            "file": "preview-02/cards/weekly-fitness-summary/desktop-light.png",
+            "pixels": [
+              382,
+              259
+            ],
+            "sha256": "d1e49c9ed3cf2210e94826bbe706a3f39c3c77f4186119442e474d35c22e2a49"
+          },
+          {
+            "id": "file-upload",
+            "name": "File Upload",
+            "bounds": [
+              2155,
+              340,
+              2537,
+              631
+            ],
+            "file": "preview-02/cards/file-upload/desktop-light.png",
+            "pixels": [
+              382,
+              291
+            ],
+            "sha256": "43bcaf10f7e21fecb73d5da039afeef9d9be7736f655d5a77270ac94168a0c8c"
+          },
+          {
+            "id": "analytics-card",
+            "name": "Analytics",
+            "bounds": [
+              2155,
+              670,
+              2537,
+              873
+            ],
+            "file": "preview-02/cards/analytics-card/desktop-light.png",
+            "pixels": [
+              382,
+              203
+            ],
+            "sha256": "c288fb26c1d2dbad7120ae95c197ae321a69d717f72df31430096ef70e1a793e"
+          },
+          {
+            "id": "usage-card",
+            "name": "5 days remaining in cycle",
+            "bounds": [
+              2155,
+              912,
+              2537,
+              1208
+            ],
+            "file": "preview-02/cards/usage-card/desktop-light.png",
+            "pixels": [
+              382,
+              296
+            ],
+            "sha256": "28517be54bf531d1a1ce4de1037eb568cbbfc088b7daca355e59b628f0bc2a71"
+          },
+          {
+            "id": "shortcuts",
+            "name": "Shortcuts",
+            "bounds": [
+              2155,
+              1247,
+              2537,
+              1544
+            ],
+            "file": "preview-02/cards/shortcuts/desktop-light.png",
+            "pixels": [
+              382,
+              297
+            ],
+            "sha256": "f219a3f3692a2896b9976d83ec90474bad3bc8d058bcd6b080ae757a646bdd2a"
+          },
+          {
+            "id": "anomaly-alert",
+            "name": "Get alerted for anomalies",
+            "bounds": [
+              2578,
+              41,
+              2959,
+              265
+            ],
+            "file": "preview-02/cards/anomaly-alert/desktop-light.png",
+            "pixels": [
+              381,
+              224
+            ],
+            "sha256": "06e2d9f89b991aaeb4f0f50be6ff22652630c513cb9834e11204d9edf7c67395"
+          },
+          {
+            "id": "live-waveform-card",
+            "name": "Live Audio Waveform",
+            "bounds": [
+              2578,
+              305,
+              2959,
+              560
+            ],
+            "file": "preview-02/cards/live-waveform-card/desktop-light.png",
+            "pixels": [
+              381,
+              255
+            ],
+            "sha256": "a6584fe253415293c9d9a9a993f94c72e0b7ebc997412660b0f5d77cc5a74f58"
+          },
+          {
+            "id": "visitors",
+            "name": "Visitors",
+            "bounds": [
+              2578,
+              600,
+              2959,
+              870
+            ],
+            "file": "preview-02/cards/visitors/desktop-light.png",
+            "pixels": [
+              381,
+              270
+            ],
+            "sha256": "43efeaebd4509e8e93a6cd3bedfdf32be157989a76e2c59f8fb711160586409b"
+          },
+          {
+            "id": "contributions-activity",
+            "name": "Contributions & Activity",
+            "bounds": [
+              2578,
+              910,
+              2959,
+              1169
+            ],
+            "file": "preview-02/cards/contributions-activity/desktop-light.png",
+            "pixels": [
+              381,
+              259
+            ],
+            "sha256": "d6f58f99a31904ac6a6bbad1624492d11834b04070adc9e0c49188879d1a0149"
+          },
+          {
+            "id": "not-found",
+            "name": "404 - Not Found",
+            "bounds": [
+              2578,
+              1209,
+              2959,
+              1529
+            ],
+            "file": "preview-02/cards/not-found/desktop-light.png",
+            "pixels": [
+              381,
+              320
+            ],
+            "sha256": "6533d7b801754854d58c284fd21d7b0d997f77d56a52f251c8e7e115f49cba45"
+          }
+        ],
+        "full": {
+          "file": "preview-02/full-desktop-light.png",
+          "pixels": [
+            3000,
+            1698
+          ],
+          "sha256": "0c344182db44d43689ff3c8c9d7512680f16f53851e4d49286f8b4a0458c1c75"
+        },
+        "scroll": {
+          "x": [
+            0,
+            1144,
+            1824
+          ],
+          "y": [
+            0,
+            792
+          ],
+          "coveredPixels": 5094000
+        },
+        "images": [
+          [
+            "https://images.unsplash.com/photo-1604076850742-4c7221f3101b?q=80&w=1887&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+            1887
+          ]
+        ]
+      },
+      "desktop-dark": {
+        "url": "https://ui.shadcn.com/create?base=base&preset=b0&item=preview",
+        "iframe": "https://ui.shadcn.com/preview/base/preview?preset=b0&item=preview&style=nova",
+        "viewport": [
+          1176,
+          906
+        ],
+        "cards": [
+          {
+            "id": "style-overview",
+            "name": "Nova - Inter",
+            "bounds": [
+              41,
+              41,
+              422,
+              333
+            ],
+            "file": "preview-02/cards/style-overview/desktop-dark.png",
+            "pixels": [
+              381,
+              292
+            ],
+            "sha256": "409092c260d395b893c9c181a3911892482aee8f757d67198dc6cf60687b5497"
+          },
+          {
+            "id": "typography-specimen",
+            "name": "INHERIT - INTER",
+            "bounds": [
+              41,
+              372,
+              422,
+              688
+            ],
+            "file": "preview-02/cards/typography-specimen/desktop-dark.png",
+            "pixels": [
+              381,
+              316
+            ],
+            "sha256": "3afaca386dc6f3fd8720850876c30db702612091b84f6b943cab642fd9b2b89c"
+          },
+          {
+            "id": "codespaces-card",
+            "name": "Codespaces",
+            "bounds": [
+              41,
+              727,
+              422,
+              1150
+            ],
+            "file": "preview-02/cards/codespaces-card/desktop-dark.png",
+            "pixels": [
+              381,
+              423
+            ],
+            "sha256": "b920443663607e2e460f908f26a43195ea5648037dd531bd0160b03c2a1003e8"
+          },
+          {
+            "id": "invoice",
+            "name": "Invoice #INV-2847",
+            "bounds": [
+              41,
+              1189,
+              422,
+              1606
+            ],
+            "file": "preview-02/cards/invoice/desktop-dark.png",
+            "pixels": [
+              381,
+              417
+            ],
+            "sha256": "3dd114cee7c081cedb8b7452b983654e50b0db3cd1b969cc1d56405295173a5a"
+          },
+          {
+            "id": "icon-preview-grid",
+            "name": "",
+            "bounds": [
+              463,
+              41,
+              845,
+              153
+            ],
+            "file": "preview-02/cards/icon-preview-grid/desktop-dark.png",
+            "pixels": [
+              382,
+              112
+            ],
+            "sha256": "c5aac9fe0106ecce0e0a9c68d4eea7c1c736e29635b166418236e7aa0220a222"
+          },
+          {
+            "id": "ui-elements",
+            "name": "Button",
+            "bounds": [
+              463,
+              193,
+              845,
+              608
+            ],
+            "file": "preview-02/cards/ui-elements/desktop-dark.png",
+            "pixels": [
+              382,
+              415
+            ],
+            "sha256": "d6dafe685e1248a9fb82e471d474c61a554f294245599080aedb65db4715475c"
+          },
+          {
+            "id": "observability-card",
+            "name": "Observability Plus is replacing Monitoring",
+            "bounds": [
+              463,
+              647,
+              845,
+              1045
+            ],
+            "file": "preview-02/cards/observability-card/desktop-dark.png",
+            "pixels": [
+              382,
+              398
+            ],
+            "sha256": "7d0cd864767f0d41b09ce9d3892be330e8eb3100b5c68307bfaac5150c7f151b"
+          },
+          {
+            "id": "shipping-address",
+            "name": "Shipping Address",
+            "bounds": [
+              463,
+              1084,
+              845,
+              1552
+            ],
+            "file": "preview-02/cards/shipping-address/desktop-dark.png",
+            "pixels": [
+              382,
+              468
+            ],
+            "sha256": "9883cc3a5530d2c1ebaeba420bd467833554ccbda34c755a229a2755a4677e50"
+          },
+          {
+            "id": "environment-variables",
+            "name": "Environment Variables",
+            "bounds": [
+              886,
+              41,
+              1268,
+              312
+            ],
+            "file": "preview-02/cards/environment-variables/desktop-dark.png",
+            "pixels": [
+              382,
+              271
+            ],
+            "sha256": "fe1928c892bd3c6f66a863fb2a00168673f31c0079b4469c2c7ef1367386be5f"
+          },
+          {
+            "id": "bar-chart-card",
+            "name": "Traffic channels",
+            "bounds": [
+              886,
+              352,
+              1268,
+              764
+            ],
+            "file": "preview-02/cards/bar-chart-card/desktop-dark.png",
+            "pixels": [
+              382,
+              412
+            ],
+            "sha256": "35cc2c611661168f5924fb16fa82c539579f79d6385e92b2b83bc4eacb1f2220"
+          },
+          {
+            "id": "invite-team",
+            "name": "Invite Team",
+            "bounds": [
+              886,
+              803,
+              1268,
+              1174
+            ],
+            "file": "preview-02/cards/invite-team/desktop-dark.png",
+            "pixels": [
+              382,
+              371
+            ],
+            "sha256": "6517c46fa598102b29cff71ea5e952900f81c8397a380434a62b20a87ba88f20"
+          },
+          {
+            "id": "activate-agent-dialog",
+            "name": "Ship faster & safer with Vercel Agent",
+            "bounds": [
+              886,
+              1213,
+              1268,
+              1657
+            ],
+            "file": "preview-02/cards/activate-agent-dialog/desktop-dark.png",
+            "pixels": [
+              382,
+              444
+            ],
+            "sha256": "e8b716974b80bfaac62fbd6379fdcdb8eb9faac53cfee4111dea0d915aca4be1"
+          },
+          {
+            "id": "skeleton-loading",
+            "name": "",
+            "bounds": [
+              1309,
+              41,
+              1691,
+              229
+            ],
+            "file": "preview-02/cards/skeleton-loading/desktop-dark.png",
+            "pixels": [
+              382,
+              188
+            ],
+            "sha256": "3671d49caf89da5c2277dee1d03f495658909ebdcfbcda910cc363b33f405a27"
+          },
+          {
+            "id": "pie-chart-card",
+            "name": "Browser Share",
+            "bounds": [
+              1309,
+              269,
+              1691,
+              614
+            ],
+            "file": "preview-02/cards/pie-chart-card/desktop-dark.png",
+            "pixels": [
+              382,
+              345
+            ],
+            "sha256": "c1b21d4f51c4e97c6f2a22501c1e424687822328d9403bd3f0c9b633582d302e"
+          },
+          {
+            "id": "no-team-members",
+            "name": "CN",
+            "bounds": [
+              1309,
+              654,
+              1691,
+              910
+            ],
+            "file": "preview-02/cards/no-team-members/desktop-dark.png",
+            "pixels": [
+              382,
+              256
+            ],
+            "sha256": "8b223b33b60300e16a34a79d24dc6bff50d06e134c27e39f6a5c17830964c5c2"
+          },
+          {
+            "id": "report-bug",
+            "name": "Report Bug",
+            "bounds": [
+              1309,
+              950,
+              1691,
+              1375
+            ],
+            "file": "preview-02/cards/report-bug/desktop-dark.png",
+            "pixels": [
+              382,
+              425
+            ],
+            "sha256": "33a7329e631b6c348c60cfa267c27bf4e803f87963b00104106755b1dc58cc8d"
+          },
+          {
+            "id": "contributors",
+            "name": "Contributors 312",
+            "bounds": [
+              1309,
+              1415,
+              1691,
+              1611
+            ],
+            "file": "preview-02/cards/contributors/desktop-dark.png",
+            "pixels": [
+              382,
+              196
+            ],
+            "sha256": "dfe0a467bbcb58fffdbedcecd569ecb17cb881187973ddc528a55e461ba16bbc"
+          },
+          {
+            "id": "feedback-form",
+            "name": "Topic",
+            "bounds": [
+              1732,
+              41,
+              2114,
+              298
+            ],
+            "file": "preview-02/cards/feedback-form/desktop-dark.png",
+            "pixels": [
+              382,
+              257
+            ],
+            "sha256": "013679b8f05358a6d43b7a16679b316770c876adde99e7d41d47e31ba0fdcaed"
+          },
+          {
+            "id": "book-appointment",
+            "name": "Book Appointment",
+            "bounds": [
+              1732,
+              338,
+              2114,
+              627
+            ],
+            "file": "preview-02/cards/book-appointment/desktop-dark.png",
+            "pixels": [
+              382,
+              289
+            ],
+            "sha256": "9b596a3718ca50c5a5492220ed11ebf0bca8cb3f831c8b154f6ad640de83a0b3"
+          },
+          {
+            "id": "sleep-report",
+            "name": "Sleep Report",
+            "bounds": [
+              1732,
+              667,
+              2114,
+              998
+            ],
+            "file": "preview-02/cards/sleep-report/desktop-dark.png",
+            "pixels": [
+              382,
+              331
+            ],
+            "sha256": "ab589b3d46dd438c92e5ff775abc37c3e9dc3a4ff904182f2ca6f1711506a3cb"
+          },
+          {
+            "id": "github-profile",
+            "name": "Profile",
+            "bounds": [
+              1732,
+              1038,
+              2114,
+              1602
+            ],
+            "file": "preview-02/cards/github-profile/desktop-dark.png",
+            "pixels": [
+              382,
+              564
+            ],
+            "sha256": "a7044c204111c2583a23cca1a8bc07ff11296f8ad52d5063c951b58848a8a462"
+          },
+          {
+            "id": "weekly-fitness-summary",
+            "name": "Weekly Fitness Summary",
+            "bounds": [
+              2155,
+              41,
+              2537,
+              300
+            ],
+            "file": "preview-02/cards/weekly-fitness-summary/desktop-dark.png",
+            "pixels": [
+              382,
+              259
+            ],
+            "sha256": "e477d3bc46d295b31ded7535d4a6dd199f6f1ff7dd9b5e6e3513b129eeb0bf09"
+          },
+          {
+            "id": "file-upload",
+            "name": "File Upload",
+            "bounds": [
+              2155,
+              340,
+              2537,
+              631
+            ],
+            "file": "preview-02/cards/file-upload/desktop-dark.png",
+            "pixels": [
+              382,
+              291
+            ],
+            "sha256": "e25df4a21376e89060bf535da6faf1950e760850a66857fee0a473a6d636cab6"
+          },
+          {
+            "id": "analytics-card",
+            "name": "Analytics",
+            "bounds": [
+              2155,
+              670,
+              2537,
+              873
+            ],
+            "file": "preview-02/cards/analytics-card/desktop-dark.png",
+            "pixels": [
+              382,
+              203
+            ],
+            "sha256": "9460287898c01cdba2ea72d69985de5a5fbed94cc6d041c8ea9f45da2210e505"
+          },
+          {
+            "id": "usage-card",
+            "name": "5 days remaining in cycle",
+            "bounds": [
+              2155,
+              912,
+              2537,
+              1208
+            ],
+            "file": "preview-02/cards/usage-card/desktop-dark.png",
+            "pixels": [
+              382,
+              296
+            ],
+            "sha256": "55d26505670c9c78a04408a325de7d9a7ce59132892dd51b386024a887469ef5"
+          },
+          {
+            "id": "shortcuts",
+            "name": "Shortcuts",
+            "bounds": [
+              2155,
+              1247,
+              2537,
+              1544
+            ],
+            "file": "preview-02/cards/shortcuts/desktop-dark.png",
+            "pixels": [
+              382,
+              297
+            ],
+            "sha256": "c204e12c6912ddf331fd5ff243264772e997b33d4059851e06ed88b766f2906d"
+          },
+          {
+            "id": "anomaly-alert",
+            "name": "Get alerted for anomalies",
+            "bounds": [
+              2578,
+              41,
+              2959,
+              265
+            ],
+            "file": "preview-02/cards/anomaly-alert/desktop-dark.png",
+            "pixels": [
+              381,
+              224
+            ],
+            "sha256": "73d038977fc35ed3a54f48251eefc3a7f3d7bf56cf6a7b757430bf626f5ba393"
+          },
+          {
+            "id": "live-waveform-card",
+            "name": "Live Audio Waveform",
+            "bounds": [
+              2578,
+              305,
+              2959,
+              560
+            ],
+            "file": "preview-02/cards/live-waveform-card/desktop-dark.png",
+            "pixels": [
+              381,
+              255
+            ],
+            "sha256": "23b741bf1bed95278999759cff28dfdecf5b3b0be23595a7b2d373f81787c18a"
+          },
+          {
+            "id": "visitors",
+            "name": "Visitors",
+            "bounds": [
+              2578,
+              600,
+              2959,
+              870
+            ],
+            "file": "preview-02/cards/visitors/desktop-dark.png",
+            "pixels": [
+              381,
+              270
+            ],
+            "sha256": "5089f2d8d86a0126f9c9403a2bae35e83294a6b3adf40f0b83132d10a24b986d"
+          },
+          {
+            "id": "contributions-activity",
+            "name": "Contributions & Activity",
+            "bounds": [
+              2578,
+              910,
+              2959,
+              1169
+            ],
+            "file": "preview-02/cards/contributions-activity/desktop-dark.png",
+            "pixels": [
+              381,
+              259
+            ],
+            "sha256": "9a5a20b579ab9792be8f2f96a037d238b5c9ecd5017f03515f5af9d86424042b"
+          },
+          {
+            "id": "not-found",
+            "name": "404 - Not Found",
+            "bounds": [
+              2578,
+              1209,
+              2959,
+              1529
+            ],
+            "file": "preview-02/cards/not-found/desktop-dark.png",
+            "pixels": [
+              381,
+              320
+            ],
+            "sha256": "e88bbca6b73c4a3a79438ef82bbfac438eaed7df233dcf9c69237ec9e8f9217d"
+          }
+        ],
+        "full": {
+          "file": "preview-02/full-desktop-dark.png",
+          "pixels": [
+            3000,
+            1698
+          ],
+          "sha256": "9ab0ed621cdab59a7953cbc212c5d9d33fdcfe163470a15e6adf1cfb1b0938b3"
+        },
+        "scroll": {
+          "x": [
+            0,
+            1144,
+            1824
+          ],
+          "y": [
+            0,
+            792
+          ],
+          "coveredPixels": 5094000
+        },
+        "images": [
+          [
+            "https://images.unsplash.com/photo-1604076850742-4c7221f3101b?q=80&w=1887&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+            1887
+          ]
+        ]
+      },
+      "phone-light": {
+        "url": "https://ui.shadcn.com/create?base=base&preset=b0&item=preview",
+        "iframe": "https://ui.shadcn.com/preview/base/preview?preset=b0&item=preview&style=nova",
+        "viewport": [
+          358,
+          601
+        ],
+        "cards": [
+          {
+            "id": "style-overview",
+            "name": "Nova - Inter",
+            "bounds": [
+              17,
+              17,
+              340,
+              246
+            ],
+            "file": "preview-02/cards/style-overview/phone-light.png",
+            "pixels": [
+              323,
+              229
+            ],
+            "sha256": "00e6b346132372bec91cf3acd273a3f121bdf3977388f9ad09e07acd60fc2ae0"
+          },
+          {
+            "id": "typography-specimen",
+            "name": "INHERIT - INTER",
+            "bounds": [
+              17,
+              261,
+              340,
+              600
+            ],
+            "file": "preview-02/cards/typography-specimen/phone-light.png",
+            "pixels": [
+              323,
+              339
+            ],
+            "sha256": "9b310423eeb2a3bd01a3f14079b1ac64f4b7f4391cb462335da3ab481bf415ec"
+          },
+          {
+            "id": "ui-elements",
+            "name": "Button",
+            "bounds": [
+              17,
+              615,
+              340,
+              1070
+            ],
+            "file": "preview-02/cards/ui-elements/phone-light.png",
+            "pixels": [
+              323,
+              455
+            ],
+            "sha256": "6e3a684cde18c05fd31fef12a54fb85d141c3ff2d32749fde574c9086dd0af1b"
+          },
+          {
+            "id": "codespaces-card",
+            "name": "Codespaces",
+            "bounds": [
+              17,
+              1085,
+              340,
+              1524
+            ],
+            "file": "preview-02/cards/codespaces-card/phone-light.png",
+            "pixels": [
+              323,
+              439
+            ],
+            "sha256": "4fd0e868c18548fae881f023acbea178833b5cc3abad41dab59e6808b141f311"
+          },
+          {
+            "id": "invoice",
+            "name": "Invoice #INV-2847",
+            "bounds": [
+              17,
+              1539,
+              340,
+              1956
+            ],
+            "file": "preview-02/cards/invoice/phone-light.png",
+            "pixels": [
+              323,
+              417
+            ],
+            "sha256": "bb82a6454b84fc3e318ecdc21a333442ef73c813d9b0460f5fb524aa8c1eef97"
+          },
+          {
+            "id": "icon-preview-grid",
+            "name": "",
+            "bounds": [
+              357,
+              17,
+              681,
+              129
+            ],
+            "file": "preview-02/cards/icon-preview-grid/phone-light.png",
+            "pixels": [
+              324,
+              112
+            ],
+            "sha256": "875036b261d0793aabec3dbcdbd211d6dbce21a7fb2b0c604001cace55788046"
+          },
+          {
+            "id": "observability-card",
+            "name": "Observability Plus is replacing Monitoring",
+            "bounds": [
+              357,
+              145,
+              681,
+              552
+            ],
+            "file": "preview-02/cards/observability-card/phone-light.png",
+            "pixels": [
+              324,
+              407
+            ],
+            "sha256": "aab33e52196c9bb460e275af0ee7d2481f2c550d5ed935113ac8f1e68fdb890b"
+          },
+          {
+            "id": "shipping-address",
+            "name": "Shipping Address",
+            "bounds": [
+              357,
+              567,
+              681,
+              1035
+            ],
+            "file": "preview-02/cards/shipping-address/phone-light.png",
+            "pixels": [
+              324,
+              468
+            ],
+            "sha256": "435cab66e0c52992c6380d6b04847d7a217f8039b8e8e20b244f3cb6d4b70a26"
+          },
+          {
+            "id": "environment-variables",
+            "name": "Environment Variables",
+            "bounds": [
+              698,
+              17,
+              1021,
+              288
+            ],
+            "file": "preview-02/cards/environment-variables/phone-light.png",
+            "pixels": [
+              323,
+              271
+            ],
+            "sha256": "530923b1971de2b05997261ae0ad5899a7d266ccfdb78c547a8af3796f3bf264"
+          },
+          {
+            "id": "bar-chart-card",
+            "name": "Traffic channels",
+            "bounds": [
+              698,
+              304,
+              1021,
+              699
+            ],
+            "file": "preview-02/cards/bar-chart-card/phone-light.png",
+            "pixels": [
+              323,
+              395
+            ],
+            "sha256": "2c82be92da9820e9f435c4a1f48db5cdca3f93906eba5e436a080b04ff957714"
+          },
+          {
+            "id": "invite-team",
+            "name": "Invite Team",
+            "bounds": [
+              698,
+              714,
+              1021,
+              1085
+            ],
+            "file": "preview-02/cards/invite-team/phone-light.png",
+            "pixels": [
+              323,
+              371
+            ],
+            "sha256": "eae4db4666c7ed9e3056d136e383e1327f39b049dbba85ad0c6b44b1e10fd4b4"
+          },
+          {
+            "id": "activate-agent-dialog",
+            "name": "Ship faster & safer with Vercel Agent",
+            "bounds": [
+              698,
+              1100,
+              1021,
+              1567
+            ],
+            "file": "preview-02/cards/activate-agent-dialog/phone-light.png",
+            "pixels": [
+              323,
+              467
+            ],
+            "sha256": "3b62a94f5e2896829b0676c15372f90df48c75a22f42b2d719d9cda236b318df"
+          },
+          {
+            "id": "skeleton-loading",
+            "name": "",
+            "bounds": [
+              1038,
+              17,
+              1362,
+              205
+            ],
+            "file": "preview-02/cards/skeleton-loading/phone-light.png",
+            "pixels": [
+              324,
+              188
+            ],
+            "sha256": "cd1428a1afbe33b45b39a34ed4a60a38ac852af96af82b4f58fe26b5a804869c"
+          },
+          {
+            "id": "pie-chart-card",
+            "name": "Browser Share",
+            "bounds": [
+              1038,
+              221,
+              1362,
+              566
+            ],
+            "file": "preview-02/cards/pie-chart-card/phone-light.png",
+            "pixels": [
+              324,
+              345
+            ],
+            "sha256": "fdbd797382af5abceb80547860d82c62a54618597af31ad4b8af1181d9195917"
+          },
+          {
+            "id": "no-team-members",
+            "name": "CN",
+            "bounds": [
+              1038,
+              582,
+              1362,
+              838
+            ],
+            "file": "preview-02/cards/no-team-members/phone-light.png",
+            "pixels": [
+              324,
+              256
+            ],
+            "sha256": "15cce686f89f6056bd981b9a0ca603ef3e82b66918433dd6fb40ec3499709342"
+          },
+          {
+            "id": "report-bug",
+            "name": "Report Bug",
+            "bounds": [
+              1038,
+              854,
+              1362,
+              1279
+            ],
+            "file": "preview-02/cards/report-bug/phone-light.png",
+            "pixels": [
+              324,
+              425
+            ],
+            "sha256": "9d4dbdd6651b2d4896ccd299b1e17d5dcf2a9707e339418edf8588b041c11081"
+          },
+          {
+            "id": "contributors",
+            "name": "Contributors 312",
+            "bounds": [
+              1038,
+              1295,
+              1362,
+              1531
+            ],
+            "file": "preview-02/cards/contributors/phone-light.png",
+            "pixels": [
+              324,
+              236
+            ],
+            "sha256": "a4e1a66da9c1fbd7dfa18950564cf2321e72615c443fb3b2b36046aaf8b09642"
+          },
+          {
+            "id": "feedback-form",
+            "name": "Topic",
+            "bounds": [
+              1379,
+              17,
+              1702,
+              274
+            ],
+            "file": "preview-02/cards/feedback-form/phone-light.png",
+            "pixels": [
+              323,
+              257
+            ],
+            "sha256": "90b9b3680b9edcae9f3727e87bc132e87a36c3538e70f6edfa740d0356ca4519"
+          },
+          {
+            "id": "book-appointment",
+            "name": "Book Appointment",
+            "bounds": [
+              1379,
+              290,
+              1702,
+              579
+            ],
+            "file": "preview-02/cards/book-appointment/phone-light.png",
+            "pixels": [
+              323,
+              289
+            ],
+            "sha256": "b62ff32ef87471fff0cde9df64208df49ed388c0621a53183c38fe9a8d524241"
+          },
+          {
+            "id": "sleep-report",
+            "name": "Sleep Report",
+            "bounds": [
+              1379,
+              595,
+              1702,
+              926
+            ],
+            "file": "preview-02/cards/sleep-report/phone-light.png",
+            "pixels": [
+              323,
+              331
+            ],
+            "sha256": "579342ee8e36683bcdcf568a5c6f2fb8823e87854f60c501b6743010990d9ae9"
+          },
+          {
+            "id": "github-profile",
+            "name": "Profile",
+            "bounds": [
+              1379,
+              942,
+              1702,
+              1506
+            ],
+            "file": "preview-02/cards/github-profile/phone-light.png",
+            "pixels": [
+              323,
+              564
+            ],
+            "sha256": "c579d4bf712403514900e88afb119121146dcfb289cd9deb0ed1c3a531ca2207"
+          },
+          {
+            "id": "weekly-fitness-summary",
+            "name": "Weekly Fitness Summary",
+            "bounds": [
+              1719,
+              17,
+              2043,
+              276
+            ],
+            "file": "preview-02/cards/weekly-fitness-summary/phone-light.png",
+            "pixels": [
+              324,
+              259
+            ],
+            "sha256": "6e01daddee2c05d585e7d65f98190f97cd275af9934708977a810e367e35999a"
+          },
+          {
+            "id": "file-upload",
+            "name": "File Upload",
+            "bounds": [
+              1719,
+              292,
+              2043,
+              583
+            ],
+            "file": "preview-02/cards/file-upload/phone-light.png",
+            "pixels": [
+              324,
+              291
+            ],
+            "sha256": "ca362f5898b783ad442d8cd673a08c7dc2934189c9160dcba2874211a8672390"
+          },
+          {
+            "id": "analytics-card",
+            "name": "Analytics",
+            "bounds": [
+              1719,
+              598,
+              2043,
+              780
+            ],
+            "file": "preview-02/cards/analytics-card/phone-light.png",
+            "pixels": [
+              324,
+              182
+            ],
+            "sha256": "ffb34640223090bb1c4ae5f26aaed144167922704b64a6aaa317608a133eff02"
+          },
+          {
+            "id": "usage-card",
+            "name": "5 days remaining in cycle",
+            "bounds": [
+              1719,
+              795,
+              2043,
+              1092
+            ],
+            "file": "preview-02/cards/usage-card/phone-light.png",
+            "pixels": [
+              324,
+              297
+            ],
+            "sha256": "707562e123a6600193bb0fb98512487d96e28e81db2a2fad8e4b633981012f4f"
+          },
+          {
+            "id": "shortcuts",
+            "name": "Shortcuts",
+            "bounds": [
+              1719,
+              1107,
+              2043,
+              1404
+            ],
+            "file": "preview-02/cards/shortcuts/phone-light.png",
+            "pixels": [
+              324,
+              297
+            ],
+            "sha256": "f8e36faee3c26a57ec6b93ebde0501fd01bbd1faaeb8f62c930829b0f647f475"
+          },
+          {
+            "id": "anomaly-alert",
+            "name": "Get alerted for anomalies",
+            "bounds": [
+              2060,
+              17,
+              2383,
+              241
+            ],
+            "file": "preview-02/cards/anomaly-alert/phone-light.png",
+            "pixels": [
+              323,
+              224
+            ],
+            "sha256": "585c71078ad1f7ac5717d081f6b9f36db8d6a739e8982d2fad21e12f7314ca92"
+          },
+          {
+            "id": "live-waveform-card",
+            "name": "Live Audio Waveform",
+            "bounds": [
+              2060,
+              257,
+              2383,
+              512
+            ],
+            "file": "preview-02/cards/live-waveform-card/phone-light.png",
+            "pixels": [
+              323,
+              255
+            ],
+            "sha256": "0fc6758511174e4258f685966f5bbc923ae15649fca304038df851e557006727"
+          },
+          {
+            "id": "visitors",
+            "name": "Visitors",
+            "bounds": [
+              2060,
+              528,
+              2383,
+              798
+            ],
+            "file": "preview-02/cards/visitors/phone-light.png",
+            "pixels": [
+              323,
+              270
+            ],
+            "sha256": "3f057d6587ba671dc1296eb34032fcdd8106ac80c10bd3ed5b51aeb306362fca"
+          },
+          {
+            "id": "contributions-activity",
+            "name": "Contributions & Activity",
+            "bounds": [
+              2060,
+              814,
+              2383,
+              1093
+            ],
+            "file": "preview-02/cards/contributions-activity/phone-light.png",
+            "pixels": [
+              323,
+              279
+            ],
+            "sha256": "4dc7d7520ff78e64e11a9a6125d2d4ead001021ea4f52342a267741a207c9945"
+          },
+          {
+            "id": "not-found",
+            "name": "404 - Not Found",
+            "bounds": [
+              2060,
+              1109,
+              2383,
+              1429
+            ],
+            "file": "preview-02/cards/not-found/phone-light.png",
+            "pixels": [
+              323,
+              320
+            ],
+            "sha256": "db304254adc0a00afd7abec8bda658e30a6b34c3a4bae7961a2635bbad7eec8d"
+          }
+        ],
+        "full": {
+          "file": "preview-02/full-phone-light.png",
+          "pixels": [
+            2400,
+            1973
+          ],
+          "sha256": "ca019db2bb25bf8e48ba438a943832b9e583487fca7837936f8449e7ed6c5614"
+        },
+        "scroll": {
+          "x": [
+            0,
+            326,
+            652,
+            978,
+            1304,
+            1630,
+            1956,
+            2042
+          ],
+          "y": [
+            0,
+            569,
+            1138,
+            1372
+          ],
+          "coveredPixels": 4735200
+        },
+        "images": [
+          [
+            "https://images.unsplash.com/photo-1604076850742-4c7221f3101b?q=80&w=1887&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+            1887
+          ]
+        ]
+      },
+      "phone-dark": {
+        "url": "https://ui.shadcn.com/create?base=base&preset=b0&item=preview",
+        "iframe": "https://ui.shadcn.com/preview/base/preview?preset=b0&item=preview&style=nova",
+        "viewport": [
+          358,
+          601
+        ],
+        "cards": [
+          {
+            "id": "style-overview",
+            "name": "Nova - Inter",
+            "bounds": [
+              17,
+              17,
+              340,
+              246
+            ],
+            "file": "preview-02/cards/style-overview/phone-dark.png",
+            "pixels": [
+              323,
+              229
+            ],
+            "sha256": "1b2345f0e71ee4a663eb48eb89674ecf55ef1c8952b93d4b1b1ddd1efe768582"
+          },
+          {
+            "id": "typography-specimen",
+            "name": "INHERIT - INTER",
+            "bounds": [
+              17,
+              261,
+              340,
+              600
+            ],
+            "file": "preview-02/cards/typography-specimen/phone-dark.png",
+            "pixels": [
+              323,
+              339
+            ],
+            "sha256": "9514eca479c01570825912f523069d158b268ae9021aa9a09847c0a23ced0f6f"
+          },
+          {
+            "id": "ui-elements",
+            "name": "Button",
+            "bounds": [
+              17,
+              615,
+              340,
+              1070
+            ],
+            "file": "preview-02/cards/ui-elements/phone-dark.png",
+            "pixels": [
+              323,
+              455
+            ],
+            "sha256": "9a1552fc8593b0337a7b07258a45dc83d1cc6fa661840fd7853aaf46b5a3f2ab"
+          },
+          {
+            "id": "codespaces-card",
+            "name": "Codespaces",
+            "bounds": [
+              17,
+              1085,
+              340,
+              1524
+            ],
+            "file": "preview-02/cards/codespaces-card/phone-dark.png",
+            "pixels": [
+              323,
+              439
+            ],
+            "sha256": "c6cb0dc7984c668564d99009d3b75d8a4c7e7010f7a7caf436c6a410def1c949"
+          },
+          {
+            "id": "invoice",
+            "name": "Invoice #INV-2847",
+            "bounds": [
+              17,
+              1539,
+              340,
+              1956
+            ],
+            "file": "preview-02/cards/invoice/phone-dark.png",
+            "pixels": [
+              323,
+              417
+            ],
+            "sha256": "78d1e82f419da0464089e4862120c4c4490de6534967fe042ba2603c0252bca3"
+          },
+          {
+            "id": "icon-preview-grid",
+            "name": "",
+            "bounds": [
+              357,
+              17,
+              681,
+              129
+            ],
+            "file": "preview-02/cards/icon-preview-grid/phone-dark.png",
+            "pixels": [
+              324,
+              112
+            ],
+            "sha256": "061be239cd891853eb820580779076edbecd16e05d35742e4c740dae67cbe027"
+          },
+          {
+            "id": "observability-card",
+            "name": "Observability Plus is replacing Monitoring",
+            "bounds": [
+              357,
+              145,
+              681,
+              552
+            ],
+            "file": "preview-02/cards/observability-card/phone-dark.png",
+            "pixels": [
+              324,
+              407
+            ],
+            "sha256": "923bc16313ee73ef0ea603e1e2e0ec3caafbf61886aa7a580f603a656e1fad21"
+          },
+          {
+            "id": "shipping-address",
+            "name": "Shipping Address",
+            "bounds": [
+              357,
+              567,
+              681,
+              1035
+            ],
+            "file": "preview-02/cards/shipping-address/phone-dark.png",
+            "pixels": [
+              324,
+              468
+            ],
+            "sha256": "9923a2e0b0f72904564f3e614cccca689d189aed59be129a315130fd14b5bf97"
+          },
+          {
+            "id": "environment-variables",
+            "name": "Environment Variables",
+            "bounds": [
+              698,
+              17,
+              1021,
+              288
+            ],
+            "file": "preview-02/cards/environment-variables/phone-dark.png",
+            "pixels": [
+              323,
+              271
+            ],
+            "sha256": "67769d23a19dbe8b7919b0d973491c14b4cd9fe65353d22f2d242bf864e05f75"
+          },
+          {
+            "id": "bar-chart-card",
+            "name": "Traffic channels",
+            "bounds": [
+              698,
+              304,
+              1021,
+              699
+            ],
+            "file": "preview-02/cards/bar-chart-card/phone-dark.png",
+            "pixels": [
+              323,
+              395
+            ],
+            "sha256": "1a9538874700bf9c49458ecf1b2d4c016b5acf1b231a2609b3bc246e93631123"
+          },
+          {
+            "id": "invite-team",
+            "name": "Invite Team",
+            "bounds": [
+              698,
+              714,
+              1021,
+              1085
+            ],
+            "file": "preview-02/cards/invite-team/phone-dark.png",
+            "pixels": [
+              323,
+              371
+            ],
+            "sha256": "8e3728a4d6946880dc21a0fca27527699608b19c94d9ce2bfaf4a8648a7abb64"
+          },
+          {
+            "id": "activate-agent-dialog",
+            "name": "Ship faster & safer with Vercel Agent",
+            "bounds": [
+              698,
+              1100,
+              1021,
+              1567
+            ],
+            "file": "preview-02/cards/activate-agent-dialog/phone-dark.png",
+            "pixels": [
+              323,
+              467
+            ],
+            "sha256": "d4118cc86f1cd25ba7994f32a5ed650a0ced8f82288bbfdedec790506c993e66"
+          },
+          {
+            "id": "skeleton-loading",
+            "name": "",
+            "bounds": [
+              1038,
+              17,
+              1362,
+              205
+            ],
+            "file": "preview-02/cards/skeleton-loading/phone-dark.png",
+            "pixels": [
+              324,
+              188
+            ],
+            "sha256": "fcf0249616bbb57f58acaf4a7fbe6461d2f3eceaf5e58bddc34d36a09c85d196"
+          },
+          {
+            "id": "pie-chart-card",
+            "name": "Browser Share",
+            "bounds": [
+              1038,
+              221,
+              1362,
+              566
+            ],
+            "file": "preview-02/cards/pie-chart-card/phone-dark.png",
+            "pixels": [
+              324,
+              345
+            ],
+            "sha256": "71a991e030b77a22f4339fee55dd979e7fb264af69d833fad1bdd185f6a9e0b5"
+          },
+          {
+            "id": "no-team-members",
+            "name": "CN",
+            "bounds": [
+              1038,
+              582,
+              1362,
+              838
+            ],
+            "file": "preview-02/cards/no-team-members/phone-dark.png",
+            "pixels": [
+              324,
+              256
+            ],
+            "sha256": "f3bff18f174d223a506a34cee67a8fa612de0c4f21862475c5dce3eeea26f0fd"
+          },
+          {
+            "id": "report-bug",
+            "name": "Report Bug",
+            "bounds": [
+              1038,
+              854,
+              1362,
+              1279
+            ],
+            "file": "preview-02/cards/report-bug/phone-dark.png",
+            "pixels": [
+              324,
+              425
+            ],
+            "sha256": "f49de926d2ad55c76a9799673c4a285a5a85371f601b4869ca1c2e8255f947ae"
+          },
+          {
+            "id": "contributors",
+            "name": "Contributors 312",
+            "bounds": [
+              1038,
+              1295,
+              1362,
+              1531
+            ],
+            "file": "preview-02/cards/contributors/phone-dark.png",
+            "pixels": [
+              324,
+              236
+            ],
+            "sha256": "55dd24714b46ff0297630950d04cda1595a0da9b92e1323adbcc9e1607d2e999"
+          },
+          {
+            "id": "feedback-form",
+            "name": "Topic",
+            "bounds": [
+              1379,
+              17,
+              1702,
+              274
+            ],
+            "file": "preview-02/cards/feedback-form/phone-dark.png",
+            "pixels": [
+              323,
+              257
+            ],
+            "sha256": "b41091074845a50cb1902c60bf6d8161694cf8082f8b2ec4ade678676459f8b2"
+          },
+          {
+            "id": "book-appointment",
+            "name": "Book Appointment",
+            "bounds": [
+              1379,
+              290,
+              1702,
+              579
+            ],
+            "file": "preview-02/cards/book-appointment/phone-dark.png",
+            "pixels": [
+              323,
+              289
+            ],
+            "sha256": "696982e88e28ada09a7374f7261716644366f54129b0e3cfd0b84d49e20a5d14"
+          },
+          {
+            "id": "sleep-report",
+            "name": "Sleep Report",
+            "bounds": [
+              1379,
+              595,
+              1702,
+              926
+            ],
+            "file": "preview-02/cards/sleep-report/phone-dark.png",
+            "pixels": [
+              323,
+              331
+            ],
+            "sha256": "c2fca4a28ecbdc9ee70ac3391f7fcc18f834eac677ce008fd70ec789954497e7"
+          },
+          {
+            "id": "github-profile",
+            "name": "Profile",
+            "bounds": [
+              1379,
+              942,
+              1702,
+              1506
+            ],
+            "file": "preview-02/cards/github-profile/phone-dark.png",
+            "pixels": [
+              323,
+              564
+            ],
+            "sha256": "511e58be4b6958db12df41737882556bfb29a4567d5173538c92580f02d17650"
+          },
+          {
+            "id": "weekly-fitness-summary",
+            "name": "Weekly Fitness Summary",
+            "bounds": [
+              1719,
+              17,
+              2043,
+              276
+            ],
+            "file": "preview-02/cards/weekly-fitness-summary/phone-dark.png",
+            "pixels": [
+              324,
+              259
+            ],
+            "sha256": "a18f0c212fe320113e27d2d280e3f2cd2f651f2d27a0efbba2792e83b8f87662"
+          },
+          {
+            "id": "file-upload",
+            "name": "File Upload",
+            "bounds": [
+              1719,
+              292,
+              2043,
+              583
+            ],
+            "file": "preview-02/cards/file-upload/phone-dark.png",
+            "pixels": [
+              324,
+              291
+            ],
+            "sha256": "b5cc7345b3dd3f63884d158aab67385bebf958701ff3757c4f7a52e4edec6341"
+          },
+          {
+            "id": "analytics-card",
+            "name": "Analytics",
+            "bounds": [
+              1719,
+              598,
+              2043,
+              780
+            ],
+            "file": "preview-02/cards/analytics-card/phone-dark.png",
+            "pixels": [
+              324,
+              182
+            ],
+            "sha256": "17c8495b4305ab1b63ee98a8b92aa11efc303263e15cde4cb66835ea48b8f595"
+          },
+          {
+            "id": "usage-card",
+            "name": "5 days remaining in cycle",
+            "bounds": [
+              1719,
+              795,
+              2043,
+              1092
+            ],
+            "file": "preview-02/cards/usage-card/phone-dark.png",
+            "pixels": [
+              324,
+              297
+            ],
+            "sha256": "17f7e22d03eb0dfc8bf5f78aa998dcc85f8e7f0d534ad2f3aaaf23f9344942e0"
+          },
+          {
+            "id": "shortcuts",
+            "name": "Shortcuts",
+            "bounds": [
+              1719,
+              1107,
+              2043,
+              1404
+            ],
+            "file": "preview-02/cards/shortcuts/phone-dark.png",
+            "pixels": [
+              324,
+              297
+            ],
+            "sha256": "cebfed264c66f64f33f176d6a7b5872a8542e00b9204e1e2e4e2f0b86dd13c67"
+          },
+          {
+            "id": "anomaly-alert",
+            "name": "Get alerted for anomalies",
+            "bounds": [
+              2060,
+              17,
+              2383,
+              241
+            ],
+            "file": "preview-02/cards/anomaly-alert/phone-dark.png",
+            "pixels": [
+              323,
+              224
+            ],
+            "sha256": "ba6f884da902478a3a1beec99a3b4e022c09eb440958d6fd703fd978f0a08742"
+          },
+          {
+            "id": "live-waveform-card",
+            "name": "Live Audio Waveform",
+            "bounds": [
+              2060,
+              257,
+              2383,
+              512
+            ],
+            "file": "preview-02/cards/live-waveform-card/phone-dark.png",
+            "pixels": [
+              323,
+              255
+            ],
+            "sha256": "2b6f42ed37a890f71f0fda6ac29532b51147e1b2e333ae862e1a462b3702601a"
+          },
+          {
+            "id": "visitors",
+            "name": "Visitors",
+            "bounds": [
+              2060,
+              528,
+              2383,
+              798
+            ],
+            "file": "preview-02/cards/visitors/phone-dark.png",
+            "pixels": [
+              323,
+              270
+            ],
+            "sha256": "c6c1c37714d84e1f6cf95674625db554a1ab82bb9e085797f623a27feefc66a3"
+          },
+          {
+            "id": "contributions-activity",
+            "name": "Contributions & Activity",
+            "bounds": [
+              2060,
+              814,
+              2383,
+              1093
+            ],
+            "file": "preview-02/cards/contributions-activity/phone-dark.png",
+            "pixels": [
+              323,
+              279
+            ],
+            "sha256": "479b363ec5f2e811c73b5c3bfdf7da65a1ea2c0c4b51debe6b9aea93aa26a86c"
+          },
+          {
+            "id": "not-found",
+            "name": "404 - Not Found",
+            "bounds": [
+              2060,
+              1109,
+              2383,
+              1429
+            ],
+            "file": "preview-02/cards/not-found/phone-dark.png",
+            "pixels": [
+              323,
+              320
+            ],
+            "sha256": "8cc33943b96c7316f03c058ed85d488481b113bc6b423bd9ebdfd136063afbd9"
+          }
+        ],
+        "full": {
+          "file": "preview-02/full-phone-dark.png",
+          "pixels": [
+            2400,
+            1973
+          ],
+          "sha256": "92d51ee0c6149d6b6ca7c929adb7db723e101927fbb1cf7b28595c5395c55823"
+        },
+        "scroll": {
+          "x": [
+            0,
+            326,
+            652,
+            978,
+            1304,
+            1630,
+            1956,
+            2042
+          ],
+          "y": [
+            0,
+            569,
+            1138,
+            1372
+          ],
+          "coveredPixels": 4735200
+        },
+        "images": [
+          [
+            "https://images.unsplash.com/photo-1604076850742-4c7221f3101b?q=80&w=1887&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+            1887
+          ]
+        ]
+      }
+    },
+    "preview-03": {
+      "desktop-light": {
+        "url": "https://ui.shadcn.com/create?base=base&preset=b0&item=preview-03",
+        "iframe": "https://ui.shadcn.com/preview/base/preview-03?preset=b0&item=preview-03&style=nova",
+        "viewport": [
+          1176,
+          906
+        ],
+        "full": {
+          "file": "preview-03/full-desktop-light.png",
+          "pixels": [
+            1176,
+            906
+          ],
+          "sha256": "9a3bf02fd98192d109e42095031388368cd1cc32fb728f8ec7f0dcb6d8f68def"
+        },
+        "cards": []
+      },
+      "desktop-dark": {
+        "url": "https://ui.shadcn.com/create?base=base&preset=b0&item=preview-03",
+        "iframe": "https://ui.shadcn.com/preview/base/preview-03?preset=b0&item=preview-03&style=nova",
+        "viewport": [
+          1176,
+          906
+        ],
+        "full": {
+          "file": "preview-03/full-desktop-dark.png",
+          "pixels": [
+            1176,
+            906
+          ],
+          "sha256": "3c907d2291db3fc7d82be1f6cc29549ae99832e38b1048c30f3d3c54ce9f638e"
+        },
+        "cards": []
+      },
+      "phone-light": {
+        "url": "https://ui.shadcn.com/create?base=base&preset=b0&item=preview-03",
+        "iframe": "https://ui.shadcn.com/preview/base/preview-03?preset=b0&item=preview-03&style=nova",
+        "viewport": [
+          358,
+          601
+        ],
+        "full": {
+          "file": "preview-03/full-phone-light.png",
+          "pixels": [
+            358,
+            601
+          ],
+          "sha256": "378ef34669d38f98b54a10ec41a0a08202463d71231878d5adfb994446b4f323"
+        },
+        "cards": []
+      },
+      "phone-dark": {
+        "url": "https://ui.shadcn.com/create?base=base&preset=b0&item=preview-03",
+        "iframe": "https://ui.shadcn.com/preview/base/preview-03?preset=b0&item=preview-03&style=nova",
+        "viewport": [
+          358,
+          601
+        ],
+        "full": {
+          "file": "preview-03/full-phone-dark.png",
+          "pixels": [
+            358,
+            601
+          ],
+          "sha256": "3d4fed67245992d1ae7abb979689819575a5f920a102b57c162bce62516745d9"
+        },
+        "cards": []
+      }
+    }
+  }
+}
