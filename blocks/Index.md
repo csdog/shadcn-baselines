@@ -1,6 +1,17 @@
 # shadcn Blocks
 
-收录官网 Blocks 首页及固定上游注册表的全部 30 个 Base UI block。独立预览采用 Nova。官网首页包含其原有的 New York 预览。
+官网 Blocks 首页和分类页各保留完整页面，另从官网的同一预览地址独立采集每个 New York block。
+
+| 内容 | 范围 | 基准 |
+| --- | --- | --- |
+| 完整页面 | Blocks 首页、Sidebar、Login、Signup | [桌面和手机 · 深浅色](gallery/Index.md) |
+| 独立 block | Dashboard 1 个、Sidebar 16 个、Login 5 个、Signup 5 个 | [27 个 block · 桌面和手机 · 深浅色](examples/Index.md) |
+
+桌面视口为 1440 × 1000，手机视口为 390 × 844，设备像素比为 1。完整页面保留官网桌面的嵌入预览和手机的图片预览。独立 block 保留官网直达预览的真实断点及页面滚动范围。截图在 Chromium 的减少动态效果模式下采集，等待可见图片、字体和 Dashboard 图表就绪。 [覆盖清单、来源地址和 PNG 校验值](coverage.json)
+
+## 历史桌面基准
+
+旧记录包含官网 Blocks 首页及固定注册表的 30 个 Base UI block 独立预览。独立预览使用 Nova。
 
 每个场景使用 1440 × 1000 的 Chromium 桌面视口，采集深浅色。 [采集记录](provenance.json)
 

@@ -1,0 +1,4159 @@
+{
+  "schema": 1,
+  "captureDateUtc": "2026-12-08",
+  "source": "https://ui.shadcn.com/blocks",
+  "browser": "Chromium 156.0.8078.79",
+  "locale": "en-US",
+  "timezone": "UTC",
+  "prefersReducedMotion": "reduce",
+  "deviceScaleFactor": 1,
+  "profiles": {
+    "desktop": {
+      "width": 1440,
+      "height": 1000,
+      "touch": false
+    },
+    "phone": {
+      "width": 390,
+      "height": 844,
+      "touch": true
+    }
+  },
+  "listingRoutes": {
+    "all": {
+      "path": "/blocks",
+      "embeddedExamples": [
+        "dashboard-01",
+        "sidebar-07",
+        "sidebar-03",
+        "login-03",
+        "login-04"
+      ]
+    },
+    "sidebar": {
+      "path": "/blocks/sidebar",
+      "embeddedExamples": [
+        "sidebar-01",
+        "sidebar-02",
+        "sidebar-03",
+        "sidebar-04",
+        "sidebar-05",
+        "sidebar-06",
+        "sidebar-07",
+        "sidebar-08",
+        "sidebar-09",
+        "sidebar-10",
+        "sidebar-11",
+        "sidebar-12",
+        "sidebar-13",
+        "sidebar-14",
+        "sidebar-15",
+        "sidebar-16"
+      ]
+    },
+    "login": {
+      "path": "/blocks/login",
+      "embeddedExamples": [
+        "login-01",
+        "login-02",
+        "login-03",
+        "login-04",
+        "login-05"
+      ]
+    },
+    "signup": {
+      "path": "/blocks/signup",
+      "embeddedExamples": [
+        "signup-01",
+        "signup-02",
+        "signup-03",
+        "signup-04",
+        "signup-05"
+      ]
+    }
+  },
+  "standaloneStyle": "new-york-v4",
+  "uniqueListedExamples": [
+    "dashboard-01",
+    "sidebar-07",
+    "sidebar-03",
+    "login-03",
+    "login-04",
+    "sidebar-01",
+    "sidebar-02",
+    "sidebar-04",
+    "sidebar-05",
+    "sidebar-06",
+    "sidebar-08",
+    "sidebar-09",
+    "sidebar-10",
+    "sidebar-11",
+    "sidebar-12",
+    "sidebar-13",
+    "sidebar-14",
+    "sidebar-15",
+    "sidebar-16",
+    "login-01",
+    "login-02",
+    "login-05",
+    "signup-01",
+    "signup-02",
+    "signup-03",
+    "signup-04",
+    "signup-05"
+  ],
+  "captures": [
+    {
+      "file": "examples/dashboard-01/desktop-dark.png",
+      "url": "https://ui.shadcn.com/view/new-york-v4/dashboard-01",
+      "profile": "desktop",
+      "theme": "dark",
+      "width": 1440,
+      "height": 1436,
+      "sha256": "1f6e39f59a79936e70ca5b2cdcb2a75b3108d0e75a423a78dce49e959f81a64e",
+      "documentTitle": "dashboard-01 - shadcn/ui",
+      "embeddedExamples": [],
+      "imgElements": [
+        {
+          "src": "https://ui.shadcn.com/avatars/shadcn.jpg",
+          "width": 400,
+          "height": 400
+        }
+      ],
+      "resourceFailures": []
+    },
+    {
+      "file": "examples/dashboard-01/desktop-light.png",
+      "url": "https://ui.shadcn.com/view/new-york-v4/dashboard-01",
+      "profile": "desktop",
+      "theme": "light",
+      "width": 1440,
+      "height": 1436,
+      "sha256": "af81e477d987940cc1619a8cf6c4b5200953c207764597afd66aaa4b1ac54078",
+      "documentTitle": "dashboard-01 - shadcn/ui",
+      "embeddedExamples": [],
+      "imgElements": [
+        {
+          "src": "https://ui.shadcn.com/avatars/shadcn.jpg",
+          "width": 400,
+          "height": 400
+        }
+      ],
+      "resourceFailures": []
+    },
+    {
+      "file": "examples/dashboard-01/phone-dark.png",
+      "url": "https://ui.shadcn.com/view/new-york-v4/dashboard-01",
+      "profile": "phone",
+      "theme": "dark",
+      "width": 390,
+      "height": 1956,
+      "sha256": "37f4203c27b8a346ba99f8a4a0da4833f9c4051b1cc8f758a82f82a1db19727b",
+      "documentTitle": "dashboard-01 - shadcn/ui",
+      "embeddedExamples": [],
+      "imgElements": [],
+      "resourceFailures": []
+    },
+    {
+      "file": "examples/dashboard-01/phone-light.png",
+      "url": "https://ui.shadcn.com/view/new-york-v4/dashboard-01",
+      "profile": "phone",
+      "theme": "light",
+      "width": 390,
+      "height": 1956,
+      "sha256": "b73f4437ebfa00c3ab13dfd58a4fedecac08c8d2fb43dddbd8a68b16a6d7571d",
+      "documentTitle": "dashboard-01 - shadcn/ui",
+      "embeddedExamples": [],
+      "imgElements": [],
+      "resourceFailures": []
+    },
+    {
+      "file": "examples/login-01/desktop-dark.png",
+      "url": "https://ui.shadcn.com/view/new-york-v4/login-01",
+      "profile": "desktop",
+      "theme": "dark",
+      "width": 1440,
+      "height": 1000,
+      "sha256": "3bbb072b083657b3d89ef57e1b1581d10c9fbebde9a68069746e3f13863d193d",
+      "documentTitle": "login-01 - shadcn/ui",
+      "embeddedExamples": [],
+      "imgElements": [],
+      "resourceFailures": []
+    },
+    {
+      "file": "examples/login-01/desktop-light.png",
+      "url": "https://ui.shadcn.com/view/new-york-v4/login-01",
+      "profile": "desktop",
+      "theme": "light",
+      "width": 1440,
+      "height": 1000,
+      "sha256": "90537e40011999f5cc2b7c5579bef506377ae8e0bb981d6c8c0398f8a0d4a77a",
+      "documentTitle": "login-01 - shadcn/ui",
+      "embeddedExamples": [],
+      "imgElements": [],
+      "resourceFailures": []
+    },
+    {
+      "file": "examples/login-01/phone-dark.png",
+      "url": "https://ui.shadcn.com/view/new-york-v4/login-01",
+      "profile": "phone",
+      "theme": "dark",
+      "width": 390,
+      "height": 844,
+      "sha256": "ee5cc00f17bd4a692f1f85b96a16f0d8edb5584fc0bb4d13437379c6bd7b3a93",
+      "documentTitle": "login-01 - shadcn/ui",
+      "embeddedExamples": [],
+      "imgElements": [],
+      "resourceFailures": []
+    },
+    {
+      "file": "examples/login-01/phone-light.png",
+      "url": "https://ui.shadcn.com/view/new-york-v4/login-01",
+      "profile": "phone",
+      "theme": "light",
+      "width": 390,
+      "height": 844,
+      "sha256": "2b73d134bbaef041df6209f4923f8137d7df308275ce634ecfc4fdca8a831649",
+      "documentTitle": "login-01 - shadcn/ui",
+      "embeddedExamples": [],
+      "imgElements": [],
+      "resourceFailures": []
+    },
+    {
+      "file": "examples/login-02/desktop-dark.png",
+      "url": "https://ui.shadcn.com/view/new-york-v4/login-02",
+      "profile": "desktop",
+      "theme": "dark",
+      "width": 1440,
+      "height": 1000,
+      "sha256": "d3ea40568fab91fec9d95e4d3383dcf0dc988cf5a8419a094b5ca0eb0f33a357",
+      "documentTitle": "login-02 - shadcn/ui",
+      "embeddedExamples": [],
+      "imgElements": [
+        {
+          "src": "https://ui.shadcn.com/placeholder.svg",
+          "width": 1200,
+          "height": 1200
+        }
+      ],
+      "resourceFailures": []
+    },
+    {
+      "file": "examples/login-02/desktop-light.png",
+      "url": "https://ui.shadcn.com/view/new-york-v4/login-02",
+      "profile": "desktop",
+      "theme": "light",
+      "width": 1440,
+      "height": 1000,
+      "sha256": "b087cb149a7c31bab14aaadc581572d88389388f0780e8f5dcf1d7d8d59af541",
+      "documentTitle": "login-02 - shadcn/ui",
+      "embeddedExamples": [],
+      "imgElements": [
+        {
+          "src": "https://ui.shadcn.com/placeholder.svg",
+          "width": 1200,
+          "height": 1200
+        }
+      ],
+      "resourceFailures": []
+    },
+    {
+      "file": "examples/login-02/phone-dark.png",
+      "url": "https://ui.shadcn.com/view/new-york-v4/login-02",
+      "profile": "phone",
+      "theme": "dark",
+      "width": 390,
+      "height": 844,
+      "sha256": "aa584acd6b32dfda9f7e6c795231458f29f78d0646ab4a964c9d041cf88ade45",
+      "documentTitle": "login-02 - shadcn/ui",
+      "embeddedExamples": [],
+      "imgElements": [],
+      "resourceFailures": []
+    },
+    {
+      "file": "examples/login-02/phone-light.png",
+      "url": "https://ui.shadcn.com/view/new-york-v4/login-02",
+      "profile": "phone",
+      "theme": "light",
+      "width": 390,
+      "height": 844,
+      "sha256": "4f6f626832ef699d36defb856e3cffd9c83a92c42f4b8d58175c947b0a4205eb",
+      "documentTitle": "login-02 - shadcn/ui",
+      "embeddedExamples": [],
+      "imgElements": [],
+      "resourceFailures": []
+    },
+    {
+      "file": "examples/login-03/desktop-dark.png",
+      "url": "https://ui.shadcn.com/view/new-york-v4/login-03",
+      "profile": "desktop",
+      "theme": "dark",
+      "width": 1440,
+      "height": 1000,
+      "sha256": "32e05fc932bf7f9b8534c77b06d2f7309e447ff248a2195a4ed0d3f94500b7c9",
+      "documentTitle": "login-03 - shadcn/ui",
+      "embeddedExamples": [],
+      "imgElements": [],
+      "resourceFailures": []
+    },
+    {
+      "file": "examples/login-03/desktop-light.png",
+      "url": "https://ui.shadcn.com/view/new-york-v4/login-03",
+      "profile": "desktop",
+      "theme": "light",
+      "width": 1440,
+      "height": 1000,
+      "sha256": "f8aac947eb9cbc17fd76621b096ceab76dd8b3dc7b02bfdd2ec46b00a56bea1a",
+      "documentTitle": "login-03 - shadcn/ui",
+      "embeddedExamples": [],
+      "imgElements": [],
+      "resourceFailures": []
+    },
+    {
+      "file": "examples/login-03/phone-dark.png",
+      "url": "https://ui.shadcn.com/view/new-york-v4/login-03",
+      "profile": "phone",
+      "theme": "dark",
+      "width": 390,
+      "height": 844,
+      "sha256": "ea1931e816d010ad25be5e1276fff3df22bf76f4b62246d27ab1f9fac664623b",
+      "documentTitle": "login-03 - shadcn/ui",
+      "embeddedExamples": [],
+      "imgElements": [],
+      "resourceFailures": []
+    },
+    {
+      "file": "examples/login-03/phone-light.png",
+      "url": "https://ui.shadcn.com/view/new-york-v4/login-03",
+      "profile": "phone",
+      "theme": "light",
+      "width": 390,
+      "height": 844,
+      "sha256": "22f92864fbd49d1f8bd391fad176919bf27778a2e1cc37eaba2d9d26db799edb",
+      "documentTitle": "login-03 - shadcn/ui",
+      "embeddedExamples": [],
+      "imgElements": [],
+      "resourceFailures": []
+    },
+    {
+      "file": "examples/login-04/desktop-dark.png",
+      "url": "https://ui.shadcn.com/view/new-york-v4/login-04",
+      "profile": "desktop",
+      "theme": "dark",
+      "width": 1440,
+      "height": 1000,
+      "sha256": "8eefc227f0a465f4c1269b4462096421394c3892dba2484a4f68fd38e130b7ae",
+      "documentTitle": "login-04 - shadcn/ui",
+      "embeddedExamples": [],
+      "imgElements": [
+        {
+          "src": "https://ui.shadcn.com/placeholder.svg",
+          "width": 1200,
+          "height": 1200
+        }
+      ],
+      "resourceFailures": []
+    },
+    {
+      "file": "examples/login-04/desktop-light.png",
+      "url": "https://ui.shadcn.com/view/new-york-v4/login-04",
+      "profile": "desktop",
+      "theme": "light",
+      "width": 1440,
+      "height": 1000,
+      "sha256": "3a467db27136b73ab00d18758c987b951b22c1654cf5c60302b8c36f3a74ac21",
+      "documentTitle": "login-04 - shadcn/ui",
+      "embeddedExamples": [],
+      "imgElements": [
+        {
+          "src": "https://ui.shadcn.com/placeholder.svg",
+          "width": 1200,
+          "height": 1200
+        }
+      ],
+      "resourceFailures": []
+    },
+    {
+      "file": "examples/login-04/phone-dark.png",
+      "url": "https://ui.shadcn.com/view/new-york-v4/login-04",
+      "profile": "phone",
+      "theme": "dark",
+      "width": 390,
+      "height": 844,
+      "sha256": "f0615bd863efef4f3b47d798b66c9b27ce88dff74a6a84b86c5faf54e9ebacaa",
+      "documentTitle": "login-04 - shadcn/ui",
+      "embeddedExamples": [],
+      "imgElements": [],
+      "resourceFailures": []
+    },
+    {
+      "file": "examples/login-04/phone-light.png",
+      "url": "https://ui.shadcn.com/view/new-york-v4/login-04",
+      "profile": "phone",
+      "theme": "light",
+      "width": 390,
+      "height": 844,
+      "sha256": "9259d316fb4692dffb2b3b000d0b46bccc38791f5dcbed5788e1fa4b7bd5253c",
+      "documentTitle": "login-04 - shadcn/ui",
+      "embeddedExamples": [],
+      "imgElements": [],
+      "resourceFailures": []
+    },
+    {
+      "file": "examples/login-05/desktop-dark.png",
+      "url": "https://ui.shadcn.com/view/new-york-v4/login-05",
+      "profile": "desktop",
+      "theme": "dark",
+      "width": 1440,
+      "height": 1000,
+      "sha256": "a24817a471e26a919677230429e6a5f13ee2b6633cf45624ed7dfb5d868e8e7f",
+      "documentTitle": "login-05 - shadcn/ui",
+      "embeddedExamples": [],
+      "imgElements": [],
+      "resourceFailures": []
+    },
+    {
+      "file": "examples/login-05/desktop-light.png",
+      "url": "https://ui.shadcn.com/view/new-york-v4/login-05",
+      "profile": "desktop",
+      "theme": "light",
+      "width": 1440,
+      "height": 1000,
+      "sha256": "e7d69f3625d53945117ff0bb8e889015d968c4185247aaea8c592fa9b9e5d821",
+      "documentTitle": "login-05 - shadcn/ui",
+      "embeddedExamples": [],
+      "imgElements": [],
+      "resourceFailures": []
+    },
+    {
+      "file": "examples/login-05/phone-dark.png",
+      "url": "https://ui.shadcn.com/view/new-york-v4/login-05",
+      "profile": "phone",
+      "theme": "dark",
+      "width": 390,
+      "height": 844,
+      "sha256": "841db72540648b5965c38bcaa09733372ee9121f847d3a621f9e6981a0832250",
+      "documentTitle": "login-05 - shadcn/ui",
+      "embeddedExamples": [],
+      "imgElements": [],
+      "resourceFailures": []
+    },
+    {
+      "file": "examples/login-05/phone-light.png",
+      "url": "https://ui.shadcn.com/view/new-york-v4/login-05",
+      "profile": "phone",
+      "theme": "light",
+      "width": 390,
+      "height": 844,
+      "sha256": "b39dd12cf5a2fd0f6101177bb7143aa3a4d5c46f45078b9190b5e65f2624b02a",
+      "documentTitle": "login-05 - shadcn/ui",
+      "embeddedExamples": [],
+      "imgElements": [],
+      "resourceFailures": []
+    },
+    {
+      "file": "examples/sidebar-01/desktop-dark.png",
+      "url": "https://ui.shadcn.com/view/new-york-v4/sidebar-01",
+      "profile": "desktop",
+      "theme": "dark",
+      "width": 1440,
+      "height": 1000,
+      "sha256": "efa9275059b48df025b830a1177544edc87eb327d72e5d0b335e00c808a4b93a",
+      "documentTitle": "sidebar-01 - shadcn/ui",
+      "embeddedExamples": [],
+      "imgElements": [],
+      "resourceFailures": []
+    },
+    {
+      "file": "examples/sidebar-01/desktop-light.png",
+      "url": "https://ui.shadcn.com/view/new-york-v4/sidebar-01",
+      "profile": "desktop",
+      "theme": "light",
+      "width": 1440,
+      "height": 1000,
+      "sha256": "6f826142e7ce1fedfb4f87713bf5610f3cbccb7e14d4fc082ed1b537a13a9f62",
+      "documentTitle": "sidebar-01 - shadcn/ui",
+      "embeddedExamples": [],
+      "imgElements": [],
+      "resourceFailures": []
+    },
+    {
+      "file": "examples/sidebar-01/phone-dark.png",
+      "url": "https://ui.shadcn.com/view/new-york-v4/sidebar-01",
+      "profile": "phone",
+      "theme": "dark",
+      "width": 390,
+      "height": 1592,
+      "sha256": "cf5f1c1dda93be6450c976874c76f8cb48d6e5957ee623241e7d9fe1a2a1e7db",
+      "documentTitle": "sidebar-01 - shadcn/ui",
+      "embeddedExamples": [],
+      "imgElements": [],
+      "resourceFailures": []
+    },
+    {
+      "file": "examples/sidebar-01/phone-light.png",
+      "url": "https://ui.shadcn.com/view/new-york-v4/sidebar-01",
+      "profile": "phone",
+      "theme": "light",
+      "width": 390,
+      "height": 1592,
+      "sha256": "0618a331904c78609479a4df9c78f06ce30f5b5f046aad0a8156087a6b443d7d",
+      "documentTitle": "sidebar-01 - shadcn/ui",
+      "embeddedExamples": [],
+      "imgElements": [],
+      "resourceFailures": []
+    },
+    {
+      "file": "examples/sidebar-02/desktop-dark.png",
+      "url": "https://ui.shadcn.com/view/new-york-v4/sidebar-02",
+      "profile": "desktop",
+      "theme": "dark",
+      "width": 1440,
+      "height": 1616,
+      "sha256": "b2384fb4ac5685671ded77c1e29d1e7665e85a0e34fb96e8798a0a938d209f75",
+      "documentTitle": "sidebar-02 - shadcn/ui",
+      "embeddedExamples": [],
+      "imgElements": [],
+      "resourceFailures": []
+    },
+    {
+      "file": "examples/sidebar-02/desktop-light.png",
+      "url": "https://ui.shadcn.com/view/new-york-v4/sidebar-02",
+      "profile": "desktop",
+      "theme": "light",
+      "width": 1440,
+      "height": 1616,
+      "sha256": "e12ee78715473bf75e9c267d1feebe61e4bb0238aaa822f8c68968ce4d079b71",
+      "documentTitle": "sidebar-02 - shadcn/ui",
+      "embeddedExamples": [],
+      "imgElements": [],
+      "resourceFailures": []
+    },
+    {
+      "file": "examples/sidebar-02/phone-dark.png",
+      "url": "https://ui.shadcn.com/view/new-york-v4/sidebar-02",
+      "profile": "phone",
+      "theme": "dark",
+      "width": 390,
+      "height": 1616,
+      "sha256": "cf877dc3711bc7b5bf94be5b5de13996d9b64064e54b506b5b78f2c7de06ff4b",
+      "documentTitle": "sidebar-02 - shadcn/ui",
+      "embeddedExamples": [],
+      "imgElements": [],
+      "resourceFailures": []
+    },
+    {
+      "file": "examples/sidebar-02/phone-light.png",
+      "url": "https://ui.shadcn.com/view/new-york-v4/sidebar-02",
+      "profile": "phone",
+      "theme": "light",
+      "width": 390,
+      "height": 1616,
+      "sha256": "964474c45ac9b8d1df29333e0297458b059193610d4bdc94a6055cd3865d9553",
+      "documentTitle": "sidebar-02 - shadcn/ui",
+      "embeddedExamples": [],
+      "imgElements": [],
+      "resourceFailures": []
+    },
+    {
+      "file": "examples/sidebar-03/desktop-dark.png",
+      "url": "https://ui.shadcn.com/view/new-york-v4/sidebar-03",
+      "profile": "desktop",
+      "theme": "dark",
+      "width": 1440,
+      "height": 1000,
+      "sha256": "81619bd1c9c1b2430b2b7ce608e7a733ca74e5494e46240891b96e90db97ad5c",
+      "documentTitle": "sidebar-03 - shadcn/ui",
+      "embeddedExamples": [],
+      "imgElements": [],
+      "resourceFailures": []
+    },
+    {
+      "file": "examples/sidebar-03/desktop-light.png",
+      "url": "https://ui.shadcn.com/view/new-york-v4/sidebar-03",
+      "profile": "desktop",
+      "theme": "light",
+      "width": 1440,
+      "height": 1000,
+      "sha256": "c2a8d78b4e879a349454a0848e64b7eb209bbaabebd217326ed611b3ce0dda22",
+      "documentTitle": "sidebar-03 - shadcn/ui",
+      "embeddedExamples": [],
+      "imgElements": [],
+      "resourceFailures": []
+    },
+    {
+      "file": "examples/sidebar-03/phone-dark.png",
+      "url": "https://ui.shadcn.com/view/new-york-v4/sidebar-03",
+      "profile": "phone",
+      "theme": "dark",
+      "width": 390,
+      "height": 1592,
+      "sha256": "6f03262c7592dd2e8b2f0a4426c6032927f42d2b60f9f2c8a68424595f3759e0",
+      "documentTitle": "sidebar-03 - shadcn/ui",
+      "embeddedExamples": [],
+      "imgElements": [],
+      "resourceFailures": []
+    },
+    {
+      "file": "examples/sidebar-03/phone-light.png",
+      "url": "https://ui.shadcn.com/view/new-york-v4/sidebar-03",
+      "profile": "phone",
+      "theme": "light",
+      "width": 390,
+      "height": 1592,
+      "sha256": "92242c26ee857d110272e1d0b7af0a2ed279536a463eb60b9b9744dae95c76ff",
+      "documentTitle": "sidebar-03 - shadcn/ui",
+      "embeddedExamples": [],
+      "imgElements": [],
+      "resourceFailures": []
+    },
+    {
+      "file": "examples/sidebar-04/desktop-dark.png",
+      "url": "https://ui.shadcn.com/view/new-york-v4/sidebar-04",
+      "profile": "desktop",
+      "theme": "dark",
+      "width": 1440,
+      "height": 1000,
+      "sha256": "315a6fa522f27c74249b2eb4e74078a8907bc35ec36956bae10ff70898bb31f2",
+      "documentTitle": "sidebar-04 - shadcn/ui",
+      "embeddedExamples": [],
+      "imgElements": [],
+      "resourceFailures": []
+    },
+    {
+      "file": "examples/sidebar-04/desktop-light.png",
+      "url": "https://ui.shadcn.com/view/new-york-v4/sidebar-04",
+      "profile": "desktop",
+      "theme": "light",
+      "width": 1440,
+      "height": 1000,
+      "sha256": "7704d780e5a746ad2128a80fec3726941dc30cf2704266855950b0373b41c97a",
+      "documentTitle": "sidebar-04 - shadcn/ui",
+      "embeddedExamples": [],
+      "imgElements": [],
+      "resourceFailures": []
+    },
+    {
+      "file": "examples/sidebar-04/phone-dark.png",
+      "url": "https://ui.shadcn.com/view/new-york-v4/sidebar-04",
+      "profile": "phone",
+      "theme": "dark",
+      "width": 390,
+      "height": 1576,
+      "sha256": "15d3499c8945335d60453f3f4beb834d9af1d19fac17c53bb519dfec680e0179",
+      "documentTitle": "sidebar-04 - shadcn/ui",
+      "embeddedExamples": [],
+      "imgElements": [],
+      "resourceFailures": []
+    },
+    {
+      "file": "examples/sidebar-04/phone-light.png",
+      "url": "https://ui.shadcn.com/view/new-york-v4/sidebar-04",
+      "profile": "phone",
+      "theme": "light",
+      "width": 390,
+      "height": 1576,
+      "sha256": "aa2cbf1e415282d812dafff2e8382e134043f23117fe82e0672c4e5c3d0f01c5",
+      "documentTitle": "sidebar-04 - shadcn/ui",
+      "embeddedExamples": [],
+      "imgElements": [],
+      "resourceFailures": []
+    },
+    {
+      "file": "examples/sidebar-05/desktop-dark.png",
+      "url": "https://ui.shadcn.com/view/new-york-v4/sidebar-05",
+      "profile": "desktop",
+      "theme": "dark",
+      "width": 1440,
+      "height": 1000,
+      "sha256": "5876b52129213561b1e559c410ba52d88b8f606c6dd2576a6d4b1ded0e87709e",
+      "documentTitle": "sidebar-05 - shadcn/ui",
+      "embeddedExamples": [],
+      "imgElements": [],
+      "resourceFailures": []
+    },
+    {
+      "file": "examples/sidebar-05/desktop-light.png",
+      "url": "https://ui.shadcn.com/view/new-york-v4/sidebar-05",
+      "profile": "desktop",
+      "theme": "light",
+      "width": 1440,
+      "height": 1000,
+      "sha256": "1a9b58fddc9a3e95e17986773eb7def7e37095deb5d31a77c6e7f1930ca49536",
+      "documentTitle": "sidebar-05 - shadcn/ui",
+      "embeddedExamples": [],
+      "imgElements": [],
+      "resourceFailures": []
+    },
+    {
+      "file": "examples/sidebar-05/phone-dark.png",
+      "url": "https://ui.shadcn.com/view/new-york-v4/sidebar-05",
+      "profile": "phone",
+      "theme": "dark",
+      "width": 390,
+      "height": 1592,
+      "sha256": "cf5f1c1dda93be6450c976874c76f8cb48d6e5957ee623241e7d9fe1a2a1e7db",
+      "documentTitle": "sidebar-05 - shadcn/ui",
+      "embeddedExamples": [],
+      "imgElements": [],
+      "resourceFailures": []
+    },
+    {
+      "file": "examples/sidebar-05/phone-light.png",
+      "url": "https://ui.shadcn.com/view/new-york-v4/sidebar-05",
+      "profile": "phone",
+      "theme": "light",
+      "width": 390,
+      "height": 1592,
+      "sha256": "0618a331904c78609479a4df9c78f06ce30f5b5f046aad0a8156087a6b443d7d",
+      "documentTitle": "sidebar-05 - shadcn/ui",
+      "embeddedExamples": [],
+      "imgElements": [],
+      "resourceFailures": []
+    },
+    {
+      "file": "examples/sidebar-06/desktop-dark.png",
+      "url": "https://ui.shadcn.com/view/new-york-v4/sidebar-06",
+      "profile": "desktop",
+      "theme": "dark",
+      "width": 1440,
+      "height": 1000,
+      "sha256": "031698d6fa0286b2ef939fee1dddb880ab811ffb09e5986dde4c9043f960d2b4",
+      "documentTitle": "sidebar-06 - shadcn/ui",
+      "embeddedExamples": [],
+      "imgElements": [],
+      "resourceFailures": []
+    },
+    {
+      "file": "examples/sidebar-06/desktop-light.png",
+      "url": "https://ui.shadcn.com/view/new-york-v4/sidebar-06",
+      "profile": "desktop",
+      "theme": "light",
+      "width": 1440,
+      "height": 1000,
+      "sha256": "979f60bf6326d3d45ed1b5890b20b44fb401bc1d0de89213041531a3162f0187",
+      "documentTitle": "sidebar-06 - shadcn/ui",
+      "embeddedExamples": [],
+      "imgElements": [],
+      "resourceFailures": []
+    },
+    {
+      "file": "examples/sidebar-06/phone-dark.png",
+      "url": "https://ui.shadcn.com/view/new-york-v4/sidebar-06",
+      "profile": "phone",
+      "theme": "dark",
+      "width": 390,
+      "height": 1592,
+      "sha256": "cf5f1c1dda93be6450c976874c76f8cb48d6e5957ee623241e7d9fe1a2a1e7db",
+      "documentTitle": "sidebar-06 - shadcn/ui",
+      "embeddedExamples": [],
+      "imgElements": [],
+      "resourceFailures": []
+    },
+    {
+      "file": "examples/sidebar-06/phone-light.png",
+      "url": "https://ui.shadcn.com/view/new-york-v4/sidebar-06",
+      "profile": "phone",
+      "theme": "light",
+      "width": 390,
+      "height": 1592,
+      "sha256": "0fe96e88f594386299d16e297a70be7e29c323b77924dc375c523068f528603d",
+      "documentTitle": "sidebar-06 - shadcn/ui",
+      "embeddedExamples": [],
+      "imgElements": [],
+      "resourceFailures": []
+    },
+    {
+      "file": "examples/sidebar-07/desktop-dark.png",
+      "url": "https://ui.shadcn.com/view/new-york-v4/sidebar-07",
+      "profile": "desktop",
+      "theme": "dark",
+      "width": 1440,
+      "height": 1000,
+      "sha256": "2592a39c436397992ccb9a309f4f3ac71d46a5e5ae3d3da682a45b28c2ccd1ef",
+      "documentTitle": "sidebar-07 - shadcn/ui",
+      "embeddedExamples": [],
+      "imgElements": [],
+      "resourceFailures": []
+    },
+    {
+      "file": "examples/sidebar-07/desktop-light.png",
+      "url": "https://ui.shadcn.com/view/new-york-v4/sidebar-07",
+      "profile": "desktop",
+      "theme": "light",
+      "width": 1440,
+      "height": 1000,
+      "sha256": "f0ba592e03a5874e3eefbcaef96317b383799d0aa8601e46f74fe1bc1079ebbf",
+      "documentTitle": "sidebar-07 - shadcn/ui",
+      "embeddedExamples": [],
+      "imgElements": [],
+      "resourceFailures": []
+    },
+    {
+      "file": "examples/sidebar-07/phone-dark.png",
+      "url": "https://ui.shadcn.com/view/new-york-v4/sidebar-07",
+      "profile": "phone",
+      "theme": "dark",
+      "width": 390,
+      "height": 1576,
+      "sha256": "15d3499c8945335d60453f3f4beb834d9af1d19fac17c53bb519dfec680e0179",
+      "documentTitle": "sidebar-07 - shadcn/ui",
+      "embeddedExamples": [],
+      "imgElements": [],
+      "resourceFailures": []
+    },
+    {
+      "file": "examples/sidebar-07/phone-light.png",
+      "url": "https://ui.shadcn.com/view/new-york-v4/sidebar-07",
+      "profile": "phone",
+      "theme": "light",
+      "width": 390,
+      "height": 1576,
+      "sha256": "aa2cbf1e415282d812dafff2e8382e134043f23117fe82e0672c4e5c3d0f01c5",
+      "documentTitle": "sidebar-07 - shadcn/ui",
+      "embeddedExamples": [],
+      "imgElements": [],
+      "resourceFailures": []
+    },
+    {
+      "file": "examples/sidebar-08/desktop-dark.png",
+      "url": "https://ui.shadcn.com/view/new-york-v4/sidebar-08",
+      "profile": "desktop",
+      "theme": "dark",
+      "width": 1440,
+      "height": 1000,
+      "sha256": "a7ff86fc9473e5bf8606082e0d379b5eec5d210694b53dac0d1ccfff1103c3e6",
+      "documentTitle": "sidebar-08 - shadcn/ui",
+      "embeddedExamples": [],
+      "imgElements": [],
+      "resourceFailures": []
+    },
+    {
+      "file": "examples/sidebar-08/desktop-light.png",
+      "url": "https://ui.shadcn.com/view/new-york-v4/sidebar-08",
+      "profile": "desktop",
+      "theme": "light",
+      "width": 1440,
+      "height": 1000,
+      "sha256": "1c0888581525f99f1b2b77c5a8195e83afa1aec95b80be3e9ca93f6974db8fe4",
+      "documentTitle": "sidebar-08 - shadcn/ui",
+      "embeddedExamples": [],
+      "imgElements": [],
+      "resourceFailures": []
+    },
+    {
+      "file": "examples/sidebar-08/phone-dark.png",
+      "url": "https://ui.shadcn.com/view/new-york-v4/sidebar-08",
+      "profile": "phone",
+      "theme": "dark",
+      "width": 390,
+      "height": 1576,
+      "sha256": "15d3499c8945335d60453f3f4beb834d9af1d19fac17c53bb519dfec680e0179",
+      "documentTitle": "sidebar-08 - shadcn/ui",
+      "embeddedExamples": [],
+      "imgElements": [],
+      "resourceFailures": []
+    },
+    {
+      "file": "examples/sidebar-08/phone-light.png",
+      "url": "https://ui.shadcn.com/view/new-york-v4/sidebar-08",
+      "profile": "phone",
+      "theme": "light",
+      "width": 390,
+      "height": 1576,
+      "sha256": "aa2cbf1e415282d812dafff2e8382e134043f23117fe82e0672c4e5c3d0f01c5",
+      "documentTitle": "sidebar-08 - shadcn/ui",
+      "embeddedExamples": [],
+      "imgElements": [],
+      "resourceFailures": []
+    },
+    {
+      "file": "examples/sidebar-09/desktop-dark.png",
+      "url": "https://ui.shadcn.com/view/new-york-v4/sidebar-09",
+      "profile": "desktop",
+      "theme": "dark",
+      "width": 1440,
+      "height": 1613,
+      "sha256": "09ff74b7f3296461cea9a7a0982fe23490c8163db1a35b1998b5ed8775de7e33",
+      "documentTitle": "sidebar-09 - shadcn/ui",
+      "embeddedExamples": [],
+      "imgElements": [
+        {
+          "src": "https://ui.shadcn.com/avatars/shadcn.jpg",
+          "width": 400,
+          "height": 400
+        }
+      ],
+      "resourceFailures": []
+    },
+    {
+      "file": "examples/sidebar-09/desktop-light.png",
+      "url": "https://ui.shadcn.com/view/new-york-v4/sidebar-09",
+      "profile": "desktop",
+      "theme": "light",
+      "width": 1440,
+      "height": 1613,
+      "sha256": "1970677decd2abe528703d42b1d77fb4911be28668761fcc940768ad82a3d29d",
+      "documentTitle": "sidebar-09 - shadcn/ui",
+      "embeddedExamples": [],
+      "imgElements": [],
+      "resourceFailures": []
+    },
+    {
+      "file": "examples/sidebar-09/phone-dark.png",
+      "url": "https://ui.shadcn.com/view/new-york-v4/sidebar-09",
+      "profile": "phone",
+      "theme": "dark",
+      "width": 390,
+      "height": 1613,
+      "sha256": "f63d8c31b36c3ec0ba23b42f365e8fe413d1551bb60291d79c27d7da406bfde8",
+      "documentTitle": "sidebar-09 - shadcn/ui",
+      "embeddedExamples": [],
+      "imgElements": [],
+      "resourceFailures": []
+    },
+    {
+      "file": "examples/sidebar-09/phone-light.png",
+      "url": "https://ui.shadcn.com/view/new-york-v4/sidebar-09",
+      "profile": "phone",
+      "theme": "light",
+      "width": 390,
+      "height": 1613,
+      "sha256": "879baafdeec22ae42cb4a266a9d62970d07d32cbcaa96a39a02dddcd7470d58c",
+      "documentTitle": "sidebar-09 - shadcn/ui",
+      "embeddedExamples": [],
+      "imgElements": [],
+      "resourceFailures": []
+    },
+    {
+      "file": "examples/sidebar-10/desktop-dark.png",
+      "url": "https://ui.shadcn.com/view/new-york-v4/sidebar-10",
+      "profile": "desktop",
+      "theme": "dark",
+      "width": 1440,
+      "height": 1000,
+      "sha256": "f0b69f99c559e7741112e8baef8873111a26ee5297c0eea7526279d5aa5bbee5",
+      "documentTitle": "sidebar-10 - shadcn/ui",
+      "embeddedExamples": [],
+      "imgElements": [],
+      "resourceFailures": []
+    },
+    {
+      "file": "examples/sidebar-10/desktop-light.png",
+      "url": "https://ui.shadcn.com/view/new-york-v4/sidebar-10",
+      "profile": "desktop",
+      "theme": "light",
+      "width": 1440,
+      "height": 1000,
+      "sha256": "1b8d5a7c2dc0383c7f90a4727cb771eee8a59bdbe14cbbc15f6d244196b16c7b",
+      "documentTitle": "sidebar-10 - shadcn/ui",
+      "embeddedExamples": [],
+      "imgElements": [],
+      "resourceFailures": []
+    },
+    {
+      "file": "examples/sidebar-10/phone-dark.png",
+      "url": "https://ui.shadcn.com/view/new-york-v4/sidebar-10",
+      "profile": "phone",
+      "theme": "dark",
+      "width": 390,
+      "height": 844,
+      "sha256": "0a719b5489414abacd9565f945adee6670f925db47bae0add5225502f78f69e1",
+      "documentTitle": "sidebar-10 - shadcn/ui",
+      "embeddedExamples": [],
+      "imgElements": [],
+      "resourceFailures": []
+    },
+    {
+      "file": "examples/sidebar-10/phone-light.png",
+      "url": "https://ui.shadcn.com/view/new-york-v4/sidebar-10",
+      "profile": "phone",
+      "theme": "light",
+      "width": 390,
+      "height": 844,
+      "sha256": "1ded2fea18e38d7974df7c154b89fd34474aaf785e38397e6cc9978aea3178d9",
+      "documentTitle": "sidebar-10 - shadcn/ui",
+      "embeddedExamples": [],
+      "imgElements": [],
+      "resourceFailures": []
+    },
+    {
+      "file": "examples/sidebar-11/desktop-dark.png",
+      "url": "https://ui.shadcn.com/view/new-york-v4/sidebar-11",
+      "profile": "desktop",
+      "theme": "dark",
+      "width": 1440,
+      "height": 1000,
+      "sha256": "424f5ceaa77beadf386268845f4b91f86a323ffcb0e137c9a8d1393c2027b533",
+      "documentTitle": "sidebar-11 - shadcn/ui",
+      "embeddedExamples": [],
+      "imgElements": [],
+      "resourceFailures": []
+    },
+    {
+      "file": "examples/sidebar-11/desktop-light.png",
+      "url": "https://ui.shadcn.com/view/new-york-v4/sidebar-11",
+      "profile": "desktop",
+      "theme": "light",
+      "width": 1440,
+      "height": 1000,
+      "sha256": "b28521d6cbbd8faa9b14d102afc008e61cc47abce4cd977d3bf59a7b4d38bd3a",
+      "documentTitle": "sidebar-11 - shadcn/ui",
+      "embeddedExamples": [],
+      "imgElements": [],
+      "resourceFailures": []
+    },
+    {
+      "file": "examples/sidebar-11/phone-dark.png",
+      "url": "https://ui.shadcn.com/view/new-york-v4/sidebar-11",
+      "profile": "phone",
+      "theme": "dark",
+      "width": 390,
+      "height": 1592,
+      "sha256": "789db0064828181095d160b18553c7ffddf448e7951bf3662b55a8b337e18f20",
+      "documentTitle": "sidebar-11 - shadcn/ui",
+      "embeddedExamples": [],
+      "imgElements": [],
+      "resourceFailures": []
+    },
+    {
+      "file": "examples/sidebar-11/phone-light.png",
+      "url": "https://ui.shadcn.com/view/new-york-v4/sidebar-11",
+      "profile": "phone",
+      "theme": "light",
+      "width": 390,
+      "height": 1592,
+      "sha256": "50ed92fd5a4a9a37632d0f096785f8b044415bfeaee248bd69b5f71cd601d139",
+      "documentTitle": "sidebar-11 - shadcn/ui",
+      "embeddedExamples": [],
+      "imgElements": [],
+      "resourceFailures": []
+    },
+    {
+      "file": "examples/sidebar-12/desktop-dark.png",
+      "url": "https://ui.shadcn.com/view/new-york-v4/sidebar-12",
+      "profile": "desktop",
+      "theme": "dark",
+      "width": 1440,
+      "height": 1014,
+      "sha256": "95b782d841c63c76f5135357e459555358be9a12b2a20ab0f9baeb6b3e169bcf",
+      "documentTitle": "sidebar-12 - shadcn/ui",
+      "embeddedExamples": [],
+      "imgElements": [],
+      "resourceFailures": []
+    },
+    {
+      "file": "examples/sidebar-12/desktop-light.png",
+      "url": "https://ui.shadcn.com/view/new-york-v4/sidebar-12",
+      "profile": "desktop",
+      "theme": "light",
+      "width": 1440,
+      "height": 1014,
+      "sha256": "67ed78889fac10fdadbf5016c90b509dcc864b17585bba53f2e63ab345753f59",
+      "documentTitle": "sidebar-12 - shadcn/ui",
+      "embeddedExamples": [],
+      "imgElements": [],
+      "resourceFailures": []
+    },
+    {
+      "file": "examples/sidebar-12/phone-dark.png",
+      "url": "https://ui.shadcn.com/view/new-york-v4/sidebar-12",
+      "profile": "phone",
+      "theme": "dark",
+      "width": 390,
+      "height": 7560,
+      "sha256": "211a008fa4e5ab022e1e03b3c5a3d0ba9ca4d6c547ba16e6612ad0713d023680",
+      "documentTitle": "sidebar-12 - shadcn/ui",
+      "embeddedExamples": [],
+      "imgElements": [],
+      "resourceFailures": []
+    },
+    {
+      "file": "examples/sidebar-12/phone-light.png",
+      "url": "https://ui.shadcn.com/view/new-york-v4/sidebar-12",
+      "profile": "phone",
+      "theme": "light",
+      "width": 390,
+      "height": 7560,
+      "sha256": "e32543e12c080cd6df2ff109d7d94ee4483473463579da266c44d36d1959a554",
+      "documentTitle": "sidebar-12 - shadcn/ui",
+      "embeddedExamples": [],
+      "imgElements": [],
+      "resourceFailures": []
+    },
+    {
+      "file": "examples/sidebar-13/desktop-dark.png",
+      "url": "https://ui.shadcn.com/view/new-york-v4/sidebar-13",
+      "profile": "desktop",
+      "theme": "dark",
+      "width": 1440,
+      "height": 1000,
+      "sha256": "2914cf16ffc69ea9121067866998e3560d761b5e3a2b54842a122a9e0edd2b83",
+      "documentTitle": "sidebar-13 - shadcn/ui",
+      "embeddedExamples": [],
+      "imgElements": [],
+      "resourceFailures": []
+    },
+    {
+      "file": "examples/sidebar-13/desktop-light.png",
+      "url": "https://ui.shadcn.com/view/new-york-v4/sidebar-13",
+      "profile": "desktop",
+      "theme": "light",
+      "width": 1440,
+      "height": 1000,
+      "sha256": "1cf1c19499064b4099c10311ca17d9d35522012d31451eabe8dc072619c19e2f",
+      "documentTitle": "sidebar-13 - shadcn/ui",
+      "embeddedExamples": [],
+      "imgElements": [],
+      "resourceFailures": []
+    },
+    {
+      "file": "examples/sidebar-13/phone-dark.png",
+      "url": "https://ui.shadcn.com/view/new-york-v4/sidebar-13",
+      "profile": "phone",
+      "theme": "dark",
+      "width": 390,
+      "height": 844,
+      "sha256": "9328746867e6a89f14aac917e10ca15dc49880e3b4d57f6e283b5a3782d627ab",
+      "documentTitle": "sidebar-13 - shadcn/ui",
+      "embeddedExamples": [],
+      "imgElements": [],
+      "resourceFailures": []
+    },
+    {
+      "file": "examples/sidebar-13/phone-light.png",
+      "url": "https://ui.shadcn.com/view/new-york-v4/sidebar-13",
+      "profile": "phone",
+      "theme": "light",
+      "width": 390,
+      "height": 844,
+      "sha256": "e1b06d7d9af8564b633223a9b5911f620fecbada2551c17081a2979384bd7121",
+      "documentTitle": "sidebar-13 - shadcn/ui",
+      "embeddedExamples": [],
+      "imgElements": [],
+      "resourceFailures": []
+    },
+    {
+      "file": "examples/sidebar-14/desktop-dark.png",
+      "url": "https://ui.shadcn.com/view/new-york-v4/sidebar-14",
+      "profile": "desktop",
+      "theme": "dark",
+      "width": 1440,
+      "height": 1000,
+      "sha256": "f2e77f333a938efec83c97e7377e09aa246f2a731a2ecd633c675eb37c9acc26",
+      "documentTitle": "sidebar-14 - shadcn/ui",
+      "embeddedExamples": [],
+      "imgElements": [],
+      "resourceFailures": []
+    },
+    {
+      "file": "examples/sidebar-14/desktop-light.png",
+      "url": "https://ui.shadcn.com/view/new-york-v4/sidebar-14",
+      "profile": "desktop",
+      "theme": "light",
+      "width": 1440,
+      "height": 1000,
+      "sha256": "9f5c75bea7ca2ef8a9a9433346a3ea36e698e70c0e4592a400e5181bfbc88f79",
+      "documentTitle": "sidebar-14 - shadcn/ui",
+      "embeddedExamples": [],
+      "imgElements": [],
+      "resourceFailures": []
+    },
+    {
+      "file": "examples/sidebar-14/phone-dark.png",
+      "url": "https://ui.shadcn.com/view/new-york-v4/sidebar-14",
+      "profile": "phone",
+      "theme": "dark",
+      "width": 390,
+      "height": 1592,
+      "sha256": "dc3c276715db75d3924b0e54e3469ed6982c1254b0844dfb2ad9dae3005f1577",
+      "documentTitle": "sidebar-14 - shadcn/ui",
+      "embeddedExamples": [],
+      "imgElements": [],
+      "resourceFailures": []
+    },
+    {
+      "file": "examples/sidebar-14/phone-light.png",
+      "url": "https://ui.shadcn.com/view/new-york-v4/sidebar-14",
+      "profile": "phone",
+      "theme": "light",
+      "width": 390,
+      "height": 1592,
+      "sha256": "14d0f8f4a3e2696df106f355e738b5c1065e7778bde6865e5a82232bbc35a783",
+      "documentTitle": "sidebar-14 - shadcn/ui",
+      "embeddedExamples": [],
+      "imgElements": [],
+      "resourceFailures": []
+    },
+    {
+      "file": "examples/sidebar-15/desktop-dark.png",
+      "url": "https://ui.shadcn.com/view/new-york-v4/sidebar-15",
+      "profile": "desktop",
+      "theme": "dark",
+      "width": 1440,
+      "height": 1200,
+      "sha256": "ec0680ac78da209d193272e52085a46c9f07fc1ddff6ba070f354547f049e008",
+      "documentTitle": "sidebar-15 - shadcn/ui",
+      "embeddedExamples": [],
+      "imgElements": [
+        {
+          "src": "https://ui.shadcn.com/avatars/shadcn.jpg",
+          "width": 400,
+          "height": 400
+        }
+      ],
+      "resourceFailures": []
+    },
+    {
+      "file": "examples/sidebar-15/desktop-light.png",
+      "url": "https://ui.shadcn.com/view/new-york-v4/sidebar-15",
+      "profile": "desktop",
+      "theme": "light",
+      "width": 1440,
+      "height": 1200,
+      "sha256": "d57076c2afe9d2f0c8bfd41557e6c1cb4c19d1d6aaf36c88d3796f0424f594cd",
+      "documentTitle": "sidebar-15 - shadcn/ui",
+      "embeddedExamples": [],
+      "imgElements": [],
+      "resourceFailures": []
+    },
+    {
+      "file": "examples/sidebar-15/phone-dark.png",
+      "url": "https://ui.shadcn.com/view/new-york-v4/sidebar-15",
+      "profile": "phone",
+      "theme": "dark",
+      "width": 390,
+      "height": 1044,
+      "sha256": "dbfee653e185044f83182a04359426cd2554cd28910a67bed4e9f4d37880ff01",
+      "documentTitle": "sidebar-15 - shadcn/ui",
+      "embeddedExamples": [],
+      "imgElements": [],
+      "resourceFailures": []
+    },
+    {
+      "file": "examples/sidebar-15/phone-light.png",
+      "url": "https://ui.shadcn.com/view/new-york-v4/sidebar-15",
+      "profile": "phone",
+      "theme": "light",
+      "width": 390,
+      "height": 1044,
+      "sha256": "b5b72afdc7f0add1a5b839eec41e8a59e36402766ea9345ad4e6dd39d59b253c",
+      "documentTitle": "sidebar-15 - shadcn/ui",
+      "embeddedExamples": [],
+      "imgElements": [],
+      "resourceFailures": []
+    },
+    {
+      "file": "examples/sidebar-16/desktop-dark.png",
+      "url": "https://ui.shadcn.com/view/new-york-v4/sidebar-16",
+      "profile": "desktop",
+      "theme": "dark",
+      "width": 1440,
+      "height": 1000,
+      "sha256": "b7b1c280ca1c57aec38d9ebd535e488892ee5ff263af461396c29574604be628",
+      "documentTitle": "sidebar-16 - shadcn/ui",
+      "embeddedExamples": [],
+      "imgElements": [
+        {
+          "src": "https://ui.shadcn.com/avatars/shadcn.jpg",
+          "width": 400,
+          "height": 400
+        }
+      ],
+      "resourceFailures": []
+    },
+    {
+      "file": "examples/sidebar-16/desktop-light.png",
+      "url": "https://ui.shadcn.com/view/new-york-v4/sidebar-16",
+      "profile": "desktop",
+      "theme": "light",
+      "width": 1440,
+      "height": 1000,
+      "sha256": "b5fe3cb39f39963ae76094590cac42ebe5e2212cb15b0093427ce9d8b2d29bbb",
+      "documentTitle": "sidebar-16 - shadcn/ui",
+      "embeddedExamples": [],
+      "imgElements": [],
+      "resourceFailures": []
+    },
+    {
+      "file": "examples/sidebar-16/phone-dark.png",
+      "url": "https://ui.shadcn.com/view/new-york-v4/sidebar-16",
+      "profile": "phone",
+      "theme": "dark",
+      "width": 390,
+      "height": 1585,
+      "sha256": "e3a3e15c06b760f8e9c60c633a5575162eae6e1b1c7f351f40843c345d47738f",
+      "documentTitle": "sidebar-16 - shadcn/ui",
+      "embeddedExamples": [],
+      "imgElements": [],
+      "resourceFailures": []
+    },
+    {
+      "file": "examples/sidebar-16/phone-light.png",
+      "url": "https://ui.shadcn.com/view/new-york-v4/sidebar-16",
+      "profile": "phone",
+      "theme": "light",
+      "width": 390,
+      "height": 1585,
+      "sha256": "665c246b08ead07fb42777ef5628933e38e08426e35a518ca7cc530bfc3d46aa",
+      "documentTitle": "sidebar-16 - shadcn/ui",
+      "embeddedExamples": [],
+      "imgElements": [],
+      "resourceFailures": []
+    },
+    {
+      "file": "examples/signup-01/desktop-dark.png",
+      "url": "https://ui.shadcn.com/view/new-york-v4/signup-01",
+      "profile": "desktop",
+      "theme": "dark",
+      "width": 1440,
+      "height": 1000,
+      "sha256": "eaf58474656f5d543e0c6062459816e75a785fbd240ada6ff805785d8cc1779a",
+      "documentTitle": "signup-01 - shadcn/ui",
+      "embeddedExamples": [],
+      "imgElements": [],
+      "resourceFailures": []
+    },
+    {
+      "file": "examples/signup-01/desktop-light.png",
+      "url": "https://ui.shadcn.com/view/new-york-v4/signup-01",
+      "profile": "desktop",
+      "theme": "light",
+      "width": 1440,
+      "height": 1000,
+      "sha256": "0a3244f8fc765c223fc4dffefff2b3e3d5cdd7db879cc2a401f7c0309b37f974",
+      "documentTitle": "signup-01 - shadcn/ui",
+      "embeddedExamples": [],
+      "imgElements": [],
+      "resourceFailures": []
+    },
+    {
+      "file": "examples/signup-01/phone-dark.png",
+      "url": "https://ui.shadcn.com/view/new-york-v4/signup-01",
+      "profile": "phone",
+      "theme": "dark",
+      "width": 390,
+      "height": 844,
+      "sha256": "e2a33c4b2f97c1dfafbc1da1eda1077a30704455ffb4493803f7be2b6f5c813c",
+      "documentTitle": "signup-01 - shadcn/ui",
+      "embeddedExamples": [],
+      "imgElements": [],
+      "resourceFailures": []
+    },
+    {
+      "file": "examples/signup-01/phone-light.png",
+      "url": "https://ui.shadcn.com/view/new-york-v4/signup-01",
+      "profile": "phone",
+      "theme": "light",
+      "width": 390,
+      "height": 844,
+      "sha256": "fccac6b31d929806ade0960a72ab77f1b92536f98b8f19b18ebe6a680770bbd4",
+      "documentTitle": "signup-01 - shadcn/ui",
+      "embeddedExamples": [],
+      "imgElements": [],
+      "resourceFailures": []
+    },
+    {
+      "file": "examples/signup-02/desktop-dark.png",
+      "url": "https://ui.shadcn.com/view/new-york-v4/signup-02",
+      "profile": "desktop",
+      "theme": "dark",
+      "width": 1440,
+      "height": 1000,
+      "sha256": "5c64da031f015aba4ec08c483812ae0633473e5ca2012a5bcaa9f5a0facac9fb",
+      "documentTitle": "signup-02 - shadcn/ui",
+      "embeddedExamples": [],
+      "imgElements": [
+        {
+          "src": "https://ui.shadcn.com/placeholder.svg",
+          "width": 1200,
+          "height": 1200
+        }
+      ],
+      "resourceFailures": []
+    },
+    {
+      "file": "examples/signup-02/desktop-light.png",
+      "url": "https://ui.shadcn.com/view/new-york-v4/signup-02",
+      "profile": "desktop",
+      "theme": "light",
+      "width": 1440,
+      "height": 1000,
+      "sha256": "0c14b5bd4db801c46794b68bf03a1a9b3881913870cd34e1bd26ebdab5eec8b5",
+      "documentTitle": "signup-02 - shadcn/ui",
+      "embeddedExamples": [],
+      "imgElements": [
+        {
+          "src": "https://ui.shadcn.com/placeholder.svg",
+          "width": 1200,
+          "height": 1200
+        }
+      ],
+      "resourceFailures": []
+    },
+    {
+      "file": "examples/signup-02/phone-dark.png",
+      "url": "https://ui.shadcn.com/view/new-york-v4/signup-02",
+      "profile": "phone",
+      "theme": "dark",
+      "width": 390,
+      "height": 844,
+      "sha256": "5030dbc66ed91504ca7dc2f36153a42e098db8aa55ed0587c34e6e4219b037e1",
+      "documentTitle": "signup-02 - shadcn/ui",
+      "embeddedExamples": [],
+      "imgElements": [],
+      "resourceFailures": []
+    },
+    {
+      "file": "examples/signup-02/phone-light.png",
+      "url": "https://ui.shadcn.com/view/new-york-v4/signup-02",
+      "profile": "phone",
+      "theme": "light",
+      "width": 390,
+      "height": 844,
+      "sha256": "f6e88e4173e7ec3f432d6395a287cbf8081d80e4a999e0fdd8635927ed7eefe0",
+      "documentTitle": "signup-02 - shadcn/ui",
+      "embeddedExamples": [],
+      "imgElements": [],
+      "resourceFailures": []
+    },
+    {
+      "file": "examples/signup-03/desktop-dark.png",
+      "url": "https://ui.shadcn.com/view/new-york-v4/signup-03",
+      "profile": "desktop",
+      "theme": "dark",
+      "width": 1440,
+      "height": 1000,
+      "sha256": "e9d1d487b69b72615715949d559c71ecf27c538b3582d3993d9a4bfe69a24ae7",
+      "documentTitle": "signup-03 - shadcn/ui",
+      "embeddedExamples": [],
+      "imgElements": [],
+      "resourceFailures": []
+    },
+    {
+      "file": "examples/signup-03/desktop-light.png",
+      "url": "https://ui.shadcn.com/view/new-york-v4/signup-03",
+      "profile": "desktop",
+      "theme": "light",
+      "width": 1440,
+      "height": 1000,
+      "sha256": "97edeb5b1b716b47c25c14d20276ccc880247ed868a5ab99f0740536adb817c6",
+      "documentTitle": "signup-03 - shadcn/ui",
+      "embeddedExamples": [],
+      "imgElements": [],
+      "resourceFailures": []
+    },
+    {
+      "file": "examples/signup-03/phone-dark.png",
+      "url": "https://ui.shadcn.com/view/new-york-v4/signup-03",
+      "profile": "phone",
+      "theme": "dark",
+      "width": 390,
+      "height": 844,
+      "sha256": "df43c949784b4c7c0de690145f4dae5294eae332b59b209bccc45f830e1bd1ce",
+      "documentTitle": "signup-03 - shadcn/ui",
+      "embeddedExamples": [],
+      "imgElements": [],
+      "resourceFailures": []
+    },
+    {
+      "file": "examples/signup-03/phone-light.png",
+      "url": "https://ui.shadcn.com/view/new-york-v4/signup-03",
+      "profile": "phone",
+      "theme": "light",
+      "width": 390,
+      "height": 844,
+      "sha256": "902fcf75943ea19ca32efa3d9aa6879f7c33cf575eb786eac157b54bf785e48a",
+      "documentTitle": "signup-03 - shadcn/ui",
+      "embeddedExamples": [],
+      "imgElements": [],
+      "resourceFailures": []
+    },
+    {
+      "file": "examples/signup-04/desktop-dark.png",
+      "url": "https://ui.shadcn.com/view/new-york-v4/signup-04",
+      "profile": "desktop",
+      "theme": "dark",
+      "width": 1440,
+      "height": 1000,
+      "sha256": "dd67fc8c8c5a25f2fc01a8faaca26bc154e23a0ff62dc0330b40fab6b7522cf1",
+      "documentTitle": "signup-04 - shadcn/ui",
+      "embeddedExamples": [],
+      "imgElements": [
+        {
+          "src": "https://ui.shadcn.com/placeholder.svg",
+          "width": 1200,
+          "height": 1200
+        }
+      ],
+      "resourceFailures": []
+    },
+    {
+      "file": "examples/signup-04/desktop-light.png",
+      "url": "https://ui.shadcn.com/view/new-york-v4/signup-04",
+      "profile": "desktop",
+      "theme": "light",
+      "width": 1440,
+      "height": 1000,
+      "sha256": "32560589a4ca9d76fd5824e8e70132818247208d04acf087e342f36841fbb4e3",
+      "documentTitle": "signup-04 - shadcn/ui",
+      "embeddedExamples": [],
+      "imgElements": [
+        {
+          "src": "https://ui.shadcn.com/placeholder.svg",
+          "width": 1200,
+          "height": 1200
+        }
+      ],
+      "resourceFailures": []
+    },
+    {
+      "file": "examples/signup-04/phone-dark.png",
+      "url": "https://ui.shadcn.com/view/new-york-v4/signup-04",
+      "profile": "phone",
+      "theme": "dark",
+      "width": 390,
+      "height": 844,
+      "sha256": "d9515ecd6c941049f7d26321963e1d9f0d5bfac90571750578b17a7de46288b2",
+      "documentTitle": "signup-04 - shadcn/ui",
+      "embeddedExamples": [],
+      "imgElements": [],
+      "resourceFailures": []
+    },
+    {
+      "file": "examples/signup-04/phone-light.png",
+      "url": "https://ui.shadcn.com/view/new-york-v4/signup-04",
+      "profile": "phone",
+      "theme": "light",
+      "width": 390,
+      "height": 844,
+      "sha256": "edcfb6a3b4897162bef4495c5d923091f2c2fbec24abf0930afbbc5944252d59",
+      "documentTitle": "signup-04 - shadcn/ui",
+      "embeddedExamples": [],
+      "imgElements": [],
+      "resourceFailures": []
+    },
+    {
+      "file": "examples/signup-05/desktop-dark.png",
+      "url": "https://ui.shadcn.com/view/new-york-v4/signup-05",
+      "profile": "desktop",
+      "theme": "dark",
+      "width": 1440,
+      "height": 1000,
+      "sha256": "fc9311f709297be6626f6dc95b74743787d527af442be059797ab7ad0a152c8e",
+      "documentTitle": "signup-05 - shadcn/ui",
+      "embeddedExamples": [],
+      "imgElements": [],
+      "resourceFailures": []
+    },
+    {
+      "file": "examples/signup-05/desktop-light.png",
+      "url": "https://ui.shadcn.com/view/new-york-v4/signup-05",
+      "profile": "desktop",
+      "theme": "light",
+      "width": 1440,
+      "height": 1000,
+      "sha256": "f6d9b2c21862930dc8e8531485eebcac00ebcc7dded02655c3d4a041b5057e91",
+      "documentTitle": "signup-05 - shadcn/ui",
+      "embeddedExamples": [],
+      "imgElements": [],
+      "resourceFailures": []
+    },
+    {
+      "file": "examples/signup-05/phone-dark.png",
+      "url": "https://ui.shadcn.com/view/new-york-v4/signup-05",
+      "profile": "phone",
+      "theme": "dark",
+      "width": 390,
+      "height": 844,
+      "sha256": "6bea1701938edf7ebbb2747f490856ffe9285c34fa9f76fc5fff02bd0ecfedfa",
+      "documentTitle": "signup-05 - shadcn/ui",
+      "embeddedExamples": [],
+      "imgElements": [],
+      "resourceFailures": []
+    },
+    {
+      "file": "examples/signup-05/phone-light.png",
+      "url": "https://ui.shadcn.com/view/new-york-v4/signup-05",
+      "profile": "phone",
+      "theme": "light",
+      "width": 390,
+      "height": 844,
+      "sha256": "d32430be5801339433f4d31e6b53fac05d2351b57c121a55ca3c29355f89f8a6",
+      "documentTitle": "signup-05 - shadcn/ui",
+      "embeddedExamples": [],
+      "imgElements": [],
+      "resourceFailures": []
+    },
+    {
+      "file": "gallery/all/desktop-dark.png",
+      "url": "https://ui.shadcn.com/blocks",
+      "profile": "desktop",
+      "theme": "dark",
+      "width": 1440,
+      "height": 6227,
+      "sha256": "5bd8f8a3cd8f007d7d2b158b0622b6cde2eaef13c4795d49b2cfee8865ddac0f",
+      "documentTitle": "Building Blocks for the Web - shadcn/ui",
+      "embeddedExamples": [
+        {
+          "slug": "dashboard-01",
+          "visible": true,
+          "width": 1322,
+          "height": 1000,
+          "id": "_R_1p2lfsnqbr6lb_",
+          "images": [
+            {
+              "src": "https://ui.shadcn.com/avatars/shadcn.jpg",
+              "width": 400,
+              "height": 400
+            }
+          ],
+          "iframe": [
+            53,
+            607.796875,
+            1322,
+            1000
+          ],
+          "wrapper": null
+        },
+        {
+          "slug": "sidebar-07",
+          "visible": true,
+          "width": 1322,
+          "height": 930,
+          "id": "_R_1p4lfsnqbr6lb_",
+          "images": [
+            {
+              "src": "https://ui.shadcn.com/avatars/shadcn.jpg",
+              "width": 400,
+              "height": 400
+            }
+          ],
+          "iframe": [
+            53,
+            1751.796875,
+            1322,
+            930
+          ],
+          "wrapper": null
+        },
+        {
+          "slug": "sidebar-03",
+          "visible": true,
+          "width": 1322,
+          "height": 930,
+          "id": "_R_1p6lfsnqbr6lb_",
+          "images": [],
+          "iframe": [
+            53,
+            2825.796875,
+            1322,
+            930
+          ],
+          "wrapper": null
+        },
+        {
+          "slug": "login-03",
+          "visible": true,
+          "width": 1322,
+          "height": 930,
+          "id": "_R_1p8lfsnqbr6lb_",
+          "images": [],
+          "iframe": [
+            53,
+            3899.796875,
+            1322,
+            930
+          ],
+          "wrapper": null
+        },
+        {
+          "slug": "login-04",
+          "visible": true,
+          "width": 1322,
+          "height": 930,
+          "id": "_R_1palfsnqbr6lb_",
+          "images": [
+            {
+              "src": "https://ui.shadcn.com/placeholder.svg",
+              "width": 1200,
+              "height": 1200
+            }
+          ],
+          "iframe": [
+            53,
+            4973.796875,
+            1322,
+            930
+          ],
+          "wrapper": null
+        }
+      ],
+      "imgElements": [],
+      "resourceFailures": []
+    },
+    {
+      "file": "gallery/all/desktop-light.png",
+      "url": "https://ui.shadcn.com/blocks",
+      "profile": "desktop",
+      "theme": "light",
+      "width": 1440,
+      "height": 6227,
+      "sha256": "ffd1dbba79ab95dd682e318b830628a9137dc3fabf5092a8383c965cf1a502cf",
+      "documentTitle": "Building Blocks for the Web - shadcn/ui",
+      "embeddedExamples": [
+        {
+          "slug": "dashboard-01",
+          "visible": true,
+          "width": 1322,
+          "height": 1000,
+          "id": "_R_1p2lfsnqbr6lb_",
+          "images": [
+            {
+              "src": "https://ui.shadcn.com/avatars/shadcn.jpg",
+              "width": 400,
+              "height": 400
+            }
+          ],
+          "iframe": [
+            53,
+            607.796875,
+            1322,
+            1000
+          ],
+          "wrapper": null
+        },
+        {
+          "slug": "sidebar-07",
+          "visible": true,
+          "width": 1322,
+          "height": 930,
+          "id": "_R_1p4lfsnqbr6lb_",
+          "images": [
+            {
+              "src": "https://ui.shadcn.com/avatars/shadcn.jpg",
+              "width": 400,
+              "height": 400
+            }
+          ],
+          "iframe": [
+            53,
+            1751.796875,
+            1322,
+            930
+          ],
+          "wrapper": null
+        },
+        {
+          "slug": "sidebar-03",
+          "visible": true,
+          "width": 1322,
+          "height": 930,
+          "id": "_R_1p6lfsnqbr6lb_",
+          "images": [],
+          "iframe": [
+            53,
+            2825.796875,
+            1322,
+            930
+          ],
+          "wrapper": null
+        },
+        {
+          "slug": "login-03",
+          "visible": true,
+          "width": 1322,
+          "height": 930,
+          "id": "_R_1p8lfsnqbr6lb_",
+          "images": [],
+          "iframe": [
+            53,
+            3899.796875,
+            1322,
+            930
+          ],
+          "wrapper": null
+        },
+        {
+          "slug": "login-04",
+          "visible": true,
+          "width": 1322,
+          "height": 930,
+          "id": "_R_1palfsnqbr6lb_",
+          "images": [
+            {
+              "src": "https://ui.shadcn.com/placeholder.svg",
+              "width": 1200,
+              "height": 1200
+            }
+          ],
+          "iframe": [
+            53,
+            4973.796875,
+            1322,
+            930
+          ],
+          "wrapper": null
+        }
+      ],
+      "imgElements": [],
+      "resourceFailures": []
+    },
+    {
+      "file": "gallery/all/phone-dark.png",
+      "url": "https://ui.shadcn.com/blocks",
+      "profile": "phone",
+      "theme": "dark",
+      "width": 390,
+      "height": 2007,
+      "sha256": "920aabeda04ce7509aec093b39bcc98183d5d0ca6df890b6ee2618774f415a34",
+      "documentTitle": "Building Blocks for the Web - shadcn/ui",
+      "embeddedExamples": [
+        {
+          "slug": "dashboard-01",
+          "visible": false,
+          "width": 0,
+          "height": 0,
+          "id": "_R_1p2lfsnqbr6lb_",
+          "iframe": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "wrapper": null
+        },
+        {
+          "slug": "sidebar-07",
+          "visible": false,
+          "width": 0,
+          "height": 0,
+          "id": "_R_1p4lfsnqbr6lb_",
+          "iframe": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "wrapper": null
+        },
+        {
+          "slug": "sidebar-03",
+          "visible": false,
+          "width": 0,
+          "height": 0,
+          "id": "_R_1p6lfsnqbr6lb_",
+          "iframe": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "wrapper": null
+        },
+        {
+          "slug": "login-03",
+          "visible": false,
+          "width": 0,
+          "height": 0,
+          "id": "_R_1p8lfsnqbr6lb_",
+          "iframe": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "wrapper": null
+        },
+        {
+          "slug": "login-04",
+          "visible": false,
+          "width": 0,
+          "height": 0,
+          "id": "_R_1palfsnqbr6lb_",
+          "iframe": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "wrapper": null
+        }
+      ],
+      "imgElements": [
+        {
+          "src": "https://ui.shadcn.com/_next/image?url=%2Fr%2Fstyles%2Fnew-york%2Fdashboard-01-dark.png&w=1920&q=75&dpl=dpl_7wArWeh4z9GURw9Wj1mdyo2sAzay",
+          "width": 1920,
+          "height": 1200
+        },
+        {
+          "src": "https://ui.shadcn.com/_next/image?url=%2Fr%2Fstyles%2Fnew-york%2Fsidebar-07-dark.png&w=1920&q=75&dpl=dpl_7wArWeh4z9GURw9Wj1mdyo2sAzay",
+          "width": 1920,
+          "height": 1200
+        },
+        {
+          "src": "https://ui.shadcn.com/_next/image?url=%2Fr%2Fstyles%2Fnew-york%2Fsidebar-03-dark.png&w=1920&q=75&dpl=dpl_7wArWeh4z9GURw9Wj1mdyo2sAzay",
+          "width": 1920,
+          "height": 1200
+        },
+        {
+          "src": "https://ui.shadcn.com/_next/image?url=%2Fr%2Fstyles%2Fnew-york%2Flogin-03-dark.png&w=1920&q=75&dpl=dpl_7wArWeh4z9GURw9Wj1mdyo2sAzay",
+          "width": 1920,
+          "height": 1200
+        },
+        {
+          "src": "https://ui.shadcn.com/_next/image?url=%2Fr%2Fstyles%2Fnew-york%2Flogin-04-dark.png&w=1920&q=75&dpl=dpl_7wArWeh4z9GURw9Wj1mdyo2sAzay",
+          "width": 1920,
+          "height": 1200
+        }
+      ],
+      "resourceFailures": []
+    },
+    {
+      "file": "gallery/all/phone-light.png",
+      "url": "https://ui.shadcn.com/blocks",
+      "profile": "phone",
+      "theme": "light",
+      "width": 390,
+      "height": 2007,
+      "sha256": "b74a9f3d04daa6c9fe676785411396f2102650d9792b98ad30d2d5b905265176",
+      "documentTitle": "Building Blocks for the Web - shadcn/ui",
+      "embeddedExamples": [
+        {
+          "slug": "dashboard-01",
+          "visible": false,
+          "width": 0,
+          "height": 0,
+          "id": "_R_1p2lfsnqbr6lb_",
+          "iframe": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "wrapper": null
+        },
+        {
+          "slug": "sidebar-07",
+          "visible": false,
+          "width": 0,
+          "height": 0,
+          "id": "_R_1p4lfsnqbr6lb_",
+          "iframe": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "wrapper": null
+        },
+        {
+          "slug": "sidebar-03",
+          "visible": false,
+          "width": 0,
+          "height": 0,
+          "id": "_R_1p6lfsnqbr6lb_",
+          "iframe": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "wrapper": null
+        },
+        {
+          "slug": "login-03",
+          "visible": false,
+          "width": 0,
+          "height": 0,
+          "id": "_R_1p8lfsnqbr6lb_",
+          "iframe": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "wrapper": null
+        },
+        {
+          "slug": "login-04",
+          "visible": false,
+          "width": 0,
+          "height": 0,
+          "id": "_R_1palfsnqbr6lb_",
+          "iframe": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "wrapper": null
+        }
+      ],
+      "imgElements": [
+        {
+          "src": "https://ui.shadcn.com/_next/image?url=%2Fr%2Fstyles%2Fnew-york%2Fdashboard-01-light.png&w=1920&q=75&dpl=dpl_7wArWeh4z9GURw9Wj1mdyo2sAzay",
+          "width": 1920,
+          "height": 1200
+        },
+        {
+          "src": "https://ui.shadcn.com/_next/image?url=%2Fr%2Fstyles%2Fnew-york%2Fsidebar-07-light.png&w=1920&q=75&dpl=dpl_7wArWeh4z9GURw9Wj1mdyo2sAzay",
+          "width": 1920,
+          "height": 1200
+        },
+        {
+          "src": "https://ui.shadcn.com/_next/image?url=%2Fr%2Fstyles%2Fnew-york%2Fsidebar-03-light.png&w=1920&q=75&dpl=dpl_7wArWeh4z9GURw9Wj1mdyo2sAzay",
+          "width": 1920,
+          "height": 1200
+        },
+        {
+          "src": "https://ui.shadcn.com/_next/image?url=%2Fr%2Fstyles%2Fnew-york%2Flogin-03-light.png&w=1920&q=75&dpl=dpl_7wArWeh4z9GURw9Wj1mdyo2sAzay",
+          "width": 1920,
+          "height": 1200
+        },
+        {
+          "src": "https://ui.shadcn.com/_next/image?url=%2Fr%2Fstyles%2Fnew-york%2Flogin-04-light.png&w=1920&q=75&dpl=dpl_7wArWeh4z9GURw9Wj1mdyo2sAzay",
+          "width": 1920,
+          "height": 1200
+        }
+      ],
+      "resourceFailures": []
+    },
+    {
+      "file": "gallery/login/desktop-dark.png",
+      "url": "https://ui.shadcn.com/blocks/login",
+      "profile": "desktop",
+      "theme": "dark",
+      "width": 1440,
+      "height": 5977,
+      "sha256": "879d87122282fdf8270469a2179a72b43970220f05c7993976d5d8377c751bfa",
+      "documentTitle": "Login Blocks",
+      "embeddedExamples": [
+        {
+          "slug": "login-01",
+          "visible": true,
+          "width": 1322,
+          "height": 930,
+          "id": "_R_74anpfsnqbr6lb_",
+          "images": [],
+          "iframe": [
+            53,
+            607.796875,
+            1322,
+            930
+          ],
+          "wrapper": null
+        },
+        {
+          "slug": "login-02",
+          "visible": true,
+          "width": 1322,
+          "height": 930,
+          "id": "_R_74inpfsnqbr6lb_",
+          "images": [
+            {
+              "src": "https://ui.shadcn.com/placeholder.svg",
+              "width": 1200,
+              "height": 1200
+            }
+          ],
+          "iframe": [
+            53,
+            1681.796875,
+            1322,
+            930
+          ],
+          "wrapper": null
+        },
+        {
+          "slug": "login-03",
+          "visible": true,
+          "width": 1322,
+          "height": 930,
+          "id": "_R_74qnpfsnqbr6lb_",
+          "images": [],
+          "iframe": [
+            53,
+            2755.796875,
+            1322,
+            930
+          ],
+          "wrapper": null
+        },
+        {
+          "slug": "login-04",
+          "visible": true,
+          "width": 1322,
+          "height": 930,
+          "id": "_R_752npfsnqbr6lb_",
+          "images": [
+            {
+              "src": "https://ui.shadcn.com/placeholder.svg",
+              "width": 1200,
+              "height": 1200
+            }
+          ],
+          "iframe": [
+            53,
+            3829.796875,
+            1322,
+            930
+          ],
+          "wrapper": null
+        },
+        {
+          "slug": "login-05",
+          "visible": true,
+          "width": 1322,
+          "height": 930,
+          "id": "_R_75anpfsnqbr6lb_",
+          "images": [],
+          "iframe": [
+            53,
+            4903.796875,
+            1322,
+            930
+          ],
+          "wrapper": null
+        }
+      ],
+      "imgElements": [],
+      "resourceFailures": []
+    },
+    {
+      "file": "gallery/login/desktop-light.png",
+      "url": "https://ui.shadcn.com/blocks/login",
+      "profile": "desktop",
+      "theme": "light",
+      "width": 1440,
+      "height": 5977,
+      "sha256": "5c17b32851770fccc7eb3daf74e69a73c125dffce01dd64234ec90cb95a2d9cc",
+      "documentTitle": "Login Blocks",
+      "embeddedExamples": [
+        {
+          "slug": "login-01",
+          "visible": true,
+          "width": 1322,
+          "height": 930,
+          "id": "_R_74anpfsnqbr6lb_",
+          "images": [],
+          "iframe": [
+            53,
+            607.796875,
+            1322,
+            930
+          ],
+          "wrapper": null
+        },
+        {
+          "slug": "login-02",
+          "visible": true,
+          "width": 1322,
+          "height": 930,
+          "id": "_R_74inpfsnqbr6lb_",
+          "images": [
+            {
+              "src": "https://ui.shadcn.com/placeholder.svg",
+              "width": 1200,
+              "height": 1200
+            }
+          ],
+          "iframe": [
+            53,
+            1681.796875,
+            1322,
+            930
+          ],
+          "wrapper": null
+        },
+        {
+          "slug": "login-03",
+          "visible": true,
+          "width": 1322,
+          "height": 930,
+          "id": "_R_74qnpfsnqbr6lb_",
+          "images": [],
+          "iframe": [
+            53,
+            2755.796875,
+            1322,
+            930
+          ],
+          "wrapper": null
+        },
+        {
+          "slug": "login-04",
+          "visible": true,
+          "width": 1322,
+          "height": 930,
+          "id": "_R_752npfsnqbr6lb_",
+          "images": [
+            {
+              "src": "https://ui.shadcn.com/placeholder.svg",
+              "width": 1200,
+              "height": 1200
+            }
+          ],
+          "iframe": [
+            53,
+            3829.796875,
+            1322,
+            930
+          ],
+          "wrapper": null
+        },
+        {
+          "slug": "login-05",
+          "visible": true,
+          "width": 1322,
+          "height": 930,
+          "id": "_R_75anpfsnqbr6lb_",
+          "images": [],
+          "iframe": [
+            53,
+            4903.796875,
+            1322,
+            930
+          ],
+          "wrapper": null
+        }
+      ],
+      "imgElements": [],
+      "resourceFailures": []
+    },
+    {
+      "file": "gallery/login/phone-dark.png",
+      "url": "https://ui.shadcn.com/blocks/login",
+      "profile": "phone",
+      "theme": "dark",
+      "width": 390,
+      "height": 1875,
+      "sha256": "ef339caa251064532a9c485e04469cc3a1cdb4d2708e25a892267d55ddf07207",
+      "documentTitle": "Login Blocks",
+      "embeddedExamples": [
+        {
+          "slug": "login-01",
+          "visible": false,
+          "width": 0,
+          "height": 0,
+          "id": "_R_74anpfsnqbr6lb_",
+          "iframe": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "wrapper": null
+        },
+        {
+          "slug": "login-02",
+          "visible": false,
+          "width": 0,
+          "height": 0,
+          "id": "_R_74inpfsnqbr6lb_",
+          "iframe": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "wrapper": null
+        },
+        {
+          "slug": "login-03",
+          "visible": false,
+          "width": 0,
+          "height": 0,
+          "id": "_R_74qnpfsnqbr6lb_",
+          "iframe": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "wrapper": null
+        },
+        {
+          "slug": "login-04",
+          "visible": false,
+          "width": 0,
+          "height": 0,
+          "id": "_R_752npfsnqbr6lb_",
+          "iframe": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "wrapper": null
+        },
+        {
+          "slug": "login-05",
+          "visible": false,
+          "width": 0,
+          "height": 0,
+          "id": "_R_75anpfsnqbr6lb_",
+          "iframe": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "wrapper": null
+        }
+      ],
+      "imgElements": [
+        {
+          "src": "https://ui.shadcn.com/_next/image?url=%2Fr%2Fstyles%2Fnew-york%2Flogin-01-dark.png&w=1920&q=75&dpl=dpl_7wArWeh4z9GURw9Wj1mdyo2sAzay",
+          "width": 1920,
+          "height": 1200
+        },
+        {
+          "src": "https://ui.shadcn.com/_next/image?url=%2Fr%2Fstyles%2Fnew-york%2Flogin-02-dark.png&w=1920&q=75&dpl=dpl_7wArWeh4z9GURw9Wj1mdyo2sAzay",
+          "width": 1920,
+          "height": 1200
+        },
+        {
+          "src": "https://ui.shadcn.com/_next/image?url=%2Fr%2Fstyles%2Fnew-york%2Flogin-03-dark.png&w=1920&q=75&dpl=dpl_7wArWeh4z9GURw9Wj1mdyo2sAzay",
+          "width": 1920,
+          "height": 1200
+        },
+        {
+          "src": "https://ui.shadcn.com/_next/image?url=%2Fr%2Fstyles%2Fnew-york%2Flogin-04-dark.png&w=1920&q=75&dpl=dpl_7wArWeh4z9GURw9Wj1mdyo2sAzay",
+          "width": 1920,
+          "height": 1200
+        },
+        {
+          "src": "https://ui.shadcn.com/_next/image?url=%2Fr%2Fstyles%2Fnew-york%2Flogin-05-dark.png&w=1920&q=75&dpl=dpl_7wArWeh4z9GURw9Wj1mdyo2sAzay",
+          "width": 1920,
+          "height": 1200
+        }
+      ],
+      "resourceFailures": []
+    },
+    {
+      "file": "gallery/login/phone-light.png",
+      "url": "https://ui.shadcn.com/blocks/login",
+      "profile": "phone",
+      "theme": "light",
+      "width": 390,
+      "height": 1875,
+      "sha256": "83d786cb2b072d3fb8791c7e39352011016b9d41fab56738abbc75bf54a4a688",
+      "documentTitle": "Login Blocks",
+      "embeddedExamples": [
+        {
+          "slug": "login-01",
+          "visible": false,
+          "width": 0,
+          "height": 0,
+          "id": "_R_74anpfsnqbr6lb_",
+          "iframe": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "wrapper": null
+        },
+        {
+          "slug": "login-02",
+          "visible": false,
+          "width": 0,
+          "height": 0,
+          "id": "_R_74inpfsnqbr6lb_",
+          "iframe": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "wrapper": null
+        },
+        {
+          "slug": "login-03",
+          "visible": false,
+          "width": 0,
+          "height": 0,
+          "id": "_R_74qnpfsnqbr6lb_",
+          "iframe": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "wrapper": null
+        },
+        {
+          "slug": "login-04",
+          "visible": false,
+          "width": 0,
+          "height": 0,
+          "id": "_R_752npfsnqbr6lb_",
+          "iframe": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "wrapper": null
+        },
+        {
+          "slug": "login-05",
+          "visible": false,
+          "width": 0,
+          "height": 0,
+          "id": "_R_75anpfsnqbr6lb_",
+          "iframe": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "wrapper": null
+        }
+      ],
+      "imgElements": [
+        {
+          "src": "https://ui.shadcn.com/_next/image?url=%2Fr%2Fstyles%2Fnew-york%2Flogin-01-light.png&w=1920&q=75&dpl=dpl_7wArWeh4z9GURw9Wj1mdyo2sAzay",
+          "width": 1920,
+          "height": 1200
+        },
+        {
+          "src": "https://ui.shadcn.com/_next/image?url=%2Fr%2Fstyles%2Fnew-york%2Flogin-02-light.png&w=1920&q=75&dpl=dpl_7wArWeh4z9GURw9Wj1mdyo2sAzay",
+          "width": 1920,
+          "height": 1200
+        },
+        {
+          "src": "https://ui.shadcn.com/_next/image?url=%2Fr%2Fstyles%2Fnew-york%2Flogin-03-light.png&w=1920&q=75&dpl=dpl_7wArWeh4z9GURw9Wj1mdyo2sAzay",
+          "width": 1920,
+          "height": 1200
+        },
+        {
+          "src": "https://ui.shadcn.com/_next/image?url=%2Fr%2Fstyles%2Fnew-york%2Flogin-04-light.png&w=1920&q=75&dpl=dpl_7wArWeh4z9GURw9Wj1mdyo2sAzay",
+          "width": 1920,
+          "height": 1200
+        },
+        {
+          "src": "https://ui.shadcn.com/_next/image?url=%2Fr%2Fstyles%2Fnew-york%2Flogin-05-light.png&w=1920&q=75&dpl=dpl_7wArWeh4z9GURw9Wj1mdyo2sAzay",
+          "width": 1920,
+          "height": 1200
+        }
+      ],
+      "resourceFailures": []
+    },
+    {
+      "file": "gallery/sidebar/desktop-dark.png",
+      "url": "https://ui.shadcn.com/blocks/sidebar",
+      "profile": "desktop",
+      "theme": "dark",
+      "width": 1440,
+      "height": 17791,
+      "sha256": "f574f88f228158e7b50986a8106c724694b3197234698fabb11be66b7a622231",
+      "documentTitle": "Sidebar Blocks",
+      "embeddedExamples": [
+        {
+          "slug": "sidebar-01",
+          "visible": true,
+          "width": 1322,
+          "height": 930,
+          "id": "_R_sganpfsnqbr6lb_",
+          "images": [],
+          "iframe": [
+            53,
+            607.796875,
+            1322,
+            930
+          ],
+          "wrapper": null
+        },
+        {
+          "slug": "sidebar-02",
+          "visible": true,
+          "width": 1322,
+          "height": 930,
+          "id": "_R_sginpfsnqbr6lb_",
+          "images": [],
+          "iframe": [
+            53,
+            1681.796875,
+            1322,
+            930
+          ],
+          "wrapper": null
+        },
+        {
+          "slug": "sidebar-03",
+          "visible": true,
+          "width": 1322,
+          "height": 930,
+          "id": "_R_sgqnpfsnqbr6lb_",
+          "images": [],
+          "iframe": [
+            53,
+            2755.796875,
+            1322,
+            930
+          ],
+          "wrapper": null
+        },
+        {
+          "slug": "sidebar-04",
+          "visible": true,
+          "width": 1322,
+          "height": 930,
+          "id": "_R_sh2npfsnqbr6lb_",
+          "images": [],
+          "iframe": [
+            53,
+            3829.796875,
+            1322,
+            930
+          ],
+          "wrapper": null
+        },
+        {
+          "slug": "sidebar-05",
+          "visible": true,
+          "width": 1322,
+          "height": 930,
+          "id": "_R_shanpfsnqbr6lb_",
+          "images": [],
+          "iframe": [
+            53,
+            4903.796875,
+            1322,
+            930
+          ],
+          "wrapper": null
+        },
+        {
+          "slug": "sidebar-06",
+          "visible": true,
+          "width": 1322,
+          "height": 930,
+          "id": "_R_shinpfsnqbr6lb_",
+          "images": [],
+          "iframe": [
+            53,
+            5977.796875,
+            1322,
+            930
+          ],
+          "wrapper": null
+        },
+        {
+          "slug": "sidebar-07",
+          "visible": true,
+          "width": 1322,
+          "height": 930,
+          "id": "_R_shqnpfsnqbr6lb_",
+          "images": [
+            {
+              "src": "https://ui.shadcn.com/avatars/shadcn.jpg",
+              "width": 400,
+              "height": 400
+            }
+          ],
+          "iframe": [
+            53,
+            7051.796875,
+            1322,
+            930
+          ],
+          "wrapper": null
+        },
+        {
+          "slug": "sidebar-08",
+          "visible": true,
+          "width": 1322,
+          "height": 930,
+          "id": "_R_si2npfsnqbr6lb_",
+          "images": [
+            {
+              "src": "https://ui.shadcn.com/avatars/shadcn.jpg",
+              "width": 400,
+              "height": 400
+            }
+          ],
+          "iframe": [
+            53,
+            8125.796875,
+            1322,
+            930
+          ],
+          "wrapper": null
+        },
+        {
+          "slug": "sidebar-09",
+          "visible": true,
+          "width": 1322,
+          "height": 930,
+          "id": "_R_sianpfsnqbr6lb_",
+          "images": [
+            {
+              "src": "https://ui.shadcn.com/avatars/shadcn.jpg",
+              "width": 400,
+              "height": 400
+            }
+          ],
+          "iframe": [
+            53,
+            9199.796875,
+            1322,
+            930
+          ],
+          "wrapper": null
+        },
+        {
+          "slug": "sidebar-10",
+          "visible": true,
+          "width": 1322,
+          "height": 930,
+          "id": "_R_siinpfsnqbr6lb_",
+          "images": [],
+          "iframe": [
+            53,
+            10273.796875,
+            1322,
+            930
+          ],
+          "wrapper": null
+        },
+        {
+          "slug": "sidebar-11",
+          "visible": true,
+          "width": 1322,
+          "height": 930,
+          "id": "_R_siqnpfsnqbr6lb_",
+          "images": [],
+          "iframe": [
+            53,
+            11347.796875,
+            1322,
+            930
+          ],
+          "wrapper": null
+        },
+        {
+          "slug": "sidebar-12",
+          "visible": true,
+          "width": 1322,
+          "height": 930,
+          "id": "_R_sj2npfsnqbr6lb_",
+          "images": [
+            {
+              "src": "https://ui.shadcn.com/avatars/shadcn.jpg",
+              "width": 400,
+              "height": 400
+            }
+          ],
+          "iframe": [
+            53,
+            12421.796875,
+            1322,
+            930
+          ],
+          "wrapper": null
+        },
+        {
+          "slug": "sidebar-13",
+          "visible": true,
+          "width": 1322,
+          "height": 930,
+          "id": "_R_sjanpfsnqbr6lb_",
+          "images": [],
+          "iframe": [
+            53,
+            13495.796875,
+            1322,
+            930
+          ],
+          "wrapper": null
+        },
+        {
+          "slug": "sidebar-14",
+          "visible": true,
+          "width": 1322,
+          "height": 930,
+          "id": "_R_sjinpfsnqbr6lb_",
+          "images": [],
+          "iframe": [
+            53,
+            14569.796875,
+            1322,
+            930
+          ],
+          "wrapper": null
+        },
+        {
+          "slug": "sidebar-15",
+          "visible": true,
+          "width": 1322,
+          "height": 930,
+          "id": "_R_sjqnpfsnqbr6lb_",
+          "images": [
+            {
+              "src": "https://ui.shadcn.com/avatars/shadcn.jpg",
+              "width": 400,
+              "height": 400
+            }
+          ],
+          "iframe": [
+            53,
+            15643.796875,
+            1322,
+            930
+          ],
+          "wrapper": null
+        },
+        {
+          "slug": "sidebar-16",
+          "visible": true,
+          "width": 1322,
+          "height": 930,
+          "id": "_R_sk2npfsnqbr6lb_",
+          "images": [
+            {
+              "src": "https://ui.shadcn.com/avatars/shadcn.jpg",
+              "width": 400,
+              "height": 400
+            }
+          ],
+          "iframe": [
+            53,
+            16717.796875,
+            1322,
+            930
+          ],
+          "wrapper": null
+        }
+      ],
+      "imgElements": [],
+      "resourceFailures": []
+    },
+    {
+      "file": "gallery/sidebar/desktop-light.png",
+      "url": "https://ui.shadcn.com/blocks/sidebar",
+      "profile": "desktop",
+      "theme": "light",
+      "width": 1440,
+      "height": 17791,
+      "sha256": "c75a9ef81b0b0b8ef36f8f3e282930e8d1c534a6542c366c15c07b96405eae0e",
+      "documentTitle": "Sidebar Blocks",
+      "embeddedExamples": [
+        {
+          "slug": "sidebar-01",
+          "visible": true,
+          "width": 1322,
+          "height": 930,
+          "id": "_R_sganpfsnqbr6lb_",
+          "images": [],
+          "iframe": [
+            53,
+            607.796875,
+            1322,
+            930
+          ],
+          "wrapper": null
+        },
+        {
+          "slug": "sidebar-02",
+          "visible": true,
+          "width": 1322,
+          "height": 930,
+          "id": "_R_sginpfsnqbr6lb_",
+          "images": [],
+          "iframe": [
+            53,
+            1681.796875,
+            1322,
+            930
+          ],
+          "wrapper": null
+        },
+        {
+          "slug": "sidebar-03",
+          "visible": true,
+          "width": 1322,
+          "height": 930,
+          "id": "_R_sgqnpfsnqbr6lb_",
+          "images": [],
+          "iframe": [
+            53,
+            2755.796875,
+            1322,
+            930
+          ],
+          "wrapper": null
+        },
+        {
+          "slug": "sidebar-04",
+          "visible": true,
+          "width": 1322,
+          "height": 930,
+          "id": "_R_sh2npfsnqbr6lb_",
+          "images": [],
+          "iframe": [
+            53,
+            3829.796875,
+            1322,
+            930
+          ],
+          "wrapper": null
+        },
+        {
+          "slug": "sidebar-05",
+          "visible": true,
+          "width": 1322,
+          "height": 930,
+          "id": "_R_shanpfsnqbr6lb_",
+          "images": [],
+          "iframe": [
+            53,
+            4903.796875,
+            1322,
+            930
+          ],
+          "wrapper": null
+        },
+        {
+          "slug": "sidebar-06",
+          "visible": true,
+          "width": 1322,
+          "height": 930,
+          "id": "_R_shinpfsnqbr6lb_",
+          "images": [],
+          "iframe": [
+            53,
+            5977.796875,
+            1322,
+            930
+          ],
+          "wrapper": null
+        },
+        {
+          "slug": "sidebar-07",
+          "visible": true,
+          "width": 1322,
+          "height": 930,
+          "id": "_R_shqnpfsnqbr6lb_",
+          "images": [
+            {
+              "src": "https://ui.shadcn.com/avatars/shadcn.jpg",
+              "width": 400,
+              "height": 400
+            }
+          ],
+          "iframe": [
+            53,
+            7051.796875,
+            1322,
+            930
+          ],
+          "wrapper": null
+        },
+        {
+          "slug": "sidebar-08",
+          "visible": true,
+          "width": 1322,
+          "height": 930,
+          "id": "_R_si2npfsnqbr6lb_",
+          "images": [
+            {
+              "src": "https://ui.shadcn.com/avatars/shadcn.jpg",
+              "width": 400,
+              "height": 400
+            }
+          ],
+          "iframe": [
+            53,
+            8125.796875,
+            1322,
+            930
+          ],
+          "wrapper": null
+        },
+        {
+          "slug": "sidebar-09",
+          "visible": true,
+          "width": 1322,
+          "height": 930,
+          "id": "_R_sianpfsnqbr6lb_",
+          "images": [
+            {
+              "src": "https://ui.shadcn.com/avatars/shadcn.jpg",
+              "width": 400,
+              "height": 400
+            }
+          ],
+          "iframe": [
+            53,
+            9199.796875,
+            1322,
+            930
+          ],
+          "wrapper": null
+        },
+        {
+          "slug": "sidebar-10",
+          "visible": true,
+          "width": 1322,
+          "height": 930,
+          "id": "_R_siinpfsnqbr6lb_",
+          "images": [],
+          "iframe": [
+            53,
+            10273.796875,
+            1322,
+            930
+          ],
+          "wrapper": null
+        },
+        {
+          "slug": "sidebar-11",
+          "visible": true,
+          "width": 1322,
+          "height": 930,
+          "id": "_R_siqnpfsnqbr6lb_",
+          "images": [],
+          "iframe": [
+            53,
+            11347.796875,
+            1322,
+            930
+          ],
+          "wrapper": null
+        },
+        {
+          "slug": "sidebar-12",
+          "visible": true,
+          "width": 1322,
+          "height": 930,
+          "id": "_R_sj2npfsnqbr6lb_",
+          "images": [
+            {
+              "src": "https://ui.shadcn.com/avatars/shadcn.jpg",
+              "width": 400,
+              "height": 400
+            }
+          ],
+          "iframe": [
+            53,
+            12421.796875,
+            1322,
+            930
+          ],
+          "wrapper": null
+        },
+        {
+          "slug": "sidebar-13",
+          "visible": true,
+          "width": 1322,
+          "height": 930,
+          "id": "_R_sjanpfsnqbr6lb_",
+          "images": [],
+          "iframe": [
+            53,
+            13495.796875,
+            1322,
+            930
+          ],
+          "wrapper": null
+        },
+        {
+          "slug": "sidebar-14",
+          "visible": true,
+          "width": 1322,
+          "height": 930,
+          "id": "_R_sjinpfsnqbr6lb_",
+          "images": [],
+          "iframe": [
+            53,
+            14569.796875,
+            1322,
+            930
+          ],
+          "wrapper": null
+        },
+        {
+          "slug": "sidebar-15",
+          "visible": true,
+          "width": 1322,
+          "height": 930,
+          "id": "_R_sjqnpfsnqbr6lb_",
+          "images": [
+            {
+              "src": "https://ui.shadcn.com/avatars/shadcn.jpg",
+              "width": 400,
+              "height": 400
+            }
+          ],
+          "iframe": [
+            53,
+            15643.796875,
+            1322,
+            930
+          ],
+          "wrapper": null
+        },
+        {
+          "slug": "sidebar-16",
+          "visible": true,
+          "width": 1322,
+          "height": 930,
+          "id": "_R_sk2npfsnqbr6lb_",
+          "images": [
+            {
+              "src": "https://ui.shadcn.com/avatars/shadcn.jpg",
+              "width": 400,
+              "height": 400
+            }
+          ],
+          "iframe": [
+            53,
+            16717.796875,
+            1322,
+            930
+          ],
+          "wrapper": null
+        }
+      ],
+      "imgElements": [],
+      "resourceFailures": []
+    },
+    {
+      "file": "gallery/sidebar/phone-dark.png",
+      "url": "https://ui.shadcn.com/blocks/sidebar",
+      "profile": "phone",
+      "theme": "dark",
+      "width": 390,
+      "height": 5070,
+      "sha256": "115d58866fd352c483321b70171c76048892df519c0a24043ada8e3444f7679e",
+      "documentTitle": "Sidebar Blocks",
+      "embeddedExamples": [
+        {
+          "slug": "sidebar-01",
+          "visible": false,
+          "width": 0,
+          "height": 0,
+          "id": "_R_sganpfsnqbr6lb_",
+          "iframe": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "wrapper": null
+        },
+        {
+          "slug": "sidebar-02",
+          "visible": false,
+          "width": 0,
+          "height": 0,
+          "id": "_R_sginpfsnqbr6lb_",
+          "iframe": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "wrapper": null
+        },
+        {
+          "slug": "sidebar-03",
+          "visible": false,
+          "width": 0,
+          "height": 0,
+          "id": "_R_sgqnpfsnqbr6lb_",
+          "iframe": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "wrapper": null
+        },
+        {
+          "slug": "sidebar-04",
+          "visible": false,
+          "width": 0,
+          "height": 0,
+          "id": "_R_sh2npfsnqbr6lb_",
+          "iframe": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "wrapper": null
+        },
+        {
+          "slug": "sidebar-05",
+          "visible": false,
+          "width": 0,
+          "height": 0,
+          "id": "_R_shanpfsnqbr6lb_",
+          "iframe": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "wrapper": null
+        },
+        {
+          "slug": "sidebar-06",
+          "visible": false,
+          "width": 0,
+          "height": 0,
+          "id": "_R_shinpfsnqbr6lb_",
+          "iframe": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "wrapper": null
+        },
+        {
+          "slug": "sidebar-07",
+          "visible": false,
+          "width": 0,
+          "height": 0,
+          "id": "_R_shqnpfsnqbr6lb_",
+          "iframe": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "wrapper": null
+        },
+        {
+          "slug": "sidebar-08",
+          "visible": false,
+          "width": 0,
+          "height": 0,
+          "id": "_R_si2npfsnqbr6lb_",
+          "iframe": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "wrapper": null
+        },
+        {
+          "slug": "sidebar-09",
+          "visible": false,
+          "width": 0,
+          "height": 0,
+          "id": "_R_sianpfsnqbr6lb_",
+          "iframe": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "wrapper": null
+        },
+        {
+          "slug": "sidebar-10",
+          "visible": false,
+          "width": 0,
+          "height": 0,
+          "id": "_R_siinpfsnqbr6lb_",
+          "iframe": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "wrapper": null
+        },
+        {
+          "slug": "sidebar-11",
+          "visible": false,
+          "width": 0,
+          "height": 0,
+          "id": "_R_siqnpfsnqbr6lb_",
+          "iframe": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "wrapper": null
+        },
+        {
+          "slug": "sidebar-12",
+          "visible": false,
+          "width": 0,
+          "height": 0,
+          "id": "_R_sj2npfsnqbr6lb_",
+          "iframe": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "wrapper": null
+        },
+        {
+          "slug": "sidebar-13",
+          "visible": false,
+          "width": 0,
+          "height": 0,
+          "id": "_R_sjanpfsnqbr6lb_",
+          "iframe": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "wrapper": null
+        },
+        {
+          "slug": "sidebar-14",
+          "visible": false,
+          "width": 0,
+          "height": 0,
+          "id": "_R_sjinpfsnqbr6lb_",
+          "iframe": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "wrapper": null
+        },
+        {
+          "slug": "sidebar-15",
+          "visible": false,
+          "width": 0,
+          "height": 0,
+          "id": "_R_sjqnpfsnqbr6lb_",
+          "iframe": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "wrapper": null
+        },
+        {
+          "slug": "sidebar-16",
+          "visible": false,
+          "width": 0,
+          "height": 0,
+          "id": "_R_sk2npfsnqbr6lb_",
+          "iframe": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "wrapper": null
+        }
+      ],
+      "imgElements": [
+        {
+          "src": "https://ui.shadcn.com/_next/image?url=%2Fr%2Fstyles%2Fnew-york%2Fsidebar-01-dark.png&w=1920&q=75&dpl=dpl_7wArWeh4z9GURw9Wj1mdyo2sAzay",
+          "width": 1920,
+          "height": 1200
+        },
+        {
+          "src": "https://ui.shadcn.com/_next/image?url=%2Fr%2Fstyles%2Fnew-york%2Fsidebar-02-dark.png&w=1920&q=75&dpl=dpl_7wArWeh4z9GURw9Wj1mdyo2sAzay",
+          "width": 1920,
+          "height": 1200
+        },
+        {
+          "src": "https://ui.shadcn.com/_next/image?url=%2Fr%2Fstyles%2Fnew-york%2Fsidebar-03-dark.png&w=1920&q=75&dpl=dpl_7wArWeh4z9GURw9Wj1mdyo2sAzay",
+          "width": 1920,
+          "height": 1200
+        },
+        {
+          "src": "https://ui.shadcn.com/_next/image?url=%2Fr%2Fstyles%2Fnew-york%2Fsidebar-04-dark.png&w=1920&q=75&dpl=dpl_7wArWeh4z9GURw9Wj1mdyo2sAzay",
+          "width": 1920,
+          "height": 1200
+        },
+        {
+          "src": "https://ui.shadcn.com/_next/image?url=%2Fr%2Fstyles%2Fnew-york%2Fsidebar-05-dark.png&w=1920&q=75&dpl=dpl_7wArWeh4z9GURw9Wj1mdyo2sAzay",
+          "width": 1920,
+          "height": 1200
+        },
+        {
+          "src": "https://ui.shadcn.com/_next/image?url=%2Fr%2Fstyles%2Fnew-york%2Fsidebar-06-dark.png&w=1920&q=75&dpl=dpl_7wArWeh4z9GURw9Wj1mdyo2sAzay",
+          "width": 1920,
+          "height": 1200
+        },
+        {
+          "src": "https://ui.shadcn.com/_next/image?url=%2Fr%2Fstyles%2Fnew-york%2Fsidebar-07-dark.png&w=1920&q=75&dpl=dpl_7wArWeh4z9GURw9Wj1mdyo2sAzay",
+          "width": 1920,
+          "height": 1200
+        },
+        {
+          "src": "https://ui.shadcn.com/_next/image?url=%2Fr%2Fstyles%2Fnew-york%2Fsidebar-08-dark.png&w=1920&q=75&dpl=dpl_7wArWeh4z9GURw9Wj1mdyo2sAzay",
+          "width": 1920,
+          "height": 1200
+        },
+        {
+          "src": "https://ui.shadcn.com/_next/image?url=%2Fr%2Fstyles%2Fnew-york%2Fsidebar-09-dark.png&w=1920&q=75&dpl=dpl_7wArWeh4z9GURw9Wj1mdyo2sAzay",
+          "width": 1920,
+          "height": 1200
+        },
+        {
+          "src": "https://ui.shadcn.com/_next/image?url=%2Fr%2Fstyles%2Fnew-york%2Fsidebar-10-dark.png&w=1920&q=75&dpl=dpl_7wArWeh4z9GURw9Wj1mdyo2sAzay",
+          "width": 1920,
+          "height": 1200
+        },
+        {
+          "src": "https://ui.shadcn.com/_next/image?url=%2Fr%2Fstyles%2Fnew-york%2Fsidebar-11-dark.png&w=1920&q=75&dpl=dpl_7wArWeh4z9GURw9Wj1mdyo2sAzay",
+          "width": 1920,
+          "height": 1200
+        },
+        {
+          "src": "https://ui.shadcn.com/_next/image?url=%2Fr%2Fstyles%2Fnew-york%2Fsidebar-12-dark.png&w=1920&q=75&dpl=dpl_7wArWeh4z9GURw9Wj1mdyo2sAzay",
+          "width": 1920,
+          "height": 1200
+        },
+        {
+          "src": "https://ui.shadcn.com/_next/image?url=%2Fr%2Fstyles%2Fnew-york%2Fsidebar-13-dark.png&w=1920&q=75&dpl=dpl_7wArWeh4z9GURw9Wj1mdyo2sAzay",
+          "width": 1920,
+          "height": 1200
+        },
+        {
+          "src": "https://ui.shadcn.com/_next/image?url=%2Fr%2Fstyles%2Fnew-york%2Fsidebar-14-dark.png&w=1920&q=75&dpl=dpl_7wArWeh4z9GURw9Wj1mdyo2sAzay",
+          "width": 1920,
+          "height": 1200
+        },
+        {
+          "src": "https://ui.shadcn.com/_next/image?url=%2Fr%2Fstyles%2Fnew-york%2Fsidebar-15-dark.png&w=1920&q=75&dpl=dpl_7wArWeh4z9GURw9Wj1mdyo2sAzay",
+          "width": 1920,
+          "height": 1200
+        },
+        {
+          "src": "https://ui.shadcn.com/_next/image?url=%2Fr%2Fstyles%2Fnew-york%2Fsidebar-16-dark.png&w=1920&q=75&dpl=dpl_7wArWeh4z9GURw9Wj1mdyo2sAzay",
+          "width": 1920,
+          "height": 1200
+        }
+      ],
+      "resourceFailures": []
+    },
+    {
+      "file": "gallery/sidebar/phone-light.png",
+      "url": "https://ui.shadcn.com/blocks/sidebar",
+      "profile": "phone",
+      "theme": "light",
+      "width": 390,
+      "height": 5070,
+      "sha256": "2cb70e8fa6e8391a50c2bc74682630becb4ead5abf3f6542351894ed0b66b53e",
+      "documentTitle": "Sidebar Blocks",
+      "embeddedExamples": [
+        {
+          "slug": "sidebar-01",
+          "visible": false,
+          "width": 0,
+          "height": 0,
+          "id": "_R_sganpfsnqbr6lb_",
+          "iframe": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "wrapper": null
+        },
+        {
+          "slug": "sidebar-02",
+          "visible": false,
+          "width": 0,
+          "height": 0,
+          "id": "_R_sginpfsnqbr6lb_",
+          "iframe": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "wrapper": null
+        },
+        {
+          "slug": "sidebar-03",
+          "visible": false,
+          "width": 0,
+          "height": 0,
+          "id": "_R_sgqnpfsnqbr6lb_",
+          "iframe": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "wrapper": null
+        },
+        {
+          "slug": "sidebar-04",
+          "visible": false,
+          "width": 0,
+          "height": 0,
+          "id": "_R_sh2npfsnqbr6lb_",
+          "iframe": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "wrapper": null
+        },
+        {
+          "slug": "sidebar-05",
+          "visible": false,
+          "width": 0,
+          "height": 0,
+          "id": "_R_shanpfsnqbr6lb_",
+          "iframe": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "wrapper": null
+        },
+        {
+          "slug": "sidebar-06",
+          "visible": false,
+          "width": 0,
+          "height": 0,
+          "id": "_R_shinpfsnqbr6lb_",
+          "iframe": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "wrapper": null
+        },
+        {
+          "slug": "sidebar-07",
+          "visible": false,
+          "width": 0,
+          "height": 0,
+          "id": "_R_shqnpfsnqbr6lb_",
+          "iframe": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "wrapper": null
+        },
+        {
+          "slug": "sidebar-08",
+          "visible": false,
+          "width": 0,
+          "height": 0,
+          "id": "_R_si2npfsnqbr6lb_",
+          "iframe": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "wrapper": null
+        },
+        {
+          "slug": "sidebar-09",
+          "visible": false,
+          "width": 0,
+          "height": 0,
+          "id": "_R_sianpfsnqbr6lb_",
+          "iframe": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "wrapper": null
+        },
+        {
+          "slug": "sidebar-10",
+          "visible": false,
+          "width": 0,
+          "height": 0,
+          "id": "_R_siinpfsnqbr6lb_",
+          "iframe": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "wrapper": null
+        },
+        {
+          "slug": "sidebar-11",
+          "visible": false,
+          "width": 0,
+          "height": 0,
+          "id": "_R_siqnpfsnqbr6lb_",
+          "iframe": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "wrapper": null
+        },
+        {
+          "slug": "sidebar-12",
+          "visible": false,
+          "width": 0,
+          "height": 0,
+          "id": "_R_sj2npfsnqbr6lb_",
+          "iframe": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "wrapper": null
+        },
+        {
+          "slug": "sidebar-13",
+          "visible": false,
+          "width": 0,
+          "height": 0,
+          "id": "_R_sjanpfsnqbr6lb_",
+          "iframe": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "wrapper": null
+        },
+        {
+          "slug": "sidebar-14",
+          "visible": false,
+          "width": 0,
+          "height": 0,
+          "id": "_R_sjinpfsnqbr6lb_",
+          "iframe": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "wrapper": null
+        },
+        {
+          "slug": "sidebar-15",
+          "visible": false,
+          "width": 0,
+          "height": 0,
+          "id": "_R_sjqnpfsnqbr6lb_",
+          "iframe": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "wrapper": null
+        },
+        {
+          "slug": "sidebar-16",
+          "visible": false,
+          "width": 0,
+          "height": 0,
+          "id": "_R_sk2npfsnqbr6lb_",
+          "iframe": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "wrapper": null
+        }
+      ],
+      "imgElements": [
+        {
+          "src": "https://ui.shadcn.com/_next/image?url=%2Fr%2Fstyles%2Fnew-york%2Fsidebar-01-light.png&w=1920&q=75&dpl=dpl_7wArWeh4z9GURw9Wj1mdyo2sAzay",
+          "width": 1920,
+          "height": 1200
+        },
+        {
+          "src": "https://ui.shadcn.com/_next/image?url=%2Fr%2Fstyles%2Fnew-york%2Fsidebar-02-light.png&w=1920&q=75&dpl=dpl_7wArWeh4z9GURw9Wj1mdyo2sAzay",
+          "width": 1920,
+          "height": 1200
+        },
+        {
+          "src": "https://ui.shadcn.com/_next/image?url=%2Fr%2Fstyles%2Fnew-york%2Fsidebar-03-light.png&w=1920&q=75&dpl=dpl_7wArWeh4z9GURw9Wj1mdyo2sAzay",
+          "width": 1920,
+          "height": 1200
+        },
+        {
+          "src": "https://ui.shadcn.com/_next/image?url=%2Fr%2Fstyles%2Fnew-york%2Fsidebar-04-light.png&w=1920&q=75&dpl=dpl_7wArWeh4z9GURw9Wj1mdyo2sAzay",
+          "width": 1920,
+          "height": 1200
+        },
+        {
+          "src": "https://ui.shadcn.com/_next/image?url=%2Fr%2Fstyles%2Fnew-york%2Fsidebar-05-light.png&w=1920&q=75&dpl=dpl_7wArWeh4z9GURw9Wj1mdyo2sAzay",
+          "width": 1920,
+          "height": 1200
+        },
+        {
+          "src": "https://ui.shadcn.com/_next/image?url=%2Fr%2Fstyles%2Fnew-york%2Fsidebar-06-light.png&w=1920&q=75&dpl=dpl_7wArWeh4z9GURw9Wj1mdyo2sAzay",
+          "width": 1920,
+          "height": 1200
+        },
+        {
+          "src": "https://ui.shadcn.com/_next/image?url=%2Fr%2Fstyles%2Fnew-york%2Fsidebar-07-light.png&w=1920&q=75&dpl=dpl_7wArWeh4z9GURw9Wj1mdyo2sAzay",
+          "width": 1920,
+          "height": 1200
+        },
+        {
+          "src": "https://ui.shadcn.com/_next/image?url=%2Fr%2Fstyles%2Fnew-york%2Fsidebar-08-light.png&w=1920&q=75&dpl=dpl_7wArWeh4z9GURw9Wj1mdyo2sAzay",
+          "width": 1920,
+          "height": 1200
+        },
+        {
+          "src": "https://ui.shadcn.com/_next/image?url=%2Fr%2Fstyles%2Fnew-york%2Fsidebar-09-light.png&w=1920&q=75&dpl=dpl_7wArWeh4z9GURw9Wj1mdyo2sAzay",
+          "width": 1920,
+          "height": 1200
+        },
+        {
+          "src": "https://ui.shadcn.com/_next/image?url=%2Fr%2Fstyles%2Fnew-york%2Fsidebar-10-light.png&w=1920&q=75&dpl=dpl_7wArWeh4z9GURw9Wj1mdyo2sAzay",
+          "width": 1920,
+          "height": 1200
+        },
+        {
+          "src": "https://ui.shadcn.com/_next/image?url=%2Fr%2Fstyles%2Fnew-york%2Fsidebar-11-light.png&w=1920&q=75&dpl=dpl_7wArWeh4z9GURw9Wj1mdyo2sAzay",
+          "width": 1920,
+          "height": 1200
+        },
+        {
+          "src": "https://ui.shadcn.com/_next/image?url=%2Fr%2Fstyles%2Fnew-york%2Fsidebar-12-light.png&w=1920&q=75&dpl=dpl_7wArWeh4z9GURw9Wj1mdyo2sAzay",
+          "width": 1920,
+          "height": 1200
+        },
+        {
+          "src": "https://ui.shadcn.com/_next/image?url=%2Fr%2Fstyles%2Fnew-york%2Fsidebar-13-light.png&w=1920&q=75&dpl=dpl_7wArWeh4z9GURw9Wj1mdyo2sAzay",
+          "width": 1920,
+          "height": 1200
+        },
+        {
+          "src": "https://ui.shadcn.com/_next/image?url=%2Fr%2Fstyles%2Fnew-york%2Fsidebar-14-light.png&w=1920&q=75&dpl=dpl_7wArWeh4z9GURw9Wj1mdyo2sAzay",
+          "width": 1920,
+          "height": 1200
+        },
+        {
+          "src": "https://ui.shadcn.com/_next/image?url=%2Fr%2Fstyles%2Fnew-york%2Fsidebar-15-light.png&w=1920&q=75&dpl=dpl_7wArWeh4z9GURw9Wj1mdyo2sAzay",
+          "width": 1920,
+          "height": 1200
+        },
+        {
+          "src": "https://ui.shadcn.com/_next/image?url=%2Fr%2Fstyles%2Fnew-york%2Fsidebar-16-light.png&w=1920&q=75&dpl=dpl_7wArWeh4z9GURw9Wj1mdyo2sAzay",
+          "width": 1920,
+          "height": 1200
+        }
+      ],
+      "resourceFailures": []
+    },
+    {
+      "file": "gallery/signup/desktop-dark.png",
+      "url": "https://ui.shadcn.com/blocks/signup",
+      "profile": "desktop",
+      "theme": "dark",
+      "width": 1440,
+      "height": 5977,
+      "sha256": "7df8498ac57aa679b0defb62b2b88e58a52d04286b46f1cec7350726c4534f2e",
+      "documentTitle": "Signup Blocks",
+      "embeddedExamples": [
+        {
+          "slug": "signup-01",
+          "visible": true,
+          "width": 1322,
+          "height": 930,
+          "id": "_R_74anpfsnqbr6lb_",
+          "images": [],
+          "iframe": [
+            53,
+            607.796875,
+            1322,
+            930
+          ],
+          "wrapper": null
+        },
+        {
+          "slug": "signup-02",
+          "visible": true,
+          "width": 1322,
+          "height": 930,
+          "id": "_R_74inpfsnqbr6lb_",
+          "images": [
+            {
+              "src": "https://ui.shadcn.com/placeholder.svg",
+              "width": 1200,
+              "height": 1200
+            }
+          ],
+          "iframe": [
+            53,
+            1681.796875,
+            1322,
+            930
+          ],
+          "wrapper": null
+        },
+        {
+          "slug": "signup-03",
+          "visible": true,
+          "width": 1322,
+          "height": 930,
+          "id": "_R_74qnpfsnqbr6lb_",
+          "images": [],
+          "iframe": [
+            53,
+            2755.796875,
+            1322,
+            930
+          ],
+          "wrapper": null
+        },
+        {
+          "slug": "signup-04",
+          "visible": true,
+          "width": 1322,
+          "height": 930,
+          "id": "_R_752npfsnqbr6lb_",
+          "images": [
+            {
+              "src": "https://ui.shadcn.com/placeholder.svg",
+              "width": 1200,
+              "height": 1200
+            }
+          ],
+          "iframe": [
+            53,
+            3829.796875,
+            1322,
+            930
+          ],
+          "wrapper": null
+        },
+        {
+          "slug": "signup-05",
+          "visible": true,
+          "width": 1322,
+          "height": 930,
+          "id": "_R_75anpfsnqbr6lb_",
+          "images": [],
+          "iframe": [
+            53,
+            4903.796875,
+            1322,
+            930
+          ],
+          "wrapper": null
+        }
+      ],
+      "imgElements": [],
+      "resourceFailures": []
+    },
+    {
+      "file": "gallery/signup/desktop-light.png",
+      "url": "https://ui.shadcn.com/blocks/signup",
+      "profile": "desktop",
+      "theme": "light",
+      "width": 1440,
+      "height": 5977,
+      "sha256": "dc79526092a6d77162c77447ed09456fd5234dcc6e083349005d2e68d3f41fd4",
+      "documentTitle": "Signup Blocks",
+      "embeddedExamples": [
+        {
+          "slug": "signup-01",
+          "visible": true,
+          "width": 1322,
+          "height": 930,
+          "id": "_R_74anpfsnqbr6lb_",
+          "images": [],
+          "iframe": [
+            53,
+            607.796875,
+            1322,
+            930
+          ],
+          "wrapper": null
+        },
+        {
+          "slug": "signup-02",
+          "visible": true,
+          "width": 1322,
+          "height": 930,
+          "id": "_R_74inpfsnqbr6lb_",
+          "images": [
+            {
+              "src": "https://ui.shadcn.com/placeholder.svg",
+              "width": 1200,
+              "height": 1200
+            }
+          ],
+          "iframe": [
+            53,
+            1681.796875,
+            1322,
+            930
+          ],
+          "wrapper": null
+        },
+        {
+          "slug": "signup-03",
+          "visible": true,
+          "width": 1322,
+          "height": 930,
+          "id": "_R_74qnpfsnqbr6lb_",
+          "images": [],
+          "iframe": [
+            53,
+            2755.796875,
+            1322,
+            930
+          ],
+          "wrapper": null
+        },
+        {
+          "slug": "signup-04",
+          "visible": true,
+          "width": 1322,
+          "height": 930,
+          "id": "_R_752npfsnqbr6lb_",
+          "images": [
+            {
+              "src": "https://ui.shadcn.com/placeholder.svg",
+              "width": 1200,
+              "height": 1200
+            }
+          ],
+          "iframe": [
+            53,
+            3829.796875,
+            1322,
+            930
+          ],
+          "wrapper": null
+        },
+        {
+          "slug": "signup-05",
+          "visible": true,
+          "width": 1322,
+          "height": 930,
+          "id": "_R_75anpfsnqbr6lb_",
+          "images": [],
+          "iframe": [
+            53,
+            4903.796875,
+            1322,
+            930
+          ],
+          "wrapper": null
+        }
+      ],
+      "imgElements": [],
+      "resourceFailures": []
+    },
+    {
+      "file": "gallery/signup/phone-dark.png",
+      "url": "https://ui.shadcn.com/blocks/signup",
+      "profile": "phone",
+      "theme": "dark",
+      "width": 390,
+      "height": 1875,
+      "sha256": "d2e3b6a7efb33440b42001ed48dcef787c3b1d3882f391a138cf87454ec85003",
+      "documentTitle": "Signup Blocks",
+      "embeddedExamples": [
+        {
+          "slug": "signup-01",
+          "visible": false,
+          "width": 0,
+          "height": 0,
+          "id": "_R_74anpfsnqbr6lb_",
+          "iframe": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "wrapper": null
+        },
+        {
+          "slug": "signup-02",
+          "visible": false,
+          "width": 0,
+          "height": 0,
+          "id": "_R_74inpfsnqbr6lb_",
+          "iframe": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "wrapper": null
+        },
+        {
+          "slug": "signup-03",
+          "visible": false,
+          "width": 0,
+          "height": 0,
+          "id": "_R_74qnpfsnqbr6lb_",
+          "iframe": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "wrapper": null
+        },
+        {
+          "slug": "signup-04",
+          "visible": false,
+          "width": 0,
+          "height": 0,
+          "id": "_R_752npfsnqbr6lb_",
+          "iframe": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "wrapper": null
+        },
+        {
+          "slug": "signup-05",
+          "visible": false,
+          "width": 0,
+          "height": 0,
+          "id": "_R_75anpfsnqbr6lb_",
+          "iframe": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "wrapper": null
+        }
+      ],
+      "imgElements": [
+        {
+          "src": "https://ui.shadcn.com/_next/image?url=%2Fr%2Fstyles%2Fnew-york%2Fsignup-01-dark.png&w=1920&q=75&dpl=dpl_7wArWeh4z9GURw9Wj1mdyo2sAzay",
+          "width": 0,
+          "height": 0
+        },
+        {
+          "src": "https://ui.shadcn.com/_next/image?url=%2Fr%2Fstyles%2Fnew-york%2Fsignup-02-dark.png&w=1920&q=75&dpl=dpl_7wArWeh4z9GURw9Wj1mdyo2sAzay",
+          "width": 0,
+          "height": 0
+        },
+        {
+          "src": "https://ui.shadcn.com/_next/image?url=%2Fr%2Fstyles%2Fnew-york%2Fsignup-03-dark.png&w=1920&q=75&dpl=dpl_7wArWeh4z9GURw9Wj1mdyo2sAzay",
+          "width": 0,
+          "height": 0
+        },
+        {
+          "src": "https://ui.shadcn.com/_next/image?url=%2Fr%2Fstyles%2Fnew-york%2Fsignup-04-dark.png&w=1920&q=75&dpl=dpl_7wArWeh4z9GURw9Wj1mdyo2sAzay",
+          "width": 0,
+          "height": 0
+        },
+        {
+          "src": "https://ui.shadcn.com/_next/image?url=%2Fr%2Fstyles%2Fnew-york%2Fsignup-05-dark.png&w=1920&q=75&dpl=dpl_7wArWeh4z9GURw9Wj1mdyo2sAzay",
+          "width": 0,
+          "height": 0
+        }
+      ],
+      "resourceFailures": [],
+      "upstreamMissingImages": [
+        {
+          "url": "https://ui.shadcn.com/r/styles/new-york/signup-01-dark.png",
+          "status": 404,
+          "optimizedUrl": "https://ui.shadcn.com/_next/image?url=%2Fr%2Fstyles%2Fnew-york%2Fsignup-01-dark.png&w=1920&q=75&dpl=dpl_7wArWeh4z9GURw9Wj1mdyo2sAzay",
+          "optimizedStatus": 400
+        },
+        {
+          "url": "https://ui.shadcn.com/r/styles/new-york/signup-02-dark.png",
+          "status": 404,
+          "optimizedUrl": "https://ui.shadcn.com/_next/image?url=%2Fr%2Fstyles%2Fnew-york%2Fsignup-02-dark.png&w=1920&q=75&dpl=dpl_7wArWeh4z9GURw9Wj1mdyo2sAzay",
+          "optimizedStatus": 400
+        },
+        {
+          "url": "https://ui.shadcn.com/r/styles/new-york/signup-03-dark.png",
+          "status": 404,
+          "optimizedUrl": "https://ui.shadcn.com/_next/image?url=%2Fr%2Fstyles%2Fnew-york%2Fsignup-03-dark.png&w=1920&q=75&dpl=dpl_7wArWeh4z9GURw9Wj1mdyo2sAzay",
+          "optimizedStatus": 400
+        },
+        {
+          "url": "https://ui.shadcn.com/r/styles/new-york/signup-04-dark.png",
+          "status": 404,
+          "optimizedUrl": "https://ui.shadcn.com/_next/image?url=%2Fr%2Fstyles%2Fnew-york%2Fsignup-04-dark.png&w=1920&q=75&dpl=dpl_7wArWeh4z9GURw9Wj1mdyo2sAzay",
+          "optimizedStatus": 400
+        },
+        {
+          "url": "https://ui.shadcn.com/r/styles/new-york/signup-05-dark.png",
+          "status": 404,
+          "optimizedUrl": "https://ui.shadcn.com/_next/image?url=%2Fr%2Fstyles%2Fnew-york%2Fsignup-05-dark.png&w=1920&q=75&dpl=dpl_7wArWeh4z9GURw9Wj1mdyo2sAzay",
+          "optimizedStatus": 400
+        }
+      ]
+    },
+    {
+      "file": "gallery/signup/phone-light.png",
+      "url": "https://ui.shadcn.com/blocks/signup",
+      "profile": "phone",
+      "theme": "light",
+      "width": 390,
+      "height": 1875,
+      "sha256": "fd5f0fdad407457e72c26cae3a0a4bde765a36d24fdef601709edb9f8d6a8453",
+      "documentTitle": "Signup Blocks",
+      "embeddedExamples": [
+        {
+          "slug": "signup-01",
+          "visible": false,
+          "width": 0,
+          "height": 0,
+          "id": "_R_74anpfsnqbr6lb_",
+          "iframe": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "wrapper": null
+        },
+        {
+          "slug": "signup-02",
+          "visible": false,
+          "width": 0,
+          "height": 0,
+          "id": "_R_74inpfsnqbr6lb_",
+          "iframe": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "wrapper": null
+        },
+        {
+          "slug": "signup-03",
+          "visible": false,
+          "width": 0,
+          "height": 0,
+          "id": "_R_74qnpfsnqbr6lb_",
+          "iframe": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "wrapper": null
+        },
+        {
+          "slug": "signup-04",
+          "visible": false,
+          "width": 0,
+          "height": 0,
+          "id": "_R_752npfsnqbr6lb_",
+          "iframe": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "wrapper": null
+        },
+        {
+          "slug": "signup-05",
+          "visible": false,
+          "width": 0,
+          "height": 0,
+          "id": "_R_75anpfsnqbr6lb_",
+          "iframe": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "wrapper": null
+        }
+      ],
+      "imgElements": [
+        {
+          "src": "https://ui.shadcn.com/_next/image?url=%2Fr%2Fstyles%2Fnew-york%2Fsignup-01-light.png&w=1920&q=75&dpl=dpl_7wArWeh4z9GURw9Wj1mdyo2sAzay",
+          "width": 0,
+          "height": 0
+        },
+        {
+          "src": "https://ui.shadcn.com/_next/image?url=%2Fr%2Fstyles%2Fnew-york%2Fsignup-02-light.png&w=1920&q=75&dpl=dpl_7wArWeh4z9GURw9Wj1mdyo2sAzay",
+          "width": 0,
+          "height": 0
+        },
+        {
+          "src": "https://ui.shadcn.com/_next/image?url=%2Fr%2Fstyles%2Fnew-york%2Fsignup-03-light.png&w=1920&q=75&dpl=dpl_7wArWeh4z9GURw9Wj1mdyo2sAzay",
+          "width": 0,
+          "height": 0
+        },
+        {
+          "src": "https://ui.shadcn.com/_next/image?url=%2Fr%2Fstyles%2Fnew-york%2Fsignup-04-light.png&w=1920&q=75&dpl=dpl_7wArWeh4z9GURw9Wj1mdyo2sAzay",
+          "width": 0,
+          "height": 0
+        },
+        {
+          "src": "https://ui.shadcn.com/_next/image?url=%2Fr%2Fstyles%2Fnew-york%2Fsignup-05-light.png&w=1920&q=75&dpl=dpl_7wArWeh4z9GURw9Wj1mdyo2sAzay",
+          "width": 0,
+          "height": 0
+        }
+      ],
+      "resourceFailures": [],
+      "upstreamMissingImages": [
+        {
+          "url": "https://ui.shadcn.com/r/styles/new-york/signup-01-light.png",
+          "status": 404,
+          "optimizedUrl": "https://ui.shadcn.com/_next/image?url=%2Fr%2Fstyles%2Fnew-york%2Fsignup-01-light.png&w=1920&q=75&dpl=dpl_7wArWeh4z9GURw9Wj1mdyo2sAzay",
+          "optimizedStatus": 400
+        },
+        {
+          "url": "https://ui.shadcn.com/r/styles/new-york/signup-02-light.png",
+          "status": 404,
+          "optimizedUrl": "https://ui.shadcn.com/_next/image?url=%2Fr%2Fstyles%2Fnew-york%2Fsignup-02-light.png&w=1920&q=75&dpl=dpl_7wArWeh4z9GURw9Wj1mdyo2sAzay",
+          "optimizedStatus": 400
+        },
+        {
+          "url": "https://ui.shadcn.com/r/styles/new-york/signup-03-light.png",
+          "status": 404,
+          "optimizedUrl": "https://ui.shadcn.com/_next/image?url=%2Fr%2Fstyles%2Fnew-york%2Fsignup-03-light.png&w=1920&q=75&dpl=dpl_7wArWeh4z9GURw9Wj1mdyo2sAzay",
+          "optimizedStatus": 400
+        },
+        {
+          "url": "https://ui.shadcn.com/r/styles/new-york/signup-04-light.png",
+          "status": 404,
+          "optimizedUrl": "https://ui.shadcn.com/_next/image?url=%2Fr%2Fstyles%2Fnew-york%2Fsignup-04-light.png&w=1920&q=75&dpl=dpl_7wArWeh4z9GURw9Wj1mdyo2sAzay",
+          "optimizedStatus": 400
+        },
+        {
+          "url": "https://ui.shadcn.com/r/styles/new-york/signup-05-light.png",
+          "status": 404,
+          "optimizedUrl": "https://ui.shadcn.com/_next/image?url=%2Fr%2Fstyles%2Fnew-york%2Fsignup-05-light.png&w=1920&q=75&dpl=dpl_7wArWeh4z9GURw9Wj1mdyo2sAzay",
+          "optimizedStatus": 400
+        }
+      ]
+    }
+  ],
+  "capturedAtUtc": "2026-12-08T14:14:45+00:00",
+  "capturePolicy": {
+    "fullPage": true,
+    "reducedMotion": true,
+    "browserState": "fresh context per profile and theme; default public state",
+    "desktopListings": "visible iframes loaded eagerly, fonts/images/chart awaited",
+    "phoneListings": "official visible image previews decoded before capture",
+    "standalone": "same official iframe URL, loaded directly at captured profile; no gallery chrome or forced viewport changes",
+    "legacy": "previous Base Nova viewport screenshots and provenance retained separately"
+  }
+}
